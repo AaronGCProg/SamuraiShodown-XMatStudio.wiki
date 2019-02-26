@@ -39,7 +39,7 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 
 # Index
-* [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home)
+* [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki)
 * [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)
 * [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)
 * [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
