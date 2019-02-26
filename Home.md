@@ -1,0 +1,48 @@
+# X-Mat Studios: Samurai Shodown
+-Aqui va el nostre logo
+
+
+# Samurai Shodown
+
+## Game Logo
+![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/GameTitle.png)
+
+## Game Description
+Released in 1993 Samurai Shodown is a weapon-based fighting game set in Japan in the 18th century. It has been developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released for the [NEO-Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)) as well as for the [Super-NES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System), [Sega CD](https://en.wikipedia.org/wiki/Sega_CD), [Sega Saturn](https://en.wikipedia.org/wiki/Sega_Saturn), [PlayStation 1](https://en.wikipedia.org/wiki/PlayStation_(console)) & [2](https://en.wikipedia.org/wiki/PlayStation_2), [GameBoy](https://en.wikipedia.org/wiki/Game_Boy), [FM Towns](https://en.wikipedia.org/wiki/FM_Towns), [Genesis](https://en.wikipedia.org/wiki/Sega_Genesis), [Game Gear](https://en.wikipedia.org/wiki/Game_Gear), [3DO](https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer). 
+
+It features 12 playable characters and has two different fight modes: Player vs Player and Player vs A.I. in a set of different environments. 
+
+![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/samurai%20showdown%20screenshoot.png?raw=true)
+
+# Team Photo
+-Aqui va la nostra foto.
+
+# Team Members
+### Aaron Guerrero
+* Code
+* [AaronGCProg](https://github.com/AaronGCProg)
+
+
+### Àlex Melenchón
+* Code
+* [AlexMelenchon](https://github.com/AlexMelenchon)
+
+
+### David Carrasquet
+* Code
+* [davidcarrasquet](https://github.com/davidcarrasquet)
+
+
+### Óscar Perez
+* Code
+* [oscarpm5](https://github.com/oscarpm5)
+
+
+# Index
+* [Welcome Page](https://github.com/AaronGCProg/X-Mat-Training/wiki/Home)
+* [General Analysis](https://github.com/AaronGCProg/X-Mat-Training/wiki/General-Analysis)
+* [Design](https://github.com/AaronGCProg/X-Mat-Training/wiki/Design)
+* [UI](https://github.com/AaronGCProg/X-Mat-Training/wiki/UI)
+* [Audio](https://github.com/AaronGCProg/X-Mat-Training/wiki/Audio)
+* [Art](https://github.com/AaronGCProg/X-Mat-Training/wiki/Art)
+* [References](https://github.com/AaronGCProg/X-Mat-Training/wiki/References)
