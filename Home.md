@@ -40,9 +40,9 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 # Index
 * [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home)
-* [General Analysis](https://github.com/AaronGCProg/X-Mat-Training/wiki/General-Analysis)
-* [Design](https://github.com/AaronGCProg/X-Mat-Training/wiki/Design)
-* [UI](https://github.com/AaronGCProg/X-Mat-Training/wiki/UI)
-* [Audio](https://github.com/AaronGCProg/X-Mat-Training/wiki/Audio)
-* [Art](https://github.com/AaronGCProg/X-Mat-Training/wiki/Art)
-* [References](https://github.com/AaronGCProg/X-Mat-Training/wiki/References)
+* [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)
+* [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)
+* [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
+* [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)
+* [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
+* [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
