@@ -15,7 +15,7 @@ It features 12 playable characters and has two different fight modes: Player vs 
 ![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/samurai%20showdown%20screenshoot.png?raw=true)
 
 # Team Photo
--Aqui va la nostra foto.
+![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/IMG_20190227_150951.jpg?raw=true)
 
 # Team Members
 ### Aaron Guerrero
