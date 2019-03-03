@@ -30,40 +30,40 @@ The first games to feature the fighting genre were Heavyweight Champ (Classic fi
 
 Some similar games of the 90’s with the extra use of weapons are: Last Blade, Time Killers, Kizuna Encounter, Darkstalkers, Guilty Gear, Soulcalibur or Mace: The Dark Age; these last two being the first 3D games of the examples. 
 
-Last Blade (1997) is a 2D fighting game seen as the successor of Samurai Shodown due to it is similarity of weapons usage. This game is characterized for having two different selectable fighting styles based on speed and power and an unique attack repel system. 
+[The Last Blade](https://en.wikipedia.org/wiki/The_Last_Blade) (1997) is a 2D fighting game seen as the successor of Samurai Shodown due to it is similarity of weapons usage. This game is characterized for having two different selectable fighting styles based on speed and power and an unique attack repel system. 
 
-Time Killers (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for it is excessive violence as fighters could slice their opponents arms and continue fighting or decapitate your enemies with special death moves.
+[Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for it is excessive violence as fighters could slice their opponents arms and continue fighting or decapitate your enemies with special death moves.
 
-Kizuna Encounter (1996)  is a competitive 2D fighting game that also includes weapons in-game. We can see more diversity in this game as some of the weapons are a boomerang, a ball and boxing gloves. The game is characterized for having a tag system that allows you to change your fighter in-game but the game still ends if one of your fighters gets defeated.
+[Kizuna Encounter](https://en.wikipedia.org/wiki/Kizuna_Encounter) (1996)  is a competitive 2D fighting game that also includes weapons in-game. We can see more diversity in this game as some of the weapons are a boomerang, a ball and boxing gloves. The game is characterized for having a tag system that allows you to change your fighter in-game but the game still ends if one of your fighters gets defeated.
 
-Darkstalkers (1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
+[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers)(1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
 
-Guilty Gear (1998) is a 2D fighting game characterized for having a heavy metal soundtrack. One of the specialities of this games is that you can land unlimited special moves named Chaos Attacks when your lifebar is at the half-way point, at the start of the yellow bar.
+[Guilty Gear](https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)) (1998) is a 2D fighting game characterized for having a heavy metal soundtrack. One of the specialities of this games is that you can land unlimited special moves named Chaos Attacks when your lifebar is at the half-way point, at the start of the yellow bar.
 
-Soulcalibur or also called Soul Edge (1995) in the first delivery is a game known for being 3D, they also innovated in the concept of throwing your opponents out of the ring to win, in addition to being able to win in a conventional way.
+Soulcalibur or also called [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery is a game known for being 3D, they also innovated in the concept of throwing your opponents out of the ring to win, in addition to being able to win in a conventional way.
 
-Mace: The Dark Age (1997) is a game known for being 3D after Soul Edge. It has arenas which are surrounded by dangerous terrain, causing damage to any character who goes out of the bounds. It also includes an execution move after winning two rounds, similar to Mortal Kombat’s fatality.
+[Mace: The Dark Age](https://en.wikipedia.org/wiki/Mace:_The_Dark_Age) (1997) is a game known for being 3D after Soul Edge. It has arenas which are surrounded by dangerous terrain, causing damage to any character who goes out of the bounds. It also includes an execution move after winning two rounds, similar to Mortal Kombat’s fatality.
 
 
 
 There are other games which look like Samurai Shodown but without the weapons, being conventional fist fighting concept like: Fatal Fury, Street Fighter, Eternal Champions, Tekken and many others. 
 
-Fatal Fury (1991) is a 2D fighting game that features a two-planes system. It means that the player will fight from two different planes so it is easier to dodge attacks. Fatal fury is also known for including ring-outs where the player loses the round if their fighter is thrown out of the arena.
+[Fatal Fury: King of Fighters](https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters) (1991) is a 2D fighting game that features a two-planes system. It means that the player will fight from two different planes so it is easier to dodge attacks. Fatal fury is also known for including ring-outs where the player loses the round if their fighter is thrown out of the arena.
 
 
 
-Street Fighter II (1994) is a one-on-one fighting game characterized for the importance of combos usage. Street Fighter is considered pioneer at using combinations of buttons to execute special moves.
+[Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) (1994) is a one-on-one fighting game characterized for the importance of combos usage. Street Fighter is considered pioneer at using combinations of buttons to execute special moves.
 
 
 
 
 
 
-Eternal Champions (1993) is a fighting game known for it is history depth, a new method for executing special moves, finishing moves called overkills and training levels where players had to defend themselves from traps. 
+[Eternal Champions](https://en.wikipedia.org/wiki/Eternal_Champions) is a fighting game known for it is history depth, a new method for executing special moves, finishing moves called overkills and training levels where players had to defend themselves from traps. 
 
 
 
-Tekken (1995) is a game that would become direct competition over Street Fighter the next few years, with polished animations, special moves and a lot of combos to resolve the fight.
+[Tekken](https://en.wikipedia.org/wiki/Tekken_(video_game))(1995) is a game that would become direct competition over Street Fighter the next few years, with polished animations, special moves and a lot of combos to resolve the fight.
 
 
 
@@ -72,7 +72,7 @@ Tekken (1995) is a game that would become direct competition over Street Fighter
 
 First of all, it is essential understanding how the video game industry was at the 90’s. For the arcades, the 90’s were considered a period of revival after the video game arcades began to fade in the late 80’s due to the advances in home video game technology. 
 
-The year 1990 SNK started its own game creation line linked to the Neo Geo arcade hardware. At first, their games were only available by rent, because SNK thought people would not be able to get the Neo Geo due to it’s high cost and their arcades were only in commercial sites like hotel chains, bars, restaurants, … When customer response indicated that people would pay $650 to get the Neo-Geo, SNK decided to expand sales to the home market releasing the AES, identical to its arcade version, the MVS. The AES was released the 31 of January of 1990 in Osaka, Japan. 
+The year 1990 SNK started its own game creation line linked to the Neo Geo arcade hardware. At first, their games were only available by rent, because SNK thought people would not be able to get the Neo Geo due to it’s high cost and their arcades were only in commercial sites like hotel chains, bars, restaurants, … When customer response indicated that people would pay $650 to get the Neo-Geo, SNK decided to expand sales to the home market releasing the AES, identical to its arcade version, the MVS. The AES was released the 26 of April of 1990 in Osaka, Japan. 
 
 Although the popularity of the Neo Geo, Capcom became the headliner of the renaissance of the arcade games when released Street Fighter II the year 1991 for the arcade CP System I, the game that popularized competitive fighting games and revived the arcade to a similar level at their best time in the golden age of video games in the late 70’s and first 80’s.
 
