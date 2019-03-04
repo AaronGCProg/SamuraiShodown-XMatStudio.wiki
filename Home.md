@@ -6,17 +6,17 @@ We are a development team with great enthusiasm for the sector. We define passio
 # Samurai Shodown
 
 ## Game Logo
-![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/Titol%20recortat.png)
+![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/welcomeWiki_captures/Titol%20recortat.png?raw=true)
 
 ## Game Description
 Released in 1993 Samurai Shodown is a weapon-based fighting game set in Japan in the 18th century. It has been developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released for the [NEO-Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)) as well as for the [Super-NES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System), [Sega CD](https://en.wikipedia.org/wiki/Sega_CD), [Sega Saturn](https://en.wikipedia.org/wiki/Sega_Saturn), [PlayStation 1](https://en.wikipedia.org/wiki/PlayStation_(console)) & [2](https://en.wikipedia.org/wiki/PlayStation_2), [GameBoy](https://en.wikipedia.org/wiki/Game_Boy), [FM Towns](https://en.wikipedia.org/wiki/FM_Towns), [Genesis](https://en.wikipedia.org/wiki/Sega_Genesis), [Game Gear](https://en.wikipedia.org/wiki/Game_Gear), [3DO](https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer). 
 
 It features 12 playable characters and has two different fight modes: Player vs Player and Player vs A.I. in a set of different environments. 
 
-![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/samurai%20showdown%20screenshoot.png?raw=true)
+![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/VsUkyo.png?raw=true)
 
 # Team Photo
-![](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/blob/master/screenshoots/IMG_20190227_150951.jpg?raw=true)
+![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/welcomeWiki_captures/team_picture.jpg?raw=true)
 
 # Team Members
 ### Aaron Guerrero
