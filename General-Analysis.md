@@ -197,9 +197,9 @@ Rendering Logic from Neo Geo
 > **NOTE:** We found some controversy in different sources of information such as: Neo Geo Hardware Specifications, Neo Geo Programming Manual and Neo Geo Development Wiki. But after studying the difference between the result of colors that can be shown on the screen that ranged between 3840 and 4096, we realized that some calculations do not take into account the first color of each palette since it is transparent, but others do. Our conclusion was to stay with the version that transparent colors are not counted as one more color on the screen, keeping us with the 3840 version.
 
 * **Sound:** The onboard Yamaha YM2610 sound chip gives the system 15 channels of sound. The RAM dedicated to the sound/work from the Z80 are 2 KB.
-1. 4 concurrent FM channels (voices), four operators per channel.
-2. 3 SSG channels
-3. 1 programmable noise channel.
+1. Four concurrent FM channels (voices), four operators per channel.
+2. Three SSG channels
+3. Only one programmable noise channel.
 
 * **Storage:** The SP-S2 system ROM can handle 8 memory cards sizes from 2KiB up to 16 KiB, but the original SNK-branded memory card was a battery backed 8 bit wide 2 Kib.
 
