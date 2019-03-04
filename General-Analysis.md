@@ -16,13 +16,15 @@ Among it’s competence, Samurai Shodown gained reputation for being a fast-pace
 Samurai Shodown is a fighting game by SNK, named Samurai Spirits in Japan. This video game genre is based around interpersonal combat between a limited amount of characters in which they fight until they defeat their opponents or the timer expires. The fight matches typically consist of several rounds and take place in an arena, where each character has differing abilities but each is relatively viable to choose. This type of games are also action games where two on-screen characters fight each other. In Samurai Shodown you have the option of playing against the A.I. or another Player. 
 
 Samurai Shodown is one of the first games in the genre to use the Zoom Out and Zoom In depending on the distance between characters (Comprobar información). This game is also using the common horizontal scroll taking the middle point between the two characters as reference and setting the end of the stage as the maximum camera border displacement. This type of genre requires knowledge about combos and fast responses.
-
-![Samurai Shodown - Neo Geo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/1_samuraishodownGenre.jpg?raw=true)
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/1_samuraishodownGenre.jpg" width="620" height="280">
+</p>
 The first games to feature the fighting genre were Heavyweight Champ (Classic fist fighting) and Knights in Armor (Weapon horsed fighting) in 1976, but it was Karate Champ which popularized one-on-one martial arts games in arcades in 1984.
 
-
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/2_heavyweightChamp_Genre.jpg?raw=true">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/3_knightsinArmor_Genre.jpg" width="270" height="170">
+</p>
 
 ## Similar Games:
 
@@ -30,39 +32,71 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 
 [The Last Blade](https://en.wikipedia.org/wiki/The_Last_Blade) (1997) is a 2D fighting game seen as the successor of Samurai Shodown due to it is similarity of weapons usage. This game is characterized for having two different selectable fighting styles based on speed and power and an unique attack repel system. 
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/5_lastBlade_SG.jpg" width="620" height="360">
+</p>
+
 [Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for it is excessive violence as fighters could slice their opponents arms and continue fighting or decapitate your enemies with special death moves.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/6_timeKillers_SG.PNG" width="540" height="360">
+</p>
 
 [Kizuna Encounter](https://en.wikipedia.org/wiki/Kizuna_Encounter) (1996)  is a competitive 2D fighting game that also includes weapons in-game. We can see more diversity in this game as some of the weapons are a boomerang, a ball and boxing gloves. The game is characterized for having a tag system that allows you to change your fighter in-game but the game still ends if one of your fighters gets defeated.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/7_kizunaEncounter_SG.png?raw=true" width="540" height="360">
+</p>
+
 [Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers)(1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/8_darkstalkers_SG.jpg?raw=true" width="640" height="360">
+</p>
 
 [Guilty Gear](https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)) (1998) is a 2D fighting game characterized for having a heavy metal soundtrack. One of the specialities of this games is that you can land unlimited special moves named Chaos Attacks when your lifebar is at the half-way point, at the start of the yellow bar.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/9_guiltyGear_SG.jpg?raw=true" width="640" height="360">
+</p>
+
 Soulcalibur or also called [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery is a game known for being 3D, they also innovated in the concept of throwing your opponents out of the ring to win, in addition to being able to win in a conventional way.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/10_soulEdge_SG.jpg?raw=true" width="640" height="360">
+</p>
 
 [Mace: The Dark Age](https://en.wikipedia.org/wiki/Mace:_The_Dark_Age) (1997) is a game known for being 3D after Soul Edge. It has arenas which are surrounded by dangerous terrain, causing damage to any character who goes out of the bounds. It also includes an execution move after winning two rounds, similar to Mortal Kombat’s fatality.
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/11_maceDarkAge_SG.jpg?raw=true" width="640" height="360">
+</p>
 
 There are other games which look like Samurai Shodown but without the weapons, being conventional fist fighting concept like: Fatal Fury, Street Fighter, Eternal Champions, Tekken and many others. 
 
 [Fatal Fury: King of Fighters](https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters) (1991) is a 2D fighting game that features a two-planes system. It means that the player will fight from two different planes so it is easier to dodge attacks. Fatal fury is also known for including ring-outs where the player loses the round if their fighter is thrown out of the arena.
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/12_fatalFury_SG.png?raw=true" width="540" height="360">
+</p>
 
 [Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) (1994) is a one-on-one fighting game characterized for the importance of combos usage. Street Fighter is considered pioneer at using combinations of buttons to execute special moves.
 
-
-
-
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/13_streetFighterII_SG.png?raw=true" width="540" height="360">
+</p>
 
 [Eternal Champions](https://en.wikipedia.org/wiki/Eternal_Champions) is a fighting game known for it is history depth, a new method for executing special moves, finishing moves called overkills and training levels where players had to defend themselves from traps. 
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/14_eternalChampions_SG.jpg?raw=true" width="540" height="360">
+</p>
 
 [Tekken](https://en.wikipedia.org/wiki/Tekken_(video_game))(1995) is a game that would become direct competition over Street Fighter the next few years, with polished animations, special moves and a lot of combos to resolve the fight.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/15_tekken_SG.jpg?raw=true" width="640" height="360">
+</p>
 
 
 ## Market Positioning: 
