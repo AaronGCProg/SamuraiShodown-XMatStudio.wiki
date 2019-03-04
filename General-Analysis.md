@@ -104,48 +104,56 @@ There are other games which look like Samurai Shodown but without the weapons, b
 
 First of all, it is essential understanding how the video game industry was at the 90’s. For the arcades, the 90’s were considered a period of revival after the video game arcades began to fade in the late 80’s due to the advances in home video game technology. 
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/18_arcadeWp_MP.jpg?raw=true">
+</p>
+
 The year 1990 SNK started its own game creation line linked to the Neo Geo arcade hardware. At first, their games were only available by rent, because SNK thought people would not be able to get the Neo Geo due to it’s high cost and their arcades were only in commercial sites like hotel chains, bars, restaurants, … When customer response indicated that people would pay $650 to get the Neo-Geo, SNK decided to expand sales to the home market releasing the AES, identical to its arcade version, the MVS. The AES was released the 26 of April of 1990 in Osaka, Japan. 
 
 Although the popularity of the Neo Geo, Capcom became the headliner of the renaissance of the arcade games when released Street Fighter II the year 1991 for the arcade CP System I, the game that popularized competitive fighting games and revived the arcade to a similar level at their best time in the golden age of video games in the late 70’s and first 80’s.
 
 The years 1992-1993 were the best years of the Neo Geo system, in those years appeared games like Fatal Fury, Art of Fighting and Samurai Shodown that took a better performance of the Neo Geo system in playability and graphics in comparison of the first games of the console.
 
-
 However, the competence for the Neo Geo didn’t stop at the CP System I. At 1993, Capcom released the CP System II that took minimal changes from his predecessor but employed encryption on the program ROM’s to prevent software piracy. 
-Moreover, the success of the arcade games didn’t last long when the fifth generation of consoles appeared. Consoles like Sega Saturn, Play Station and Nintendo 64 began offering 3D graphics, better 2D graphics and sound quality, more RAM, … that made the arcade systems start fading. Neo Geo decided to release a new edition of their console with CD format, th Neo Geo CD in 1994. Even though, the Neo Geo CD didn’t succeed among the other consoles because it still was to expensive for only having 2D graphics. 
+Moreover, the success of the arcade games didn’t last long when the fifth generation of consoles appeared. Consoles like Sega Saturn, Play Station and Nintendo 64 began offering 3D graphics, better 2D graphics and sound quality, more RAM, that made the arcade systems start fading. Neo Geo decided to release a new edition of their console with CD format, th Neo Geo CD in 1994. Even though, the Neo Geo CD didn’t succeed among the other consoles because it still was to expensive for only having 2D graphics. 
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/17_sonic3D_MP.png?raw=true">
+</p>
 
 Neo Geo never evolved and released a better console unlike the rest of the industry, the hardware stopped being produced in 199, their software at 2004 and reparation of the consoles at official sites at 2007.
 
-
-
-
 Samurai Shodown as a game made a great impact at the time. It got awarded with the best game of the year 1993 by the Gamest magazine in Japan and the best fighting game. It also got awarded with the best album and direction and the second place in best graphics. In the rest of the world, Samurai Shodown got priced with several awards from the Electronic Gaming Monthly including the best Neo Geo game and fighting game. One year later, it got awarded with the Game of the Year at the European at the European Computer Trade Show.
 
-
-
 SNK decided to expand its market and started releasing their games to the other video game consoles of the fourth generation and some of the fifth generation consoles. It also has become available nowadays at the Play Station Network, the Wii Virtual Console and lately the Nintendo Switch. Even it’s popularity, the game industry continued evolving and with the implementation of the 3D graphics, the following releases from the same series from SNK and their competitors left in the background Samurai Shodown. However, Samurai Shodown is still considered one of the best fighting and arcade game of the history of video games.
-
 
 
 ## Technical profile:
 
 We’re going to use Neo Geo AES version technical specifications. 
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/19_neogeoaes_TP.png?raw=true" width="570" height="200">
+</p>
 
 **General Hardware Analysis:**
 
 Neo Geo is an arcade system based on cartridges and a fourth generation console dedicated to the reproduction of video games. The domestic version is called Advanced Entretainment System (AES) and the arcade version is called Multi Video System (MVS) where the only difference between the two versions is that the Multi Video System is capable of loading up to 6 slots in the same machine. Both were executing exactly the same code, the only differences were the aesthetics and the price, being the arcade version more expensive than the domestic. Moreover, the console and the arcade version had different cartridges that made it impossible to buy a cheaper AES game and put it in the MVS.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/20_motherboardAES_TP.jpg?raw=true">
 
-Motherboard from AES version.
+Motherboard from AES version
+</p>
 
 
 **Specific Hardware Analysis:**
 
 CPU: The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
  
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/21_motorola6800_TP.jpg?raw=true" width="300" height="130"><img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/22_zilogZ80_TP.jpg?raw=true" width="300" height="130">
+</p> 
 
 RAM:  214 KB SRAM. 
 Main 68000 RAM: 64 KB, 
@@ -159,6 +167,11 @@ On-board ROM: 512 KB
 5.3 Z80 sound: 128 KB
 5.4 68000 BIOS: 128 KB
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/23_renderingLogic_TP.png?raw=true">
+</p> 
+Rendering Logic
+
 
 Display: SNK video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
 
@@ -169,7 +182,9 @@ Minimum and Maximum sprites size: 16 x 16 px - 16 x 512 px.
 Maximum sprites per scanline: 96
 Maximum sprite pixels per scanline: 1536 px
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/24_SNKLSPC_TP.jpg?raw=true">
+</p> 
 
 Color palettes: There are 2 banks (only one usable at a time) of 256 palettes available. Each palette has 16 color entries, but the first being the transparent index, the other 15 are real colors.(made of 16 bit RGB definitions.) The maximum number of colors on screen without timer interrupt tricks is: 256 palettes * 15 colors = 3840 (out of 65,536).
 
@@ -182,7 +197,9 @@ Sound: The onboard Yamaha YM2610 sound chip gives the system 15 channels of soun
 
 Storage: The SP-S2 system ROM can handle 8 memory cards sizes from 2KiB up to 16 KiB, but the original SNK-branded memory card was a battery backed 8 bit wide 2 Kib.
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/25_memoryCard_TP.jpg?raw=true" width="300" height="250">
+</p> 
 
 Frames per second: NTSC Aes version its available to show 59.599 frames per second, other versions like PAL AES (50.429) and MVS (59.1856) are under the original framerate.
 
@@ -194,9 +211,11 @@ Console dimensions are 325 mm width x 237 mm depth x 60 mm height.
 Controller dimensions are 280 mm width x 190 mm depth x 95 mm height.
 
 
-
 ## History of the Game:
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/26_SNKFuture_HotG.png?raw=true">
+</p> 
 
 SNK Corporation was a company from Japan dedicated to video game hardware and software development, successor to the Shin Nihon Kikaku and current owner of the company video game brand and Neo Geo video game platform. The original SNK was founded in Osaka, Japan, in July 22, 1978 by Ekichi Kawasaki. The first game from SNK was Micon Kit a ball and paddle game released at April, 1978.
 
@@ -204,13 +223,19 @@ Samurai Shodown released at July 7 from 1993, known in Japan as Samurai Spirits 
 
 Most of the characters are not samurai in the true sense of the “samurai” concept, the name is officially in katakana, but is alternately written in kanji, with the second character pronounced spirits, to better reflect the game setting.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/27_conceptArtSamurai_HotG.jpg?raw=true" width="300" height="380">
+</p> 
+
 In an interview with Yasushi Adachi explained that he was the only one who know the idea originally started as an action game with various monsters. As the concept evolved, the “survivor” of those monsters was Genan. But when he was creating the concept for a monster game, he was contemplating what would sell to a global audience. He ultimately felt that a fighting game with ninjas and samurais, which represented distinctly Japanese characters, would do better than just monsters, so he changed the concept accordingly.
 
 SNK decided to focus into weapons based style, because they wanted to illustrate the terror of fighting weapon to weapon, the impact of fighting with a sword, more lethal and dangerous over the convencional fist fighting.
 
 The hardware to play Samurai Shodown originally were Neo Geo AES and MVS versions, both platforms released in 31 January, 1990. The Advanced Entretainment System (AES) also known as “Neo Geo” was the first video game console for the family.
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/28_NeogeoHD_HotG.jpg?raw=true">
+</p> 
 
 Samurai Shodown have a lot of ports in several different consoles. Nowadays more versions are appearing. The original one was the Arcade version (MVS) at July 7, 1993 , after that appears the Neo Geo (AES) released at August 11, 1993. In honor of the success of the game appeared a lot of new versions about it in the platforms (Port of Samurai Shodown released year): Neo Geo CD (1994), Game Boy (1994), SNES (1994) , Genesis (1994) , Game Gear (1994) , Sega CD (1995) , 3DO (1995) , FM Towns(1995) , Neo Geo Pocket (1998) , PlayStation (1998), PlayStation Network (2007) , Wii Virtual Console (2007) , PlayStation 4 (2016) , Xbox One (2017) and Nintendo Switch (2017). All the ports vary in quality, given the individual capabilities of the systems it appeared on.
 
