@@ -1,4 +1,3 @@
-[Faltan subir las imágenes, limpiar texto y estructurarlo lo más elegante posible.]
 
 # General Analysis
 
