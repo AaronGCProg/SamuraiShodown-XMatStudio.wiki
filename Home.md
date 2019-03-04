@@ -4,7 +4,7 @@ We are a development team with great enthusiasm for the sector. We define passio
 
 ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/welcomeWiki_captures/logoXMat_byAGC.png?raw=true)
 
-_X Mat Studio Logo_
+
 
 
 # Samurai Shodown
