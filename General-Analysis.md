@@ -17,9 +17,7 @@ Samurai Shodown is a fighting game by SNK, named Samurai Spirits in Japan. This 
 
 Samurai Shodown is one of the first games in the genre to use the Zoom Out and Zoom In depending on the distance between characters (Comprobar información). This game is also using the common horizontal scroll taking the middle point between the two characters as reference and setting the end of the stage as the maximum camera border displacement. This type of genre requires knowledge about combos and fast responses.
 
-
-
-
+![Samurai Shodown - Neo Geo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/1_samuraishodownGenre.jpg?raw=true)
 
 The first games to feature the fighting genre were Heavyweight Champ (Classic fist fighting) and Knights in Armor (Weapon horsed fighting) in 1976, but it was Karate Champ which popularized one-on-one martial arts games in arcades in 1984.
 
