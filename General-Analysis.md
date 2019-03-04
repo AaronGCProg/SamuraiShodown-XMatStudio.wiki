@@ -19,6 +19,7 @@ Samurai Shodown is one of the first games in the genre to use the Zoom Out and Z
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/1_samuraishodownGenre.jpg" width="620" height="280">
 </p>
+
 The first games to feature the fighting genre were [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ) (Classic fist fighting) and [Knights in Armor](https://ultimatehistoryvideogames.jimdo.com/knights-in-armor/) (Weapon horsed fighting) in 1976, but it was [Karate Champ](https://es.wikipedia.org/wiki/Karate_Champ) which popularized one-on-one martial arts games in arcades in 1984.
 
 <p align="center">
