@@ -136,18 +136,19 @@ We’re going to use Neo Geo AES version technical specifications.
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/19_neogeoaes_TP.png?raw=true" width="570" height="200">
 </p>
 
-**General Hardware Analysis:**
+### General Hardware Analysis:
 
 Neo Geo is an arcade system based on cartridges and a fourth generation console dedicated to the reproduction of video games. The domestic version is called Advanced Entretainment System (AES) and the arcade version is called Multi Video System (MVS) where the only difference between the two versions is that the Multi Video System is capable of loading up to 6 slots in the same machine. Both were executing exactly the same code, the only differences were the aesthetics and the price, being the arcade version more expensive than the domestic. Moreover, the console and the arcade version had different cartridges that made it impossible to buy a cheaper AES game and put it in the MVS.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/20_motherboardAES_TP.jpg?raw=true">
+</p>
 
+<p align="center">
 Motherboard from AES version
 </p>
 
-
-**Specific Hardware Analysis:**
+### Specific Hardware Analysis:
 
 CPU: The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
  
