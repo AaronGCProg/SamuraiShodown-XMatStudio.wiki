@@ -150,13 +150,13 @@ Motherboard from AES version
 
 ### Specific Hardware Analysis:
 
-* CPU: The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
+* **CPU:** The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
  
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/21_motorola6800_TP.jpg?raw=true" width="300" height="130"><img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/22_zilogZ80_TP.jpg?raw=true" width="300" height="130">
 </p> 
 
-* RAM:  214 KB SRAM. 
+* **RAM:**  214 KB SRAM. 
 1. Main 68000 RAM: 64 KB, 
 2. Video RAM: 84 KB (Main VRAM 64 KB, Palette memory 16 KB, Fast video sprite RAM 4 KB). 
 3. Z80 sound RAM 2 KB. 
@@ -164,10 +164,10 @@ Motherboard from AES version
 
 
 5. On-board ROM: 512 KB
-* Zoom look-up table: 128 KB 
-* Fix layer graphics: 128 KB
-* Z80 sound: 128 KB
-* 68000 BIOS: 128 KB
+* _Zoom look-up table:_ 128 KB 
+* _Fix layer graphics:_ 128 KB
+* _Z80 sound:_ 128 KB
+* _68000 BIOS:_ 128 KB
 
 
 <p align="center">
