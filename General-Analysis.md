@@ -150,66 +150,71 @@ Motherboard from AES version
 
 ### Specific Hardware Analysis:
 
-CPU: The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
+* CPU: The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
  
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/21_motorola6800_TP.jpg?raw=true" width="300" height="130"><img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/22_zilogZ80_TP.jpg?raw=true" width="300" height="130">
 </p> 
 
-RAM:  214 KB SRAM. 
-Main 68000 RAM: 64 KB, 
-Video RAM: 84 KB (Main VRAM 64 KB, Palette memory 16 KB, Fast video sprite RAM 4 KB). 
-Z80 sound RAM 2 KB. 
-Battery-backup save NVRAM: 64 KB
+* RAM:  214 KB SRAM. 
+1. Main 68000 RAM: 64 KB, 
+2. Video RAM: 84 KB (Main VRAM 64 KB, Palette memory 16 KB, Fast video sprite RAM 4 KB). 
+3. Z80 sound RAM 2 KB. 
+4. Battery-backup save NVRAM: 64 KB
 
-On-board ROM: 512 KB
-5.1 Zoom look-up table: 128 KB 
-5.2 Fix layer graphics: 128 KB
-5.3 Z80 sound: 128 KB
-5.4 68000 BIOS: 128 KB
+
+5. On-board ROM: 512 KB
+* Zoom look-up table: 128 KB 
+* Fix layer graphics: 128 KB
+* Z80 sound: 128 KB
+* 68000 BIOS: 128 KB
+
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/23_renderingLogic_TP.png?raw=true">
 </p> 
-Rendering Logic
+<p align="center">
+Rendering Logic from Neo Geo
+<br>
+</p>
 
 
-Display: SNK video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
+* **Display**: SNK video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
 
-GPU chipset: SNK LSPC- A2 (24 MHz, data bus 24 bit).
-Display resolution: 320 x 224 px (Aspect ratio 4:3)
-Maximum sprites on screen: 380
-Minimum and Maximum sprites size: 16 x 16 px - 16 x 512 px.
-Maximum sprites per scanline: 96
-Maximum sprite pixels per scanline: 1536 px
+1. GPU chipset: SNK LSPC- A2 (24 MHz, data bus 24 bit).
+1. Display resolution: 320 x 224 px (Aspect ratio 4:3)
+1. Maximum sprites on screen: 380
+1. Minimum and Maximum sprites size: 16 x 16 px - 16 x 512 px.
+1. Maximum sprites per scanline: 96
+1. Maximum sprite pixels per scanline: 1536 px
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/24_SNKLSPC_TP.jpg?raw=true">
 </p> 
 
-Color palettes: There are 2 banks (only one usable at a time) of 256 palettes available. Each palette has 16 color entries, but the first being the transparent index, the other 15 are real colors.(made of 16 bit RGB definitions.) The maximum number of colors on screen without timer interrupt tricks is: 256 palettes * 15 colors = 3840 (out of 65,536).
+* **Color palettes:** There are 2 banks (only one usable at a time) of 256 palettes available. Each palette has 16 color entries, but the first being the transparent index, the other 15 are real colors.(made of 16 bit RGB definitions.) The maximum number of colors on screen without timer interrupt tricks is: 256 palettes * 15 colors = 3840 (out of 65,536).
 
-NOTE: We found some controversy in different sources of information such as: Neo Geo Hardware Specifications, Neo Geo Programming Manual and Neo Geo Development Wiki. But after studying the difference between the result of colors that can be shown on the screen that ranged between 3840 and 4096, we realized that some calculations do not take into account the first color of each palette since it is transparent, but others do. Our conclusion was to stay with the version that transparent colors are not counted as one more color on the screen, keeping us with the 3840 version.
+> **NOTE:** We found some controversy in different sources of information such as: Neo Geo Hardware Specifications, Neo Geo Programming Manual and Neo Geo Development Wiki. But after studying the difference between the result of colors that can be shown on the screen that ranged between 3840 and 4096, we realized that some calculations do not take into account the first color of each palette since it is transparent, but others do. Our conclusion was to stay with the version that transparent colors are not counted as one more color on the screen, keeping us with the 3840 version.
 
-Sound: The onboard Yamaha YM2610 sound chip gives the system 15 channels of sound. The RAM dedicated to the sound/work from the Z80 are 2 KB.
-4 concurrent FM channels (voices), four operators per channel.
-3 SSG channels
-1 programmable noise channel.
+* **Sound:** The onboard Yamaha YM2610 sound chip gives the system 15 channels of sound. The RAM dedicated to the sound/work from the Z80 are 2 KB.
+1. 4 concurrent FM channels (voices), four operators per channel.
+2. 3 SSG channels
+3. 1 programmable noise channel.
 
-Storage: The SP-S2 system ROM can handle 8 memory cards sizes from 2KiB up to 16 KiB, but the original SNK-branded memory card was a battery backed 8 bit wide 2 Kib.
+* **Storage:** The SP-S2 system ROM can handle 8 memory cards sizes from 2KiB up to 16 KiB, but the original SNK-branded memory card was a battery backed 8 bit wide 2 Kib.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/25_memoryCard_TP.jpg?raw=true" width="300" height="250">
 </p> 
 
-Frames per second: NTSC Aes version its available to show 59.599 frames per second, other versions like PAL AES (50.429) and MVS (59.1856) are under the original framerate.
+* **Frames per second:** NTSC Aes version its available to show 59.599 frames per second, other versions like PAL AES (50.429) and MVS (59.1856) are under the original framerate.
 
 
-**Secondary specifications:**
+### Secondary specifications:
 
-Power consumption is about 8W at original systems and the newer adaptations about 5W.
-Console dimensions are 325 mm width x 237 mm depth x 60 mm height.
-Controller dimensions are 280 mm width x 190 mm depth x 95 mm height.
+1. **Power consumption** is about 8W at original systems and the newer adaptations about 5W.
+2. **Console dimensions** are 325 mm width x 237 mm depth x 60 mm height.
+3. **Controller dimensions** are 280 mm width x 190 mm depth x 95 mm height.
 
 
 ## History of the Game:
