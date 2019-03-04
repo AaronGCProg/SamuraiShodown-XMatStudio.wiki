@@ -101,7 +101,6 @@ There are other games which look like Samurai Shodown but without the weapons, b
 
 ## Market Positioning: 
 
-
 First of all, it is essential understanding how the video game industry was at the 90’s. For the arcades, the 90’s were considered a period of revival after the video game arcades began to fade in the late 80’s due to the advances in home video game technology. 
 
 <p align="center">
@@ -150,7 +149,7 @@ Motherboard from AES version
 
 ### Specific Hardware Analysis:
 
-* **CPU:** The main processor is a Motorola 68000 (12 MHz, 16/32 bit instructions) and the co-processor is a Zilog Z80 (4 MHz, 8/16 bit instructions) also used as audio controller.
+* **CPU:** The main processor is a [Motorola 68000](https://wiki.neogeodev.org/index.php?title=68k) (12 MHz, 16/32 bit instructions) and the co-processor is a [Zilog Z80](https://wiki.neogeodev.org/index.php?title=Z80) (4 MHz, 8/16 bit instructions) also used as audio controller.
  
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/21_motorola6800_TP.jpg?raw=true" width="300" height="130"><img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/22_zilogZ80_TP.jpg?raw=true" width="300" height="130">
@@ -178,6 +177,7 @@ Rendering Logic from Neo Geo
 <br>
 </p>
 
+More info about Rendering Logic [here.](https://wiki.neogeodev.org/index.php?title=Rendering_logic)
 
 * **Display**: SNK video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
 
@@ -194,7 +194,7 @@ Rendering Logic from Neo Geo
 
 * **Color palettes:** There are 2 banks (only one usable at a time) of 256 palettes available. Each palette has 16 color entries, but the first being the transparent index, the other 15 are real colors.(made of 16 bit RGB definitions.) The maximum number of colors on screen without timer interrupt tricks is: 256 palettes * 15 colors = 3840 (out of 65,536).
 
-> **NOTE:** We found some controversy in different sources of information such as: Neo Geo Hardware Specifications, Neo Geo Programming Manual and Neo Geo Development Wiki. But after studying the difference between the result of colors that can be shown on the screen that ranged between 3840 and 4096, we realized that some calculations do not take into account the first color of each palette since it is transparent, but others do. Our conclusion was to stay with the version that transparent colors are not counted as one more color on the screen, keeping us with the 3840 version.
+> **NOTE:** We found some controversy in different sources of information such as: [Neo Geo Hardware Specifications](https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up), [Neo Geo Programming Manual](http://furrtek.free.fr/noclass/neogeo/NeoGeoPM.pdf) and [Neo Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Palettes). But after studying the difference between the result of colors that can be shown on the screen that ranged between 3840 and 4096, we realized that some calculations do not take into account the first color of each palette since it is transparent, but others do. Our conclusion was to stay with the version that transparent colors are not counted as one more color on the screen, keeping us with the 3840 version.
 
 * **Sound:** The onboard Yamaha YM2610 sound chip gives the system 15 channels of sound. The RAM dedicated to the sound/work from the Z80 are 2 KB.
 1. Four concurrent FM channels (voices), four operators per channel.
@@ -217,13 +217,15 @@ Rendering Logic from Neo Geo
 3. **Controller dimensions** are 280 mm width x 190 mm depth x 95 mm height.
 
 
+
+
 ## History of the Game:
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/26_SNKFuture_HotG.png?raw=true">
 </p> 
 
-SNK Corporation was a company from Japan dedicated to video game hardware and software development, successor to the Shin Nihon Kikaku and current owner of the company video game brand and Neo Geo video game platform. The original SNK was founded in Osaka, Japan, in July 22, 1978 by Ekichi Kawasaki. The first game from SNK was Micon Kit a ball and paddle game released at April, 1978.
+[SNK Corporation](https://www.snk-corp.co.jp/us/profile/) was a company from Japan dedicated to video game hardware and software development, successor to the Shin Nihon Kikaku and current owner of the company video game brand and Neo Geo video game platform. The original SNK was founded in Osaka, Japan, in July 22, 1978 by Ekichi Kawasaki. The first game from SNK was Micon Kit a ball and paddle game released at April, 1978.
 
 Samurai Shodown released at July 7 from 1993, known in Japan as Samurai Spirits is the name of a one-on-one fighting game series by SNK. It is considered to be the premier 2D weapons fighter, and is also considered one of the best known video games created by SNK. 
 
@@ -233,7 +235,7 @@ Most of the characters are not samurai in the true sense of the “samurai” co
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/27_conceptArtSamurai_HotG.jpg?raw=true" width="300" height="380">
 </p> 
 
-In an interview with Yasushi Adachi explained that he was the only one who know the idea originally started as an action game with various monsters. As the concept evolved, the “survivor” of those monsters was Genan. But when he was creating the concept for a monster game, he was contemplating what would sell to a global audience. He ultimately felt that a fighting game with ninjas and samurais, which represented distinctly Japanese characters, would do better than just monsters, so he changed the concept accordingly.
+In an [interview with Yasushi Adachi](https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown) explained that he was the only one who know the idea originally started as an action game with various monsters. As the concept evolved, the “survivor” of those monsters was Genan. But when he was creating the concept for a monster game, he was contemplating what would sell to a global audience. He ultimately felt that a fighting game with ninjas and samurais, which represented distinctly Japanese characters, would do better than just monsters, so he changed the concept accordingly.
 
 SNK decided to focus into weapons based style, because they wanted to illustrate the terror of fighting weapon to weapon, the impact of fighting with a sword, more lethal and dangerous over the convencional fist fighting.
 
