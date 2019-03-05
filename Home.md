@@ -63,5 +63,5 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 
 
-<br> <br> <br>
+<br> <br> 
 > We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects.
