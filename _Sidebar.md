@@ -1,6 +1,6 @@
 1. [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
     1.1 [Game Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#samurai-shodown) <br>
-    1.2 [Team Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
+    1.2 [Team Members](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
 
 2. [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)   
     2.1 [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) <br>
