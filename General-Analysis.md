@@ -99,7 +99,7 @@ There are other games which look like Samurai Shodown but without the use of wea
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/14_eternalChampions_SG.jpg?raw=true" width="540" height="360">
 </p>
 
-[Tekken](https://en.wikipedia.org/wiki/Tekken_(video_game))(1995) is a game that would become direct competition over Street Fighter the next few years, with polished animations, special moves and a lot of combos to resolve the fight.
+[Tekken](https://en.wikipedia.org/wiki/Tekken_(video_game)) (1995) is a game that would become direct competition over Street Fighter the next few years, with polished animations, special moves and a lot of combos to resolve the fight.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/15_tekken_SG.jpg?raw=true" width="640" height="360">
