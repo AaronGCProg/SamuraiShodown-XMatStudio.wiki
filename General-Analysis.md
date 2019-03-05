@@ -155,18 +155,18 @@ Motherboard from AES version
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/21_motorola6800_TP.jpg?raw=true" width="300" height="130"><img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/22_zilogZ80_TP.jpg?raw=true" width="300" height="130">
 </p> 
 
-* **RAM:**  214 KB SRAM. 
-1. Main 68000 RAM: 64 KB, 
-2. Video RAM: 84 KB (Main VRAM 64 KB, Palette memory 16 KB, Fast video sprite RAM 4 KB). 
-3. Z80 sound RAM 2 KB. 
-4. Battery-backup save NVRAM: 64 KB
+* **RAM:**  214 KB SRAM. <br>
+  * Main 68000 RAM: 64 KB. <br>
+  * Video RAM: 84 KB (Main VRAM 64 KB, Palette memory 16 KB, Fast video sprite RAM 4 KB). <br>
+  * Z80 sound RAM 2 KB. <br>
+  * Battery-backup save NVRAM: 64 KB.
 
 
-5. On-board ROM: 512 KB
-* _Zoom look-up table:_ 128 KB 
-* _Fix layer graphics:_ 128 KB
-* _Z80 sound:_ 128 KB
-* _68000 BIOS:_ 128 KB
+* **On-board ROM**: 512 KB
+  * _Zoom look-up table:_ 128 KB 
+  * _Fix layer graphics:_ 128 KB
+  * _Z80 sound:_ 128 KB
+  * _68000 BIOS:_ 128 KB
 
 
 <p align="center">
@@ -197,9 +197,9 @@ More info about Rendering Logic [here.](https://wiki.neogeodev.org/index.php?tit
 > **NOTE:** We found some controversy between different sources of information such as: [Neo Geo Hardware Specifications](https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up), [Neo Geo Programming Manual](http://furrtek.free.fr/noclass/neogeo/NeoGeoPM.pdf) and [Neo Geo Development Wiki](https://wiki.neogeodev.org/index.php?title=Palettes). But after analyzing the difference between the result of colours that can be shown on the screen range between 3840 and 4096, we realized that some calculations do not take into account the first colour of each palette since it is transparent, but others do. Our conclusion is to stay with the version that transparent colours are not counted as one more colour on the screen, keeping us with the 3840 version.
 
 * **Sound:** The onboard Yamaha YM2610 sound chip gives the system 15 channels of sound. The RAM dedicated to the sound/work from the Z80 is 2 KB.
-1. Four concurrent FM channels (voices), four operators per channel.
-2. Three SSG channels
-3. Only one programmable noise channel.
+  * Four concurrent FM channels (voices), four operators per channel.
+  * Three SSG channels
+  * Only one programmable noise channel.
 
 * **Storage:** The SP-S2 system ROM can handle 8 memory cards sizes from 2KiB up to 16 KiB, but the original SNK-branded memory card was a battery backed 8 bit wide 2 Kib.
 
