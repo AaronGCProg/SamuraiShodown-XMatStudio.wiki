@@ -60,3 +60,5 @@ It features 12 playable characters and has two different fight modes: Player vs 
 * [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)
 * [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
 * [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
+
+> We are not the owners of the information or any image of this wiki. All information about Samurai Shodown and the specified hardware is the property of SNK Corporation, however you can use the information on this wiki for non-commercial projects.
