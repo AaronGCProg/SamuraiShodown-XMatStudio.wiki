@@ -1,7 +1,11 @@
 1. [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home)
 
 2. [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)   
-    2.1 [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre)
+    2.1 [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) <br>
+    2.2 [Similar Games](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#similar-games) <br>
+    2.3 [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
+    2.4 [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) <br>
+    2.5 [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game)
 
 3. [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)
 
