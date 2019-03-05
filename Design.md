@@ -1,6 +1,9 @@
 # Page Index
 
 * [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br><br>
+* [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br><br>
+* [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
+* [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
 
 # Narrative Structure
 
@@ -38,6 +41,15 @@ With this simple story we will enter a world full of violence and honor, where t
 
 * **Charlotte**, a beautiful French woman moved by the investigation of a series of calamities.
 
+
+
+# Analysis of Each Level
+
+
+# Gameplay
+
+
+# Controls
 
 
 
