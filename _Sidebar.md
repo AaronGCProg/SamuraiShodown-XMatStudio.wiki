@@ -9,7 +9,12 @@
     2.4 [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) <br>
     2.5 [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game)
 
-3. [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)
+3. [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)<br>
+   3.1 [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
+   3.2 [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br>
+   3.3 [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br>
+   3.4 [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) 
+
 
 4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
 
