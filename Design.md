@@ -10,6 +10,10 @@ His plan includes using the spiritual energy of the stone “Palenque” of Gree
 
 With this simple story we will enter a world full of violence and honor, where the struggle for victory is the highest aspiration of each of our twelve characters, without counting the final boss Shiro Tokisada Amakusa about whom we have spoken. The twelve characters are defined by: 
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/AaronGCProg/SamuraiShodown-XMatStudio/master/Wiki%20Screenshots/designWiki_captures/1_charactersShodown_NS.png">
+</p>
+
 * **Haohmaru**, a samurai of self-wresteling style that roams the world to seek powerful rivals.
 
 * **Nakoruru**, the most powerful young woman of her tribe who is able to communicate with nature accompanied by her hawk Mamahaha.
