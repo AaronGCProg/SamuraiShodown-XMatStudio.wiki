@@ -5,16 +5,16 @@ Samurai Shodown is known for being a highly competitive game that requires lots 
 
 Furthermore we think that is a very competitive game because it is a fast-paced game based on one-on-one battles in short time spans. So you got a short period to show that you are better than your opponent.
 
-On that basis, Samurai Shodown is a game more focused to hardcore gamers due to it is complexity that accommodates to their greater skill and experience. 
+On that basis, Samurai Shodown is a game made for hardcore gamers due to it is complexity that accommodates to their greater skill and experience. 
 
-Among it’s competence, Samurai Shodown gained reputation for being a fast-paced game. Moreover, the game was focused more in greater and more powerful kicks than combos, unlike we can see in Street Fighter. Furthermore, Samurai Shodown included a Fury system. Everytime a character got damaged, his fury measurer rose up and the character skin turned gradually red. When the fury acumulator was full, the character attack got duplicated.
+Among it’s competence, Samurai Shodown gained reputation for being a fast-paced game. Moreover, the game was focused more in greater and more powerful kicks than combos, unlike in Street Fighter. Furthermore, Samurai Shodown includes a Fury system. Everytime a character gets damaged, his fury measurer rises up and the character skin turns gradually red. When the fury acumulator is full, the character attack damage gets duplicated.
 
 
 ## Genre: 
 
-Samurai Shodown is a fighting game by SNK, named Samurai Spirits in Japan. This video game genre is based around interpersonal combat between a limited amount of characters in which they fight until they defeat their opponents or the timer expires. The fight matches typically consist of several rounds and take place in an arena, where each character has differing abilities but each is relatively viable to choose. This type of games are also action games where two on-screen characters fight each other. In Samurai Shodown you have the option of playing against the A.I. or another Player. 
+Samurai Shodown is a fighting game by SNK, known as Samurai Spirits in Japan. This video game genre is based around interpersonal combat between a limited amount of characters in which they fight until they defeat their opponents or the timer expires. The fight matches typically consist of several rounds and takes place in an arena, where each character has differing abilities but each is relatively viable to choose. These types of game are also action games where two on-screen characters fight each other. In Samurai Shodown you have the option to play against the A.I. or another Player. 
 
-Samurai Shodown is one of the first games in the genre to use the Zoom Out and Zoom In depending on the distance between characters (Comprobar información). This game is also using the common horizontal scroll taking the middle point between the two characters as reference and setting the end of the stage as the maximum camera border displacement. This type of genre requires knowledge about combos and fast responses.
+Samurai Shodown is one of the first games in the genre to use the Zoom Out and Zoom In depending on the distance between characters. This game is also using the common horizontal scroll taking the middle point between the two characters as reference and setting the end of the stage as the maximum camera border displacement. This genre requires knowledge about combos and fast reaction times.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/1_samuraishodownGenre.jpg" width="620" height="280">
 </p>
@@ -36,19 +36,19 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/5_lastBlade_SG.jpg" width="620" height="360">
 </p>
 
-[Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for it is excessive violence as fighters could slice their opponents arms and continue fighting or decapitate your enemies with special death moves.
+[Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for it's excessive violence as fighters could slice their opponents arms and continue fighting or decapitate their enemy with special death moves.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/6_timeKillers_SG.PNG" width="540" height="360">
 </p>
 
-[Kizuna Encounter](https://en.wikipedia.org/wiki/Kizuna_Encounter) (1996)  is a competitive 2D fighting game that also includes weapons in-game. We can see more diversity in this game as some of the weapons are a boomerang, a ball and boxing gloves. The game is characterized for having a tag system that allows you to change your fighter in-game but the game still ends if one of your fighters gets defeated.
+[Kizuna Encounter](https://en.wikipedia.org/wiki/Kizuna_Encounter) (1996)  is a competitive 2D fighting game that also includes weapons in-game. There is more diversity in this game as some of the weapons are a boomerang, a ball and boxing gloves. The game is characterized for having a tag system that allows you to change your fighter in-game but the game still ends if one of your fighters gets defeated.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/7_kizunaEncounter_SG.png?raw=true" width="540" height="360">
 </p>
 
-[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers) (1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
+[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers)(1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/8_darkstalkers_SG.jpg?raw=true" width="640" height="360">
@@ -60,7 +60,7 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/9_guiltyGear_SG.jpg?raw=true" width="640" height="360">
 </p>
 
-Soulcalibur or also called [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery is a game known for being 3D, they also innovated in the concept of throwing your opponents out of the ring to win, in addition to being able to win in a conventional way.
+Soulcalibur or  also known as[Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery is a game known for being 3D, they also innovated in the concept of throwing your opponents out of the ring to win, in addition to being able to win in a conventional way.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/10_soulEdge_SG.jpg?raw=true" width="640" height="360">
