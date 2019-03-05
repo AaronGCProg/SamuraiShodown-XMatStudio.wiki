@@ -60,7 +60,7 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/9_guiltyGear_SG.jpg?raw=true" width="640" height="360">
 </p>
 
-Soulcalibur or  also known as[Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery, is a game known for being 3D, they also introduced the concept of throwing your opponents out of the ring to win, in addition to being able to win in the conventional way.
+Soulcalibur or  also known as [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edge) (1995) in the first delivery, is a game known for being 3D, they also introduced the concept of throwing your opponents out of the ring to win, in addition to being able to win in the conventional way.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/10_soulEdge_SG.jpg?raw=true" width="640" height="360">
