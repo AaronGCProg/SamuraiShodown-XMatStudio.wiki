@@ -30,6 +30,6 @@ With this simple story we will enter a world full of violence and honor, where t
 
 * **Jubei Yagyu**, master of the Shadow Style of Yagyu art, who owes himself completely to Bushido and finds himself investing in the mysteries by order of the shogun.
 
-* Tam Tam, Mayan hero, travels the world to retrieve Palenke’s stone, which is in possession of Amakusa.
+* **Tam Tam**, Mayan hero, travels the world to retrieve Palenke’s stone, which is in possession of Amakusa.
 
-* Charlotte, a beautiful French woman moved by the investigation of a series of calamities.
+* **Charlotte**, a beautiful French woman moved by the investigation of a series of calamities.
