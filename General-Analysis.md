@@ -1,5 +1,10 @@
 # Page Index
 
+* [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) <br><br>
+* [Similar Games](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#similar-games) <br><br>
+* [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br><br>
+* [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) <br><br>
+* [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game) <br><br>
 
 # General Analysis
 
@@ -257,8 +262,8 @@ Chad Okada, considered “The Gaming Lord” at the 90’s, states that Samurai 
 
 <br> <br> 
 ***
-> * Return to [Top](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis).<br> 
-> * Go to the [next page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis).<br> 
+> * Go to the [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design).<br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
 > _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
