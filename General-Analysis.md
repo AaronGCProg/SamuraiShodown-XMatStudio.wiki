@@ -262,7 +262,7 @@ Chad Okada, considered “The Gaming Lord” at the 90’s, states that Samurai 
 
 <br> <br> 
 ***
-> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#page-index).<br> 
 > * Go to the [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design).<br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
