@@ -221,7 +221,57 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 
 ***
 
+## 5. Hanzo Hattori
 
+![Idle Animation Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Ninja Master of the Shadows
+* **Origin:** Dewa, Yamagata, Japan
+* **Academy:** Iga Institute of Ninja Arts and Psychology
+* **Weapon:** The Ninja Blade (Ninjato)
+***
+#### Character Quotes
+   * _When you die, is it cremation or burial?_                         
+   * _To die is not shameful.  But better you than me._                      
+   * _You poseur!  You fake!  Show me the real you._        
+   * _I know that fate is on my side.  But that was too close._                              
+   * _Poor fool.  You don't yet realise... you're dead._     
+   * _Burning with revenge, no one can stop me._       
+   * _It's your pick.  Heaven.  Hell.  But Bermuda is impossible!!_     
+   * _My life is a desert.  My soul is a void.  Happy thought, huh?_    
+***
+
+### Personality
+Hanzo is a serious and condescending man. He is often seen laughing at his enemies in a superior manner. He wants to fight worthy opponents and knows that his fate is to die in battle.
+
+### History
+He is the most powerful of the Iga ninja, employed under the Tokugawa Shogunate. Leading his ninja gang, he specializes in assassination attacks against his enemies. Discover your son, Shinzo, exhibiting mysterious attitudes due to the possession of Amakusa. He fights to save his son, but only manages to recover Shinzo's body. Eventually, Hanzo learns that Shinzo's soul is still in the demonic world so he goes with his wife and his second son, Kanzo, to retrieve it.
+
+#### Ending Scene:
+ Hanzo stands before the stone.  "_Oh no, my Amakusa. Stolen from me by death.  My son... life means nothing to me now. Poor soul.  I shall follow you to death._"  He readies his sword for seppuku (suicide ritual).
+  Suddenly, about five ninjas appear around him.  One of them speaks, "_Wait! We need you to teach us your skills._"  Hanzo contemplates, "_Hmmm._"  The
+  other guy speaks again, "_Do not take this offer lightly._"  "_Very well._"
+  Cut to a small room with a student on the left and a straw target on
+  the right.  Hanzo is by the student and says, "_Act like a volcano and_
+  _blow._"  The student executes a Bakuen-Ryu and immolates the target.
+  The student says "_Yeah!_" and raises his fist in the air.  Hanzo gives
+  a nod of approval.
+
+### Fighting Style
+Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical properties of style rather than its physical fighting techniques. He has the ability to teleport and trick his attackers with a decoy when they hit him. He can also create multiple illusions of himself in the hope of tricking his opponents for an open attack. Subsequently integrates a great emphasis on the grip with broken bones, a feature that follows him in his most recent appearances. When it was introduced for the first time, he and Galford almost reflected in most aspects. As the series progresses, however, Hanzo becomes the slightly slower but more powerful of the two ninja. Its projectile element is fire, while that of its counterpart, Galford, is lightning. You can throw shuriken and use a variety of bombs to stun or damage your enemies.
+
+#### Main Powers
+
+* **Use of Shurikens** - Hanzo is only character in series to use shuriken projectiles.
+* **Pyrotechnical Attacks** - Hanzo uses a variety of fire-based ninja attacks, such as ground fire waves, various applications of normal and flash bombs.
+* **Koppojutsu** - Hanzo can use specific hand-to-hand fighting skills, grabs and acrobatic moves to break the bones of his opponents.
+* **Invisibility** - Hanzo can become invisible at will, in some cases it requires use of flash bomb.
+* **Teleportation** - Hanzo can teleport to short distances.
+
+### Additional Facts
+* Hanzo is a famous ninja, leader of the Iga ninja clan.
+
+***
 
 # Analysis of Each Level
 
