@@ -35,7 +35,7 @@
 
 <br> <br> 
 ***
-> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#page-index).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
 > * Go to the [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
