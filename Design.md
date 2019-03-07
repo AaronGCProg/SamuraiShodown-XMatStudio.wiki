@@ -17,6 +17,42 @@ With this simple story we will enter a world full of violence and honor, where t
 <img src="https://raw.githubusercontent.com/AaronGCProg/SamuraiShodown-XMatStudio/master/Wiki%20Screenshots/designWiki_captures/1_charactersShodown_NS.png">
 </p>
 
+
+## 1. Charlotte
+
+* **Title:** The Noble Revolutionette
+* **Origin:** Versailles, France
+* **Academy:** Taught by French Fencing Tutor
+* **Weapon:** The Laroche (Epee)
+
+#### Character Quotes
+***
+   * _All warriors are not called "sir".  Twit!_                         
+   * _Don't ever talk about my breastplate again!_                      
+   * _You dare confront me?  You are plucky, but, sadly, dead._        
+   * _A woman of my breeding cannot lose._                              
+   * _Au revoir, petit chous.  For I will seize victory from vous._     
+   * _I live to break the grip of tyrants and enslave my enemies._       
+   * _Protecting the honor of my family is my bread and brie..._        
+   * _A fabulous babe with unbeatable moves, I am magnifique._
+***
+
+### Personality
+She is a proud woman, perceived as being something manly for those of her home country since she speaks in the same way as a soldier. Although she is harsh and boastful during the fighting, Charlotte is a gentle and generous nomad traveler who loves her countrymen faithfully. Generally avoids the feminine suits, although it will dress with these if the occasion requires it.
+
+### History
+She is a underage French nobleman who prefers the company of commoners. While traveling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up traveling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
+
+#### Ending Scene:
+ Charlotte stands in front of the rock.  "_Far East tour... what a let_
+  _down!_"  A carrier pigeon flies in.  "_Pierre?  What is this?_"  Charlotte
+  reads the note.  "_Well, uh... A revolution!  I will lead the proles._"
+  Cut to the palace area where an aristocrat is battling with three 
+  peasants with rakes and hoes.  He says, "_Desist all!!  Go back to your_
+  _huts._"  Charlotte rushes in very fast and mows down the noble.  She says, "_We _
+  _face the enemy.  Forward._"  The peasants cheer and follow her.
+
+
 * **Haohmaru**, a samurai of self-wresteling style that roams the world to seek powerful rivals.
 
 * **Nakoruru**, the most powerful young woman of her tribe who is able to communicate with nature accompanied by her hawk Mamahaha.
@@ -39,7 +75,6 @@ With this simple story we will enter a world full of violence and honor, where t
 
 * **Tam Tam**, Mayan hero, travels the world to retrieve Palenke’s stone, which is in possession of Amakusa.
 
-* **Charlotte**, a beautiful French woman moved by the investigation of a series of calamities.
 
 
 
