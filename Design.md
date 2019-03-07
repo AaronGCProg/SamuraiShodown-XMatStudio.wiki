@@ -70,7 +70,7 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 
 ## 2. Earthquake
 
-![Idle Animation Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/CharlotteIdle.gif)
+![Idle Animation Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/EarthquakeIdle.gif)
 
 * **Title:** The Texan Ninja Anachronism
 * **Origin:** Texas, U.S.A
@@ -104,44 +104,122 @@ He is a Texan who had trained under the same teacher as ex-sailor Galford, Ayame
   _boss_".  Earthquake says something like "_Let's go, rogues._"  They may disappear.
 
 ### Fighting Style
-Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which traveled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargable projectile.
+One of Earthquake's earliest advantages over several fighters was the incredible reach of his kusarigama, reaching fighters from nearly the other side of the field without too much trouble. His main move was to spin rapidly and travel across the screen. His attacks are powerful but slow and his height makes him an easy target if he missed. His moves were also limited, making it sometimes difficult to catch quick characters. In Samurai Shodown II, he gained more ninjutsu techniques to better compensate for his weaknesses such as teleporting, fire breathing, and illusions. He also cannot be tossed into the air like other characters; if the throw command is used against him, a unique attack animation is substituted instead. If needed, he can also fight opponents with his farts and burps.
 
 #### Main Powers
 
-* **Multiple Attacks** - Charlotte can deliver several slashes at once.
-* **Energy Projectile** - Charlotte can fire a triangular projectile of energy.
-* **Sense** - Charlotte can sense the presence of people nearby.
-* **Energy Attacks** - Charlotte can put energy in her blade.
+* **Fire Breathing** - Earthquake can shoot fire from his mouth.
+* **Poisonous Gas** - Earthquake can emit venomous gases from his burps or farts.
+* **Teleport** - Earthquake can teleport short distances above his opponent.
 
 ### Additional Facts
-* Charlotte clearly uses a weapon without a blade.  According to many sources, weapons like the foil and the epee were only made way after the time frame of Samurai Shodown.
-
+* Earthquake may possibly be a reference to Mr. Pogo, a wrestler mostly prominent in the '90s. Mr. Pogo was overweight and noted for his cruelty, carrying a kusarigama into the ring and breathing fire on his opponents. In addition, Mr. Pogo wore a jagged blue facepaint pattern, was considered a greedy mercantile wrestler who would only follow the money, and first got his claim to fame wrestling as a villainous ninja in Texas wrestling shows.
 
 ***
 
+## 3. Galford & Poppy
 
-* **Haohmaru**, a samurai of self-wresteling style that roams the world to seek powerful rivals.
+![Idle Animation Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/GalfordIdle.gif)
 
-* **Nakoruru**, the most powerful young woman of her tribe who is able to communicate with nature accompanied by her hawk Mamahaha.
+* **Title:** The Ninja Knight Without a Cause
+* **Origin:** San Francisco, California, U.S.A
+* **Academy:** Koga-Ninja School
+* **Weapon:** The Blade of Justice (Ninjato)
+***
+#### Character Quotes
+   * _My eyes are blue, but I know Samurai's Spirits._                         
+   * _I have long desired to fight with you.  Come now!_                      
+   * _Hit me with your best shot!_        
+   * _Boy, that was a close one, eh, Poppy?  "Woof!"_                              
+   * _Maybe I should get back to basics and cut the flash... Naaahhh!_     
+   * _Boy!  Meet me when you can lift your sword, wimp!_       
+   * _Another legend is born, eh Poppy?  Woof.  Woof._        
+***
 
-* **Hanzo Hattori**, a very rigorous Iga Ninja who trains to improve the maximum, which travels because Amakusa has retained the soul of his son.
+### Personality
+Contrary to the seriousness of his fighting style, Galford is an optimistic and cheerful person, and is the most lighthearted of franchise's ninja characters. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He also regrets leaving his mother and sisters, aware that he was supposed to help the family's income and protect them as the "man of the house", but knows that he cannot rest until justice has been served.
 
-* **Galford**, coming from San Francisco, accompanied by his dog Poppy whom he uses on the battlefield.
+### History
+His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfill his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
 
-* **Wan-Fu**, general of the Qing Dynasty, uses a large sword and looks for warriors to join his cause.
+#### Ending Scene:
+ Flash to Amakusa's stage with galford in a pose without his sword.
+  "_Whew that was a tough battle._"  Amakusa's ball floats down.  "_So this _
+  _was the source of the madness_" Galford does an AB slash and shatters the 
+  ball.   A light beams down, much like the one Amakusa uses when he 
+  dissapears, and another Amakusa, not as dangerous looking, says "Now the 
+  spell is broken. Be praised."  Then he disappears, as 3 small poppies 
+  join Galford and Poppy.  "_We're history. Let's go Poppy._" as he leaps to 
+  the upper left and the dogs follow.
 
-* **Ukyo Tachinaba**, who looks for a bouquet of flowers for the woman of his life who is involved in a fight.
+### Fighting Style
+When first introduced, he and Hanzo nearly mirrored each other in several aspects such as confusing foes with teleportation, illusions, and surprise piledriving. His main deviation from Hanzo is the addition of his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As the series progresses, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the creators, differentiates from Hanzo's fire as it only flies horizontally straight rather than traveling along the ground in a slinky-like motion. In the later games this projectile is changed to a quick execute but long recovery move and Hanzo's to be the opposite.
 
-* **Kyoshiro Senryo**, an actor Kabuki.
+#### Main Powers
 
-* **Genan Shiranui**, a warrior of the Shiranui clan, a kind of green ogre with powerful claws.
+* **Use of Kunai** - Galford is the only character in the series to use kunai.
+* **Electrokinesis** - Galford can infuse his attacks with electricity.
+* **Teleport** - Galford can teleport short distances above his opponent.
+* **Bushin** - With Poppy, Galford can create a mirror image of himself and attack his opponent from both sides.
 
-* **Earthquake**, a ninja from Texas who travels the world to get rich.
+### Additional Facts
+* Nakoruru and Galford are the first fighting game characters who fight alongside their pets in battle.
+* When he first came to Japan, his primary objective was to separate the facts and myths about ninja. He also wanted to try eating octopus.
 
-* **Jubei Yagyu**, master of the Shadow Style of Yagyu art, who owes himself completely to Bushido and finds himself investing in the mysteries by order of the shogun.
+***
 
-* **Tam Tam**, Mayan hero, travels the world to retrieve Palenke’s stone, which is in possession of Amakusa.
+## 4. Gen-An Shiranui
 
+![Idle Animation Gen-An](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/GenanIdle.gif)
+
+* **Title:** The Taloned Fiend
+* **Origin:** Onigome Isle
+* **Academy:** Doom Bwee Bway Academy of Manicure
+* **Weapon:** Azami (Iron Claws)
+***
+#### Character Quotes
+   * _If you think I'm ugly, look at you after this._                         
+   * _Will I get some of your estate?_                      
+   * _If I lose, you can go.  If you lose, I can go.  Simple._        
+   * _Don't look so sad.  You'll get used to the afterlife._                              
+   * _My face may look bad, but your breath smells horrible._     
+   * _No one calls me freak and lives!  No one but my wife, that is._       
+   * _Your clothes and talons, toad!  Ooh a perfect fit._     
+   * _Heh, heh, heh.  Come black magic, walk with me._    
+***
+
+### Personality
+Genan is the typical supremely confident but awkward buffoon character of the saga, declaring himself a king when he is really a simple henchman among the masses. It is violent enough to claim to represent a threat to humanity, but a strong blow or a major power will make it go back quickly to your home. Despite his bold proclamations for the cause of evil, Genan is really a cheerful character who only wants the best for his family.
+
+### History
+He is a member of the enigmatic Shiranui Clan, one that follows the "path of darkness". He seeks to illuminate his progress in the "path of evil". To this end, he travels throughout Japan, killing anyone he can. However, in his travels, he meets an unknown female ninja (who looks a lot like Mai) and is killed. 
+
+#### Ending Scene:
+ Gen-An says, "_The same path as I, yet not as good._"  (Gen-An and 
+  Amakusa are both sorcerors)  A skinny, greenish woman walks in on the 
+  left.  He sees her and says, "_Azami!  The path of a sorceror is not for _
+  _woman.  Scram!_"  She cries out, "_Gen-An!_"  He turns his back on her and 
+  cries a little, then leaps off.  Cut to the cave area where we see him 
+  and Mai Shiranui.  He says, "_You'll get no favors from me._"  She replies, 
+  "_Stop whining and attack!_"  Gen-An executes a Butcher Thrust, but is 
+  stopped by Mai's flame fandango technique.  Gen-An cries out and falls 
+  to the ground.  His last word is, "_A... Azami_".  The screen darkens and 
+  it says, "_1858 - Gen-An Shiranui dies_".
+
+### Fighting Style
+Fight with a claw, which can also be extended with a hidden chain. It can also release poisonous gas to its adversaries. One of the most notable advantages over other characters is the unusual priority of their kicks. Players can easily combine them and counteract most attacks.
+
+#### Main Powers
+
+* **Poisonous Gas** - Genan can imbibe a potion and puff a cloud of poisonous gas at his opponents.
+* **Fiery Roll** - Genan can surround his body with a fiery energy and charge at his opponents with a roll attack.
+* **Harpoon Claw** - Genan can shoot his claw at an opponent and then pull them towards him via a hidden chain connected to his claw.
+* **Replacement Dummy** - Genan can shed his skin for a quick escape to fool his opponents.
+
+### Additional Facts
+* Azami is the name of his weapon and his wife's name too.
+
+***
 
 
 
