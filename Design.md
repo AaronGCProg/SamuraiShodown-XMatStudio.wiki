@@ -848,7 +848,7 @@ was nowhere to be found.
 
 <br><br><br>
 
-> Although the information is official video game, some data such as ages, weights and related heights do not make sense scientifically, as well as other data in the stories of the characters.
+> Although the information is official from the video game, some data such as ages, weights and related heights do not make sense scientifically, as well as other data in the stories of the characters.
 
 <br><br>
 
