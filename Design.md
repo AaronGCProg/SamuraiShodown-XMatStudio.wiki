@@ -760,7 +760,7 @@ A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game a
 
 ## FINAL BOSS - Shiro Tokisada Amakusa
 
-![Idle Animation Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/AmakusaIdle.gif)
 
 * **Title:** The Child of God
 * **Origin:** Nagasaki
