@@ -512,59 +512,227 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 
 ![Idle Animation Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
 
-* **Title:** The Angel-faced Eagle Handler
-* **Origin:** Hokkaido, Japan
-* **Academy:** The Running Deer Academy of Dance and Judo
-* **Weapon:** Hahamama Katana (Kodachi)
+* **Title:** The Incan Avenger
+* **Origin:** Green Hell
+* **Academy:** Babalooh Bula Bula College - School of Scimitar Twirling
+* **Weapon:** Hengehangezanga (Kora)
 
 ***
 #### Character Quotes
-   * _By the mountain gods, victory will be mine._                         
-   * _Scourge of the Ainu, prepare to die!_                      
-   * _If you're going to copy me, at least be prettier about it!_        
-   * _Against my Hokkaido Hurricane attack, you didn't have a chance._                              
-   * _Daring to strike a lady?  Think it over in traction._     
-   * _With the mountain gods protecting me, I can't lose._       
-   * _Strength.  Beauty.  I am without equal in God's kingdom._     
-   * _Whoever defiles the body of nature shall feel my wrath._    
+   * _I am strong.  You are weak.  You will lose. Questions?_                         
+   * _No matter where you hide, my spear will find you._                      
+   * _Your eyes are a warrior's.  Your clothes... well._        
+   * _Feel the rhythm of the samba.  Chika cha chika cha Babalooh._                              
+   * _My boiling blood bubbles for battle._     
+   * _My spirit burns like the sun, and I shall dry you like a prune._       
+   * _Awo-awo-woo-woo!  I salute your noble death._     
+   * _Oh! Quetzalcoatl, I am yours for eternity._    
 ***
 
 ### Personality
-Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated in her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
+Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys peace and spends the time with his sister. Like other Green Hell residents, he worships the gods as his savior, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
 
 
 ### History
-At 15, she and Rimururu are playing in the forest when Mamahaha flies in holding her father's sword. Sensing her father was in danger, she apologized to Rimururu and leaves. Upon reaching Hinowa, Nakoruru tells Gaoh that his war is hurting the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
-
-She continues to fulfill this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
+He is the greatest warrior and hero of his village, Green Hell. Hearing from the village elders that their sacred artifact is missing, he takes the responsibility of retrieving their stolen treasure, the mysterious jewel called the "Palenke Stone" (named after Palenque). He retrieves it and returns peace to his village. He also protects his village from Amakusa a second time, but fails to prevent the thievery of the village's second artifact, the "Tangiers Stone". As divine punishment, he is transformed into a chimpanzee, Paku Paku. In this form, he helps his younger sister Cham Cham recover both stones for his village. 
 
 #### Ending Scene:
- It shows Nakoruru with the hawk on her shoulder..it is panting like 
-  crazy, and she says, "_Thou foul despoiler of nature.  Thou just desserts._" 
-  A ton of animals come in, including bunnies and even a poppy or two.  She
-  says, "_That done, I return to fair Kamui Koran (not too shure on the last
-  word)_".  Cut to Nakoruru's stage.  Nakoruru's dressed in a full robe and
-  is walking towards the old men.  She jumps in the air before she gets to
-  the men, lifting the dress and showing her rather skinny legs.
+ Tam Tam says, "_The Pherenx stone!  At last I have recovered it._" _I am
+  Tam holds Amakusa's sphere and teleports back to South America._ " Quetzalcoatl, restore light to out land once again.  The sphere moves 
+  throughout huts of various people, healing the sick and invigorating 
+  the old.  "_Oh, well.  Now that things are back to normal, I guess I can
+  get rid of this._"  Tam Tam throws off his mask.  The mask flies off, but
+  it is at such an angle that you still can't see his face.
 
 ### Fighting Style
-Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahaha (in "Shura/Slash") or a wolf named Shikuru (in "Rasetsu/Bust" form and later Rera). To compensate for her short weapon range, players must rely on her speed to punish her opponents' mistakes. She can also recover from her moves a little quicker than other characters, making it easier for her to hit-and-run during fights. To balance her out with the rest of the cast, her attack strength is slightly weaker than most fighters. Her move set usually incorporates slightly longer ranged attacks that project her or her animal companions to her foes so her attack range isn't limited to her sword. She can also reflect projectiles with the move, Kamui Ryusei.
+Tam Tam rarely stands at his full height during fights, staying in a crouched position nearly the entire fight. He can use the length of his limbs and scimitar to stop opponents in their tracks with his light attacks being some of the quickest and longest ranged attacks in the game. He can also protect himself by throwing skulls, spitting out anti-air fireballs, and spinning in a split-kick move. His trademark skill is his defensive crouching stance, which can switch between either a low sweeping slash or unique jumping slash. Tam Tam's greatest flaw is slow speed, most apparent to players when he jumps, along with his lengthy animations, as they easily telegraph most of his special moves. Players who play Tam Tam should have a firm grasp of their opponent's moveset and use its flaws to their greatest advantage.
 
 
 #### Main Powers
 
-* **Listening to Nature** - Nakoruru can hear and sense nature's voice. In other media, this power also includes sensing the spirits of people or nature.
-* **Energy Slash** - Nakoruru's weapon can be fueled with ki energy.
-* **Reflector** - With the power of her cloak, Nakoruru can reflect a projectile back to its sender.
-* **Healing** - With the power of nature, Nakoruru can heal wounds.
+* **Fire Breathing** - Tam Tam can shoot a fire projectile from his mouth.
+* **Multiple Attacks** - Tam Tam can spin his sword or himself for multiple hits.
 
 ### Additional Facts
-* Nakoruru is one of the Ainu, Japan's indigenous people.  In 1788, the Ainu still dominated Hokkaido and had not been subdued.  Today, several thousand Ainu remain.  
+*  Although Tam Tam is supposed to be Incan, the god he refers
+     to, Quetalcoatl, is Aztec.  He resembles a Maori, which is from New 
+     Zealand. 
 
-* Nakoruru's hawk is called Mamahaha.  Her father's name is Hahamama.
+* Basically, Tam Tam is 
+     a mix of many different histories and origins and has no one, 
+     historically correct basis.
 
 ***
 
+
+## 11. Ukyo Tachibana
+
+![Idle Animation Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Merciless Samurai Heart-throb
+* **Origin:** Gairyu Isle
+* **Academy:** Jinsume Surgeon's College
+* **Weapon:** The Blade of Narcissus (Iaito)
+
+***
+#### Character Quotes
+   * _Clear your thoughts and you might win.  Not!_                         
+   * _Stop shaking!  One slash and it's all over._                      
+   * _Hey!  That's my face!  You're meat, beanhead._        
+   * _You almost scratched my perfect face!  Oooh, to think of it._                              
+   * _A perfect attack and deadly handsome.  I am too much!_     
+   * _The moment I drew my sword, the fight was over.  Ho-hum._       
+   * _Even if you imitate me, you still can't get a date._     
+   * _Life is like a stewed peach in a lot of syrup.  Ukyo._    
+***
+
+### Personality
+He is the embodiment of a Japanese gentleman of the 1700s. As an archaic show of romanticism, he often composes haiku to best describe his thoughts during and after fights to avoid sounding brash. His poetry, however, is often omitted in most of the English translations.
+
+
+### History
+Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status, but continues to fight for her as a show of love for her. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
+
+#### Ending Scene:
+ Ukyo looks at the screen with a big grin on his face.  He 'says', "!"
+  The women that have been following him everywhere enter stage left.  They
+  call out, "_Sir Ukyo!  What a hunk!_"  He turns away and walks to the right 
+  side where a woman in a red kimono is staring at him (it's his girlfriend 
+  Kei Odagiri).  She says, "_What?  What are you doing here?_"  Ukyo turns to
+  her and says, "_To present you with these._"  He pulls out some long-stemmed
+  flowers and tosses them at her.  As they fly towards her, he draws out his 
+  sword, twirls it, and trims the stems.  The flowers land neatly around her 
+  head.
+
+### Fighting Style
+Ukyo is relatively defensive, relying on his quick sword strikes to punish his opponents' mistakes. Much of it focuses on quick draws of both battōjutsu and iaijutsu; in older games, Ukyo's stance was rather unique since it faced towards the background, while in later games it has been developed more into being akin to a battōjutsu-styled stance; both examples were stances that had him somewhat facing away from his foe (most likely due to his tuberculosis) which was a unique thing at the time in fighting games.
+
+
+#### Main Powers
+
+* **Quick Draw** - Ukyo can draw and sheath his sword at quicker rate than other characters.
+* **Multiple Attacks** - Ukyo can deliver several slashes at once.
+* **Fire Projectile** - Ukyo has the ability to project a fiery image of a swallow.
+* **Reflector** - Ukyo can reflect a projectile back to its sender.
+* **Energy Attacks** - Ukyo can fuel his sword with ki energy.
+* **Afterimage** - Ukyo can give off afterimages of himself via illusions.
+
+### Additional Facts
+*  Ukyo is based on Kojiro Sasaki, rival of Musashi Miyamoto.
+
+***
+
+## 12. Wan Fu
+
+![Idle Animation Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Demon King of the Continents
+* **Origin:** Seian, China
+* **Academy:** Jinsume Surgeon's College
+* **Weapon:** The Scimitar of Slice (Scimitar)
+
+***
+#### Character Quotes
+   * _The name's Wan Fu.  King Wan Fu._                         
+   * _Life's a dream, and it's morning for you._                      
+   * _Long time no see, bro!  Let's dance our way to heaven._        
+   * _I thought I was dead.  But then, I think I'm Cleopatra, too._                              
+   * _For everyone to remember: I am Wan Fu.  Hear me roar._     
+   * _Think of the glory.  Cut me down, and live forever in legend._       
+   * _Forgive me brothers.  Forget me not in that eternal sleep._     
+   * _I'm more than you expect, pal!  And it's not just the weight._    
+***
+
+### Personality
+Wan-fu is a man easily moved into action by anger. He is brash and impatient though he means well in the end. He is an old-fashioned warrior, finding respect for others only through learning their worth in battle.
+
+
+### History
+He hails from a powerful family that resides in China and acts as a general in the Qing Dynasty. With his cunning battle strategies and powerful army, Wan-fu seeks to unify all of China. Hearing news of "powerful warriors" gathering in Japan, he sets out in hopes of recruiting them. After Amakusa's defeat, he fails to find any "powerful warriors". A prophet appears before the furious Wan-Fu and informs him of the existence of the "Seed of Destruction", which, in exchange for one's soul, can allow its possessors to rule the world. Determined to find it all costs, as his hope of uniting China would no longer be a mere dream, he leaves his homeland again to obtain it.
+
+
+#### Ending Scene:
+ Wan-fu folds his arms in disgust and says, "_No worthy adversary was
+  to be found in Japan._"  He pauses, then continues, "_...no warriors,
+  only sushi._"  Cut to his palace - a Chinese soldier carrying a spear 
+  runs in, kneels and says, "_Lord Wan Fu!  The enemy is attacking and have
+  breached our front!_"  Another comes in, kneels, and says, "_Sire!  The
+  enemy has reached Jyu-ri and is approaching!_"   Wan Fu nods and says 
+  "_Very well.  I shall enter the fray myself._"  Picking up his sword, he 
+  runs off saying, "_Come fools, feel my wrath!_"  The screen dims, and 
+  it shows, "The fight was over.  Few people remember Wan Fu now."
+
+### Fighting Style
+A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a dao, or a Chinese saber. His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently ripped off from a temple. His weapon changes again to a chúi, or a metallic mace, in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can fling his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
+
+
+#### Main Powers
+
+* **Fiery Throw** - Wan-fu can throw his weapon as a projectile to his opponents.
+* **Fiery Attacks** - Wan-fu can tip his attacks with flame.
+* **Above average strength** - Wan-fu is a very strong man, capable of lifting a man with only one hand.
+
+### Additional Facts
+*   He is one of the few characters in the series to have a "joke" ending that breaks the fourth wall.
+
+***
+
+## FINAL BOSS - Shiro Tokisada Amakusa
+
+![Idle Animation Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Child of God
+* **Origin:** Nagasaki
+* **Academy:** Unknown
+* **Weapon:** Magic Sphere
+
+***
+#### Character Quotes
+   * _I awake from 100 years of sleep to kick some butt!_                         
+   * _Tokugawa, you filth!  I stab at thee._                      
+   * _Know my vengeance, you murderer of my ancestors._        
+   * _You fight well.  But my ambition will be realised!_                              
+   * _You seek me?  I am touched!  Come now.. and die!_     
+   * _Come on, come on!  I promise to kill you quickly!_       
+   * _Come, let me cure you of the disease called life._     
+   * _My power will bring you to your god.  Abayo!_   
+   * _My religion says all men are equal.  Peasant!_     
+   * _Kneel before me and be saved.  Not!  Die, fool.  Hahahaha!_    
+   * _Why not accept your end?  This battle bores me._   
+***
+
+### Personality
+He's a mad and vengeful spirit, resurrected by Ambrosia as a being of destruction to put up a new world order. Once he is relieved of the dark god's possession, he reverts to his living persona as a kind and merciful soul of righteous constitution. He is a narcissist by nature, which is what originally lured him to Ambrosia's temptations.
+
+
+### History
+Prior to the events of Samurai Shodown, Amakusa is resurrected by the dark god Ambrosia; he uses the body of Shinzo Hattori (one of Hanzo's sons). His main plot involves him stealing the Palenke stone, which he intended to use to bring Ambrosia to the mortal world.
+
+
+### Fighting Style
+Amakusa fights his opponents by attacking them with a levitating gem. He can direct the gem with an impressive range, able to smash his enemies from the air and ground level from nearly any distance easily. At times, his gem may not compensate for opponents close to him so he also has hand attacks that often involve a multi-hitting slap attack. To confuse his adversaries, he may also teleport and hover above them before diving upon them with a damaging attack. 
+
+He also projects fiery projectiles in the image of demons or electric balls to his foes, making him a formidable long-distance fighter. He has slow jumping speed and can be laggy in the air, but possesses powerful basic attacks in exchange. Also, he can triangle jump. Being up-close to your opponent can be a problem when playing as Amakusa, so he tends to play a mostly keep-away game, and relying on reflexes to attack or counterattack.
+
+
+#### Main Powers
+
+* **Levitation** - Amakusa has the power to levitate his weapon and other characters off the ground.
+* **Teleport** - Amakusa can teleport himself.
+* **Multiple Attacks** - Amakusa can deliver several slaps at once.
+* **Fire Projectile** - Amakusa has the ability to project a fiery image of a demon.
+
+### Additional Facts
+*    Amakusa really existed.  He was called "Child of God" and led Christians
+in rebellion against the oppressive Japanese government of the time.
+They crushed much of the government's army, which was previously thought
+impossible.  However, their luck turned bad and they were forced into a
+last stand at a fortress, which only ended after most of the rebels had
+died of starvation.  When the army stormed the fortress, Amakusa's body
+was nowhere to be found.
+
+
+***
 
 # Analysis of Each Level
 
