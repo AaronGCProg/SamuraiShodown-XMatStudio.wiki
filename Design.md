@@ -22,6 +22,11 @@ With this simple story we will enter a world full of violence and honor, where t
 
 ![Idle Animation Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/CharlotteIdle.gif)
 
+* **Height:** 182 cm
+* **Weight:** 50 kg
+* **Age:** 27 years
+* **Blood type:** B
+
 * **Title:** The Noble Revolutionette
 * **Origin:** Versailles, France
 * **Academy:** Taught by French Fencing Tutor
@@ -68,9 +73,16 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 
 ***
 
+
+
 ## 2. Earthquake
 
 ![Idle Animation Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/EarthquakeIdle.gif)
+
+* **Height:** 285 cm
+* **Weight:** 625 kg
+* **Age:** 29 years
+* **Blood type:** A
 
 * **Title:** The Texan Ninja Anachronism
 * **Origin:** Texas, U.S.A
@@ -117,9 +129,16 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 
 ***
 
+
+
 ## 3. Galford & Poppy
 
 ![Idle Animation Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/GalfordIdle.gif)
+
+* **Height:** 178 cm
+* **Weight:** 63 kg
+* **Age:** 20 years
+* **Blood type:** O
 
 * **Title:** The Ninja Knight Without a Cause
 * **Origin:** San Francisco, California, U.S.A
@@ -168,9 +187,16 @@ When first introduced, he and Hanzo nearly mirrored each other in several aspect
 
 ***
 
+
+
 ## 4. Gen-An Shiranui
 
 ![Idle Animation Gen-An](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/GenanIdle.gif)
+
+* **Height:** 150 cm
+* **Weight:** 67 kg
+* **Age:** 26 years
+* **Blood type:** Different from human blood
 
 * **Title:** The Taloned Fiend
 * **Origin:** Onigome Isle
@@ -221,9 +247,17 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 
 ***
 
+
+
+
 ## 5. Hanzo Hattori
 
 ![Idle Animation Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Height:** 179 cm
+* **Weight:** 60 kg
+* **Age:** 34 years
+* **Blood type:** A
 
 * **Title:** The Ninja Master of the Shadows
 * **Origin:** Dewa, Yamagata, Japan
@@ -277,7 +311,12 @@ Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical p
 
 ## 6. Haohmaru
 
-![Idle Animation Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HahomaruIdle.gif)
+
+* **Height:** 173 cm
+* **Weight:** 64 kg
+* **Age:** 25 years
+* **Blood type:** A
 
 * **Title:** The Invincible Samurai Sake Expert
 * **Origin:** Gairyu Isle, Japan
@@ -337,9 +376,15 @@ Much of his fighting style revolves around fencing based on power, and seems to 
 ***
 
 
+
 ## 7. Jubei Yaggu
 
-![Idle Animation Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/JubeiIdle.gif)
+
+* **Height:** 186 cm
+* **Weight:** 71 kg
+* **Age:** 39 years
+* **Blood type:** O
 
 * **Title:** The Emperor's Secret Servant
 * **Origin:** Tosa, Kochi, Japan
@@ -394,12 +439,19 @@ He fights with a katana plus wakizashi set making use of slow, powerful strikes.
 
 ***
 
+
+
 ## 8. Kyoshiro Senryo
 
-![Idle Animation Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/KyoshiroIdle.gif)
+
+* **Height:** 164 cm
+* **Weight:** 60 kg
+* **Age:** 30 years
+* **Blood type:** B
 
 * **Title:** The Kabuki Master
-* **Origin:** Tokyo, Japan
+* **Origin:** Edo, Japón
 * **Academy:** Kabuki College of Dramatics and Stage Chewing, Edo Campus
 * **Weapon:** Shishi Ha (Naginata)
 
@@ -450,9 +502,17 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 
 ***
 
+
+
+
 ## 9. Nakoruru & Mamahaha
 
-![Idle Animation Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/NakoruruIdle.gif)
+
+* **Height:** 154 cm
+* **Weight:** 46 kg
+* **Age:** 17 years
+* **Blood type:** AB
 
 * **Title:** The Angel-faced Eagle Handler
 * **Origin:** Hokkaido, Japan
@@ -508,9 +568,15 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 ***
 
 
+
 ## 10. Tam Tam
 
-![Idle Animation Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/TamTamIdle.gif)
+
+* **Height:** 285 cm
+* **Weight:** 55 kg
+* **Age:** 19 years
+* **Blood type:** A
 
 * **Title:** The Incan Avenger
 * **Origin:** Green Hell
@@ -565,9 +631,15 @@ Tam Tam rarely stands at his full height during fights, staying in a crouched po
 ***
 
 
+
 ## 11. Ukyo Tachibana
 
-![Idle Animation Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/UkyoIdle.gif)
+
+* **Height:** 180 cm
+* **Weight:** 41 kg
+* **Age:** 24 years
+* **Blood type:** AB
 
 * **Title:** The Merciless Samurai Heart-throb
 * **Origin:** Gairyu Isle
@@ -622,9 +694,16 @@ Ukyo is relatively defensive, relying on his quick sword strikes to punish his o
 
 ***
 
+
+
 ## 12. Wan Fu
 
-![Idle Animation Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+![Idle Animation Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/WanFuIdle.gif)
+
+* **Height:** 202 cm
+* **Weight:** 113 kg
+* **Age:** 83 years
+* **Blood type:** O
 
 * **Title:** The Demon King of the Continents
 * **Origin:** Seian, China
@@ -676,6 +755,8 @@ A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game a
 *   He is one of the few characters in the series to have a "joke" ending that breaks the fourth wall.
 
 ***
+
+
 
 ## FINAL BOSS - Shiro Tokisada Amakusa
 
@@ -731,8 +812,11 @@ last stand at a fortress, which only ended after most of the rebels had
 died of starvation.  When the army stormed the fortress, Amakusa's body
 was nowhere to be found.
 
-
 ***
+
+
+> Although the information is official video game, some data such as ages, weights and related heights do not make sense scientifically, as well as other data in the stories of the characters.
+
 
 # Analysis of Each Level
 
