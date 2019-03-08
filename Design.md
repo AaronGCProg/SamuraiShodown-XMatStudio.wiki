@@ -1,7 +1,7 @@
 # Page Index
 
 * [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
-   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#charlotte)
+   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design##charlotte)
    * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#earthquake)
    * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#galford-&-poppy)
    * [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
