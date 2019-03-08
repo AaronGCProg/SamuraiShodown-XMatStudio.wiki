@@ -18,7 +18,8 @@ With this simple story we will enter a world full of violence and honor, where t
 </p>
 
 
-<br>
+<br><br>
+
 ## 1. Charlotte
 
 ![Idle Animation Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/CharlotteIdle.gif)
