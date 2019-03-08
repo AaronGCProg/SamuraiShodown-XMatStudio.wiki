@@ -15,7 +15,7 @@
    * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu)
    * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa)
 
-<br><br>
+<br>
 
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br><br>
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
