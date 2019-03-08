@@ -1,6 +1,6 @@
 # Page Index
 
-* [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br><br>
+* [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
    * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#charlotte)
    * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#earthquake)
    * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#galford-&-poppy)
@@ -15,7 +15,7 @@
    * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
    * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
 
-<br><br><br>
+<br><br>
 
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br><br>
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
