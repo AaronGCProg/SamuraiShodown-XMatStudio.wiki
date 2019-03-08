@@ -337,6 +337,235 @@ Much of his fighting style revolves around fencing based on power, and seems to 
 ***
 
 
+## 7. Jubei Yaggu
+
+![Idle Animation Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Emperor's Secret Servant
+* **Origin:** Tosa, Kochi, Japan
+* **Academy:** Yagyu Institute of the Sabre and Brush
+* **Weapon:** Yamato Blade and Iron Tiger Dagger (Daisho)
+
+***
+#### Character Quotes
+   * _Don't be afraid of what I hold in my hands._                         
+   * _No, I'm not related to that guy in Fatal Fury!_                      
+   * _Wouldn't you like to be a Yagyu too?_        
+   * _Come, come, my friend.  All lives must come to an end._                              
+   * _Hey, you're not bad.  You're not very good, either._     
+   * _I'm too fast.  No?  Then why's your leg on the ground._       
+   * _How sad.  I bet you even thought you could win._     
+   * _No one can equal to me. Wah hah hah hahh!_    
+***
+
+### Personality
+He is a hardened and experienced warrior who is loyal to the Tokugawa shogunate even as a ronin. He also likes to see potential in younger warriors and encourages them to one day overcome him. Unlike his comrade in arms, Hanzo, Jubei is a more care-free man when off duty who enjoys times of peace with a hearty laugh.
+
+### History
+He teaches swordsmanship to the Tokugawa clan, with Yoshitora Tokugawa as his last disciple. He goes to retrieve the delinquent heir after Yoshitora's father (implied to be Tokugawa Ieharu) passes away. He decides to become a ronin (a lordless samurai) by the time Samurai Shodown takes place, abandoning the strict and regulated life of the dojo and Japanese nobility, to pursue personal enlightenment. Throughout the series, Jubei is hired by the shogunate to kill the demons and other possible threats that wander Japan.
+
+His role is as a sensei to his own dojo and an agent to the bakufu (the then Japanese government). He asks the party to further his investigation for him since he has to teach the lord's sons swordsmanship. In the second chapter, he suffers a mortal blow from one of Mizuki Rashojin's minions, Agon, and his spirit gets sucked into one of the Evil Bells.
+
+#### Ending Scene:
+ Jubei sheathes his weapons.  "_Unh. I thought I had found a worthy
+  opponent._"  The guy who kept running in the background delivering food,
+  money and bombs appears.  Jubei asks, "_You are?_"  The guy says, "_Pardon
+  sire. My sister was abducted by Amakusa._"  His sister, in a red kimono,
+  comes in from the right.  "_I brought you this._"  The man hands Jubei a 
+  letter and says, "_A thousand pardons.  I know I got in your way before. 
+  Please forgive me._"  The letter says  "_Rui Shosetsi terrorizes Roshiki _
+  _Castle._"  He looks up, laughs, and says, "_My legend begins a new chapter!_"
+  He then puts on a big round straw hat and as he crouches to run off, the
+  screen blacks out...
+
+### Fighting Style
+He fights with a katana plus wakizashi set making use of slow, powerful strikes. Early in the series, he became well known by players for his armed parrying move, a command that could counter certain strikes from his foes if timed correctly. 
+
+
+#### Main Powers
+
+* **Multiple Attacks** - Jubei can deliver several slashes at once.
+* **Rising Sword Charge** - Jubei charges at an opponent, ramming with his shoulder for multiple hits, then finishes by leaping into the air and striking with his katana for weapon damage.
+* **Moonlight Projectile** - By reflecting the moonlight off his blade, Jubei can send a small wave of light along the ground toward his opponent. If he gathers more energy, he can release it as a large pillar of light.
+* **Yagyu Mind Eye** - A special technique allowing Jubei to instantly counterattack his opponents.
+
+### Additional Facts
+* Jubei was an advisor to the shoguns and a renowned swordsman.
+
+***
+
+## 8. Kyoshiro Senryo
+
+![Idle Animation Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Kabuki Master
+* **Origin:** Tokyo, Japan
+* **Academy:** Kabuki College of Dramatics and Stage Chewing, Edo Campus
+* **Weapon:** Shishi Ha (Naginata)
+
+***
+#### Character Quotes
+   * _So much for an encore. I killed him._                         
+   * _Now in this scene, I rip open your belly._                      
+   * _To face me is to face perfection. Act well._        
+   * _The curtain draws near, and now the bloody finale._                              
+   * _Chasing away my audience!!  Idiot!!  Face your punishment._     
+   * _You fool!  You.. you critic!  To the pits of hell, slime._       
+   * _To the fires of Hell with you, ham!_     
+   * _This is how a real Kabuki dances! Woogie! Woogie! Whee!_    
+***
+
+### Personality
+Kyoshiro is a historical example of the artistic rebel of his time. He has a bold charisma that attracts many fans to his works. Although he practices theater, he is bored with the rigid structure and is always in search of a new and exciting dance. It also welcomes change, accepting Western ideals long before the people of their time. 
+
+Faithful to his profession, he speaks in a theatrical dialect as if he were in a play, leaving his audience and opponent to know what he is doing and how. For example, when he is defeated, he shouts "I feel sorry!" or when he jumps, he shouts "And here I am!"
+
+
+### History
+He is a master of the ancient art of kabuki, using his ingenious interpretations and majestic actions to build a "beautiful fighting art". Convinced that people are sad about the current state of Japan, Kyoshiro decides to encourage people with their actions. He decides to go the way, hoping perhaps to find a new kabuki style and use his adventure as the story for his kabuki act. Accomplish this in your final sequence and fight with someone who resembles Sho Hayate to determine who has the most aesthetic and effective fighting style. He continues his travels across the land, determined to spread the wonder of his art throughout the series. Unexpectedly, his partner becomes possessed by a demon. Determined to prove his strength, he kills it and imposes a vengeance against others. After Mizuki was sealed for the second time on the Makai, she speaks with the now liberated Bizuki priestess and restores her faith by making her her new assistant.
+
+#### Ending Scene:
+ Kyoshiro says, "_Having been trounced, you realize the sublimity of 
+  Kabuki._"  He looks at the background.  "_Hey, what a great place.  Why,
+  of course..._"  Cut to a big curtain on the screen. "_Lords, Ladies, come
+  hither._"   It opens up, revealing the musicians from Tokyo sitting around 
+  Amakusa's area and a big audience at the bottom of the screen.  Kyoshiro
+  comes out and starts dancing and whipping his hair around.
+
+### Fighting Style
+He fights with a spear and fans. He fights against opponents from afar and excels at medium distance, attracting his unsuspecting opponents to be caught in one of his special moves at close range and spear movements.
+
+
+#### Main Powers
+
+* **Frog Summon** - Kyoshiro can summon a giant frog to devour his opponents.
+* **Fire Breathing** - Kyoshiro can blow out fire from his mouth.
+* **Fire Projectile** - Kyoshiro can throw a fiery fan at his opponents.
+* **Water Projectile** - Kyoshiro can wave his hair releasing small wave of water along the ground.
+
+### Additional Facts
+* In Japanese literature, Kyoshiro was an actor and a swordsman,
+               though in the game, Kyoshiro uses a naginata, not a sword.
+               Also, his father is Nao Itsu Oba.
+
+***
+
+## 9. Nakoruru & Mamahaha
+
+![Idle Animation Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Angel-faced Eagle Handler
+* **Origin:** Hokkaido, Japan
+* **Academy:** The Running Deer Academy of Dance and Judo
+* **Weapon:** Hahamama Katana (Kodachi)
+
+***
+#### Character Quotes
+   * _By the mountain gods, victory will be mine._                         
+   * _Scourge of the Ainu, prepare to die!_                      
+   * _If you're going to copy me, at least be prettier about it!_        
+   * _Against my Hokkaido Hurricane attack, you didn't have a chance._                              
+   * _Daring to strike a lady?  Think it over in traction._     
+   * _With the mountain gods protecting me, I can't lose._       
+   * _Strength.  Beauty.  I am without equal in God's kingdom._     
+   * _Whoever defiles the body of nature shall feel my wrath._    
+***
+
+### Personality
+Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated in her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
+
+
+### History
+At 15, she and Rimururu are playing in the forest when Mamahaha flies in holding her father's sword. Sensing her father was in danger, she apologized to Rimururu and leaves. Upon reaching Hinowa, Nakoruru tells Gaoh that his war is hurting the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
+
+She continues to fulfill this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
+
+#### Ending Scene:
+ It shows Nakoruru with the hawk on her shoulder..it is panting like 
+  crazy, and she says, "_Thou foul despoiler of nature.  Thou just desserts._" 
+  A ton of animals come in, including bunnies and even a poppy or two.  She
+  says, "_That done, I return to fair Kamui Koran (not too shure on the last
+  word)_".  Cut to Nakoruru's stage.  Nakoruru's dressed in a full robe and
+  is walking towards the old men.  She jumps in the air before she gets to
+  the men, lifting the dress and showing her rather skinny legs.
+
+### Fighting Style
+Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahaha (in "Shura/Slash") or a wolf named Shikuru (in "Rasetsu/Bust" form and later Rera). To compensate for her short weapon range, players must rely on her speed to punish her opponents' mistakes. She can also recover from her moves a little quicker than other characters, making it easier for her to hit-and-run during fights. To balance her out with the rest of the cast, her attack strength is slightly weaker than most fighters. Her move set usually incorporates slightly longer ranged attacks that project her or her animal companions to her foes so her attack range isn't limited to her sword. She can also reflect projectiles with the move, Kamui Ryusei.
+
+
+#### Main Powers
+
+* **Listening to Nature** - Nakoruru can hear and sense nature's voice. In other media, this power also includes sensing the spirits of people or nature.
+* **Energy Slash** - Nakoruru's weapon can be fueled with ki energy.
+* **Reflector** - With the power of her cloak, Nakoruru can reflect a projectile back to its sender.
+* **Healing** - With the power of nature, Nakoruru can heal wounds.
+
+### Additional Facts
+* Nakoruru is one of the Ainu, Japan's indigenous people.  In 1788, the Ainu still dominated Hokkaido and had not been subdued.  Today, several thousand Ainu remain.  
+
+* Nakoruru's hawk is called Mamahaha.  Her father's name is Hahamama.
+
+***
+
+
+## 10. Tam Tam
+
+![Idle Animation Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Angel-faced Eagle Handler
+* **Origin:** Hokkaido, Japan
+* **Academy:** The Running Deer Academy of Dance and Judo
+* **Weapon:** Hahamama Katana (Kodachi)
+
+***
+#### Character Quotes
+   * _By the mountain gods, victory will be mine._                         
+   * _Scourge of the Ainu, prepare to die!_                      
+   * _If you're going to copy me, at least be prettier about it!_        
+   * _Against my Hokkaido Hurricane attack, you didn't have a chance._                              
+   * _Daring to strike a lady?  Think it over in traction._     
+   * _With the mountain gods protecting me, I can't lose._       
+   * _Strength.  Beauty.  I am without equal in God's kingdom._     
+   * _Whoever defiles the body of nature shall feel my wrath._    
+***
+
+### Personality
+Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated in her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
+
+
+### History
+At 15, she and Rimururu are playing in the forest when Mamahaha flies in holding her father's sword. Sensing her father was in danger, she apologized to Rimururu and leaves. Upon reaching Hinowa, Nakoruru tells Gaoh that his war is hurting the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
+
+She continues to fulfill this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
+
+#### Ending Scene:
+ It shows Nakoruru with the hawk on her shoulder..it is panting like 
+  crazy, and she says, "_Thou foul despoiler of nature.  Thou just desserts._" 
+  A ton of animals come in, including bunnies and even a poppy or two.  She
+  says, "_That done, I return to fair Kamui Koran (not too shure on the last
+  word)_".  Cut to Nakoruru's stage.  Nakoruru's dressed in a full robe and
+  is walking towards the old men.  She jumps in the air before she gets to
+  the men, lifting the dress and showing her rather skinny legs.
+
+### Fighting Style
+Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahaha (in "Shura/Slash") or a wolf named Shikuru (in "Rasetsu/Bust" form and later Rera). To compensate for her short weapon range, players must rely on her speed to punish her opponents' mistakes. She can also recover from her moves a little quicker than other characters, making it easier for her to hit-and-run during fights. To balance her out with the rest of the cast, her attack strength is slightly weaker than most fighters. Her move set usually incorporates slightly longer ranged attacks that project her or her animal companions to her foes so her attack range isn't limited to her sword. She can also reflect projectiles with the move, Kamui Ryusei.
+
+
+#### Main Powers
+
+* **Listening to Nature** - Nakoruru can hear and sense nature's voice. In other media, this power also includes sensing the spirits of people or nature.
+* **Energy Slash** - Nakoruru's weapon can be fueled with ki energy.
+* **Reflector** - With the power of her cloak, Nakoruru can reflect a projectile back to its sender.
+* **Healing** - With the power of nature, Nakoruru can heal wounds.
+
+### Additional Facts
+* Nakoruru is one of the Ainu, Japan's indigenous people.  In 1788, the Ainu still dominated Hokkaido and had not been subdued.  Today, several thousand Ainu remain.  
+
+* Nakoruru's hawk is called Mamahaha.  Her father's name is Hahamama.
+
+***
+
+
 # Analysis of Each Level
 
 
