@@ -95,13 +95,13 @@ Earthquake respects no one but himself and his henchmen. He uses his greed to dr
 He is a Texan who had trained under the same teacher as ex-sailor Galford, Ayame, but left early due to his bad relations with Galford. Thanks to some of this training, however, despite its huge body (huge in both height and circumference) Earthquake became deceptively fast and difficult. His ninjutsu combined with his size makes him a formidable warrior. He uses this to his advantage and becomes a bandit, somehow being the leader of his own band of bandits. When Amakusa begins to create havoc, he decided to take advantage of this and steal all the treasures of the world.
 
 #### Ending Scene:
- Earthquake stands victorious, and looks around himself, saying: "_Now this is _
-  _a treasure!_"  Three little Earthquake-ninja wannabes (ie three fat,
+ Earthquake stands victorious, and looks around himself, saying: "_Now this is
+  a treasure!_"  Three little Earthquake-ninja wannabes (ie three fat,
   smaller, bald white guys, dressed like Earthquake!) teleport in, kneeling behind 
   Earthquake.  Earthquake says "_Well?  What are you waiting for?_"  The "ninjas" disappear 
   and proceed to zap in and out, building up a pile of loot behind Earthquake.  
-  After a few seconds, they all reappear behind Earthquake and say "_We got it all _
-  _boss_".  Earthquake says something like "_Let's go, rogues._"  They may disappear.
+  After a few seconds, they all reappear behind Earthquake and say "_We got it all
+  boss_".  Earthquake says something like "_Let's go, rogues._"  They may disappear.
 
 ### Fighting Style
 One of Earthquake's earliest advantages over several fighters was the incredible reach of his kusarigama, reaching fighters from nearly the other side of the field without too much trouble. His main move was to spin rapidly and travel across the screen. His attacks are powerful but slow and his height makes him an easy target if he missed. His moves were also limited, making it sometimes difficult to catch quick characters. In Samurai Shodown II, he gained more ninjutsu techniques to better compensate for his weaknesses such as teleporting, fire breathing, and illusions. He also cannot be tossed into the air like other characters; if the throw command is used against him, a unique attack animation is substituted instead. If needed, he can also fight opponents with his farts and burps.
@@ -144,8 +144,8 @@ His father was a friendly and fair sheriff. An iron hand against evil and injust
 
 #### Ending Scene:
  Flash to Amakusa's stage with galford in a pose without his sword.
-  "_Whew that was a tough battle._"  Amakusa's ball floats down.  "_So this _
-  _was the source of the madness_" Galford does an AB slash and shatters the 
+  "_Whew that was a tough battle._"  Amakusa's ball floats down.  "_So this
+  was the source of the madness_" Galford does an AB slash and shatters the 
   ball.   A light beams down, much like the one Amakusa uses when he 
   dissapears, and another Amakusa, not as dangerous looking, says "Now the 
   spell is broken. Be praised."  Then he disappears, as 3 small poppies 
@@ -197,8 +197,8 @@ He is a member of the enigmatic Shiranui Clan, one that follows the "path of dar
 #### Ending Scene:
  Gen-An says, "_The same path as I, yet not as good._"  (Gen-An and 
   Amakusa are both sorcerors)  A skinny, greenish woman walks in on the 
-  left.  He sees her and says, "_Azami!  The path of a sorceror is not for _
-  _woman.  Scram!_"  She cries out, "_Gen-An!_"  He turns his back on her and 
+  left.  He sees her and says, "_Azami!  The path of a sorceror is not for
+  woman.  Scram!_"  She cries out, "_Gen-An!_"  He turns his back on her and 
   cries a little, then leaps off.  Cut to the cave area where we see him 
   and Mai Shiranui.  He says, "_You'll get no favors from me._"  She replies, 
   "_Stop whining and attack!_"  Gen-An executes a Butcher Thrust, but is 
@@ -252,8 +252,8 @@ He is the most powerful of the Iga ninja, employed under the Tokugawa Shogunate.
   Suddenly, about five ninjas appear around him.  One of them speaks, "_Wait! We need you to teach us your skills._"  Hanzo contemplates, "_Hmmm._"  The
   other guy speaks again, "_Do not take this offer lightly._"  "_Very well._"
   Cut to a small room with a student on the left and a straw target on
-  the right.  Hanzo is by the student and says, "_Act like a volcano and_
-  _blow._"  The student executes a Bakuen-Ryu and immolates the target.
+  the right.  Hanzo is by the student and says, "_Act like a volcano and
+  blow._"  The student executes a Bakuen-Ryu and immolates the target.
   The student says "_Yeah!_" and raises his fist in the air.  Hanzo gives
   a nod of approval.
 
@@ -272,6 +272,70 @@ Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical p
 * Hanzo is a famous ninja, leader of the Iga ninja clan.
 
 ***
+
+
+
+## 6. Haohmaru
+
+![Idle Animation Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/HanzoIdle.gif)
+
+* **Title:** The Invincible Samurai Sake Expert
+* **Origin:** Gairyu Isle, Japan
+* **Academy:** Self-Taught
+* **Weapon:** The Fugu Blade (Katana)
+***
+#### Character Quotes
+   * _Lucky you.  About to be killed by a legend!_                         
+   * _To fight.  To die.  Get ready for the afterlife._                      
+   * _Oooh goody!  A challenger.  Who's stronger?  Hint.  Me!_        
+   * _To call me 'awesome' is an understatement._                              
+   * _Using my full strength is unnecessary for wimps like you._     
+   * _Hmm, not bad.  I have met the second strongest in the world._       
+   * _Was all my work for naught?  Or am I too damn good?_     
+   * _What a fight, I'm speechless... not!_    
+***
+
+### Personality
+Confident in his abilities, Haohmaru enjoys the thrill of fighting against strong opponents. Seeking enlightenment with each encounter, he travels constantly to improve himself. As you get older, you feel less inclined and try to avoid it if possible. Outside the battle, Haohmaru is a man, but easy to deal with, caring only for the good and the food.
+
+### History
+At the age of fifteen, he challenged Jubei Yagyu to a duel, but lost due to his lack of experience. Jubei, amused by the young man's bravado, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a fellow student and another orphan like him.
+
+Being an orphan, Nicotine saw it and took it under his tutelage along with Genjuro in his home. Both students were close friends, but Genjuro's hunger for power worried Nicotine. To test his students, he tempted them to fight for the prized Fugudoku sword. They were tested by facing a group of other fighters. In contrast to his friend, Haohmaru fought only until his adversary lost the will to fight and did not give them persecution. After Genjuro left Nicotine's house, Haohmaru was rewarded with the sword. Encouraged by his teacher to continue improving himself, Haohmaru travels through the lands perfecting his sword skills, and seeks worthy contenders in the name of Shura.
+
+During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. He guided them both until he felt they had matured enough before continuing his journey. He will challenge you at times to a duel after a certain amount of time to test your skill and resolve.
+
+#### Ending Scene:
+ After defeating Amakusa, Haohmaru purifies his sword (drinks sake
+  and spits it on his sword).  "_You should have practiced more, arrogant fool._"  Then, his girlfriend comes in from the right.  "_Oshizu._"
+  "Haohmaru."  He turns toward the screen and says, "_I am a samurai, a rebel
+  guy.  We must part._"  She says, "Haohmaru" again.  He turns his back on her
+  and says, "_Be brave, Oshizu._"  Then he jumps off to the left.  Cut to
+  Gairyu Isle.  Haohmaru faces Mai Shiranui on the right.  He says, "_You'll
+  get no favors from me._"  She replies, "_Stop whining and attack._"  Haohmaru
+  leaps at her, and the screen freezes as he executes an aerial slash and Mai
+  executes her flame fandango.
+
+### Fighting Style
+Much of his fighting style revolves around fencing based on power, and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado. vertical.
+
+
+#### Main Powers
+
+* **Hurricane Attack** - He can create a small hurricane with a slash of his sword. Upon contact, the hurricane sends the enemy flying.
+* **Energy Slash** - He can use ki energy to increase damage of his slashing attacks.
+* **Deflection** - His jug can somehow be used to deflect projectiles of all sorts with proper timing.
+
+### Additional Facts
+* Haohmaru is based on Musashi Miyamoto, the classic Samurai.
+    Musashi and Kojiro Sasaki were famous rivals.  Both have their homes on
+    Ganryu Isle, a real place, though it's not located where Gairyu Isle is
+    supposed to be.  
+
+* His girlfriend's name is Oshizu.
+
+***
+
 
 # Analysis of Each Level
 
