@@ -103,6 +103,8 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 * **Age:** 29 years
 * **Blood type:** A
 
+<br>
+
 * **Title:** The Texan Ninja Anachronism
 * **Origin:** Texas, U.S.A
 * **Academy:** Ned's Ninja Academy
