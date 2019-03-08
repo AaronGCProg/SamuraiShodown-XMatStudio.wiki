@@ -18,6 +18,7 @@ With this simple story we will enter a world full of violence and honor, where t
 </p>
 
 
+<br>
 ## 1. Charlotte
 
 ![Idle Animation Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/idle_GifCharacters/CharlotteIdle.gif)
@@ -26,6 +27,7 @@ With this simple story we will enter a world full of violence and honor, where t
 * **Weight:** 50 kg
 * **Age:** 27 years
 * **Blood type:** B
+<br>
 
 * **Title:** The Noble Revolutionette
 * **Origin:** Versailles, France
@@ -73,7 +75,7 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 
 ***
 
-
+<br><br>
 
 ## 2. Earthquake
 
@@ -129,7 +131,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 
 ***
 
-
+<br><br>
 
 ## 3. Galford & Poppy
 
@@ -139,6 +141,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 * **Weight:** 63 kg
 * **Age:** 20 years
 * **Blood type:** O
+<br>
 
 * **Title:** The Ninja Knight Without a Cause
 * **Origin:** San Francisco, California, U.S.A
@@ -187,7 +190,7 @@ When first introduced, he and Hanzo nearly mirrored each other in several aspect
 
 ***
 
-
+<br><br>
 
 ## 4. Gen-An Shiranui
 
@@ -197,6 +200,7 @@ When first introduced, he and Hanzo nearly mirrored each other in several aspect
 * **Weight:** 67 kg
 * **Age:** 26 years
 * **Blood type:** Different from human blood
+<br>
 
 * **Title:** The Taloned Fiend
 * **Origin:** Onigome Isle
@@ -247,7 +251,7 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 
 ***
 
-
+<br><br>
 
 
 ## 5. Hanzo Hattori
@@ -258,6 +262,7 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 * **Weight:** 60 kg
 * **Age:** 34 years
 * **Blood type:** A
+<br>
 
 * **Title:** The Ninja Master of the Shadows
 * **Origin:** Dewa, Yamagata, Japan
@@ -307,7 +312,7 @@ Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical p
 
 ***
 
-
+<br><br>
 
 ## 6. Haohmaru
 
@@ -317,6 +322,7 @@ Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical p
 * **Weight:** 64 kg
 * **Age:** 25 years
 * **Blood type:** A
+<br>
 
 * **Title:** The Invincible Samurai Sake Expert
 * **Origin:** Gairyu Isle, Japan
@@ -375,7 +381,7 @@ Much of his fighting style revolves around fencing based on power, and seems to 
 
 ***
 
-
+<br><br>
 
 ## 7. Jubei Yaggu
 
@@ -385,6 +391,7 @@ Much of his fighting style revolves around fencing based on power, and seems to 
 * **Weight:** 71 kg
 * **Age:** 39 years
 * **Blood type:** O
+<br>
 
 * **Title:** The Emperor's Secret Servant
 * **Origin:** Tosa, Kochi, Japan
@@ -439,7 +446,7 @@ He fights with a katana plus wakizashi set making use of slow, powerful strikes.
 
 ***
 
-
+<br><br>
 
 ## 8. Kyoshiro Senryo
 
@@ -449,6 +456,7 @@ He fights with a katana plus wakizashi set making use of slow, powerful strikes.
 * **Weight:** 60 kg
 * **Age:** 30 years
 * **Blood type:** B
+<br>
 
 * **Title:** The Kabuki Master
 * **Origin:** Edo, Japón
@@ -502,7 +510,7 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 
 ***
 
-
+<br><br>
 
 
 ## 9. Nakoruru & Mamahaha
@@ -513,6 +521,7 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 * **Weight:** 46 kg
 * **Age:** 17 years
 * **Blood type:** AB
+<br>
 
 * **Title:** The Angel-faced Eagle Handler
 * **Origin:** Hokkaido, Japan
@@ -567,7 +576,7 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 
 ***
 
-
+<br><br>
 
 ## 10. Tam Tam
 
@@ -577,6 +586,7 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 * **Weight:** 55 kg
 * **Age:** 19 years
 * **Blood type:** A
+<br>
 
 * **Title:** The Incan Avenger
 * **Origin:** Green Hell
@@ -630,7 +640,7 @@ Tam Tam rarely stands at his full height during fights, staying in a crouched po
 
 ***
 
-
+<br><br>
 
 ## 11. Ukyo Tachibana
 
@@ -640,6 +650,7 @@ Tam Tam rarely stands at his full height during fights, staying in a crouched po
 * **Weight:** 41 kg
 * **Age:** 24 years
 * **Blood type:** AB
+<br>
 
 * **Title:** The Merciless Samurai Heart-throb
 * **Origin:** Gairyu Isle
@@ -694,7 +705,7 @@ Ukyo is relatively defensive, relying on his quick sword strikes to punish his o
 
 ***
 
-
+<br><br>
 
 ## 12. Wan Fu
 
@@ -704,6 +715,8 @@ Ukyo is relatively defensive, relying on his quick sword strikes to punish his o
 * **Weight:** 113 kg
 * **Age:** 83 years
 * **Blood type:** O
+
+<br>
 
 * **Title:** The Demon King of the Continents
 * **Origin:** Seian, China
@@ -756,7 +769,7 @@ A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game a
 
 ***
 
-
+<br><br>
 
 ## FINAL BOSS - Shiro Tokisada Amakusa
 
