@@ -1,19 +1,19 @@
 # Page Index
 
 * [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
-   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design##charlotte)
-   * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#earthquake)
-   * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#galford-&-poppy)
-   * [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
-   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte)
+   * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake)
+   * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford--poppy)
+   * [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#4-gen-an-shiranui)
+   * [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#5-hanzo-hattori)
+   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru)
+   * [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#7-jubei-yaggu)
+   * [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#8-kyoshiro-senryo)
+   * [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru--mamahaha)
+   * [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#10-tam-tam)
+   * [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#11-ukyo-tachibana)
+   * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu)
+   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa)
 
 <br><br>
 
