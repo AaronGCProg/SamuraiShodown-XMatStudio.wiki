@@ -1,6 +1,22 @@
 # Page Index
 
 * [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br><br>
+   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#charlotte)
+   * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#earthquake)
+   * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#galford-&-poppy)
+   * [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure)
+
+<br><br><br>
+
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br><br>
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
 * [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
@@ -828,9 +844,11 @@ was nowhere to be found.
 
 ***
 
+<br><br><br>
 
 > Although the information is official video game, some data such as ages, weights and related heights do not make sense scientifically, as well as other data in the stories of the characters.
 
+<br><br>
 
 # Analysis of Each Level
 
