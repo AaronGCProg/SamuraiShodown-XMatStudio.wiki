@@ -6,7 +6,7 @@
    * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford--poppy)
    * [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#4-gen-an-shiranui)
    * [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#5-hanzo-hattori)
-   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru)
+   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design6-haohmaru)
    * [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#7-jubei-yaggu)
    * [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#8-kyoshiro-senryo)
    * [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru--mamahaha)
