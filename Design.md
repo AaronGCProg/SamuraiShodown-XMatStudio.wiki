@@ -856,7 +856,171 @@ was nowhere to be found.
 
 ## Stages
 
-The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stage's imaginary can be influenced by character's alignment in the storyline, nationality, and fighting style.
+The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stage's imaginary can be influenced by character's alignment in the storyline, nationality, and fighting style. 
+
+In the story mode we will always fight on the current opponent's stage, and in the player Vs player mode we will always go randomly to the main scenario of one of the two characters chosen by the players. The scenarios that we can find in Samurai Shodown are:
+
+***
+### Gairyu Isle (Day Version)
+
+This place serves as stage for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru).
+
+#### Description
+
+The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea there are two small islands with vegetation. In the distance can be see several mountains, where Mount Fuji stands out among them, with a radiant sun and blue sky.
+***
+
+<br>
+
+***
+### Gairyu Isle (Night Version)
+
+This place serves as stage for [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#11-ukyo-tachibana).
+
+#### Description
+
+The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea there are two small islands with vegetation. In the distance can be see several mountains, where Mount Fuji stands out among them. The brightness of the moon is reflected in the sea. Additionally, fireworks appear in the sky during the match.
+***
+
+<br>
+
+***
+### Green Hell
+
+This place serves as stage for [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#10-tam-tam).
+
+#### Description
+
+At the floor it can be seen green grass, and in the center of the battlefield there is a yellow carpet with a black lines and figures that forms a symbol from Tam Tam's tribe. On each side of the stage there is a pair of three-faced totems which **are interactive and can be destroyed with Slash attacks**. At the back of the stage there is a lake with two jumping fish, which is filled by three waterfalls. Between the waterfall there are four smiling stone statues and each one has different design.
+***
+
+<br>
+
+***
+### Hokkaido
+
+This place serves as stage for [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru--mamahaha).
+
+#### Description
+
+At the center of the stage there is a cottage, in whose entrance there are two villagers watching the fight. In both sides of the cottage there are mounds of lumber. A piece of white cloth can be see at the left of the entrance. A big number of animals of different species are watching the match as well; they include: wolves, chicken, bear, dog and a lot more to remark the Nokaruru passion for the nature.
+***
+
+<br>
+
+***
+### Kochi
+
+This place serves as stage for [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#7-jubei-yaggu).
+
+#### Description
+
+Each time when a round is about to begin some dry leaves appear being carried through the air, like the classic old samurai movies when two swordsmen are about to have a duel.
+
+In the middle of a bamboo forest, the floor is fully covered by dry bamboo leaves, and it can be seen a line where there are few leaves, which marks a path. In the near front there are **interactive bamboos which can be cut with Slash attacks**. At the back there is a Japanese hut; on the right side of the entrance there are a wooden bucket and broom.
+***
+
+<br>
+
+***
+### Onigami Isle
+
+This place serves as stage for [Gen'an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#4-gen-an-shiranui).
+
+#### Description
+
+Inside a green cave, on the top there are many stalactites of which the water drips and form small puddles on the floor. There can appreciate **four lighted bonfires which can be destroyed with Slash attack** getting the fire out and leaving smoke from the ashes. At the bottom in the center of the stage there is a kind of shrine full of human skulls, accompanied with candles.
+***
+
+<br>
+
+***
+### San Francisco
+
+This place serves as stage for [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford--poppy).
+
+#### Description
+
+Eighteenth century version of Port of San Francisco during the sunset, the dock is made of wooden boards, and on it are located **three barrels which are interactive; with Slash attacks the characters can cut the barrels**, in doing so there are red apples inside the barrels and with the detail that many are cut off because the Slash attack. On the shores of the dock is a group of spectators watching the fight: between sailors, ladies, kids, and animals.
+***
+
+<br>
+
+***
+### Seian
+
+This place serves as stage for [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu).
+
+#### Description
+
+The setting of this stage is inside a Chinese palace of the Dynasties era open to the outside, where a strong storm strikes the town in the distance. In the center of the battlefield there is a red carpet with the design of a Buddhist monk. In the middle distance there is a big jade vessel with a small gorilla statue at the top, surrounded by two jade-made boxes, decorated with Chinese seals and candles on the top. On each side of the stage there are two big gold statues of Chinese demons of war, surrounded by small fences. At the top of the stage there is a ceiling made of red tables with a sign of Chinese ideograms.
+***
+
+<br>
+
+***
+### Texas
+
+This place serves as stage for [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake).
+
+#### Description
+
+The background of this place is amoung the mountains, which closely resembles a Grand Canyon. The soil is dry and cracked, with few desert plants, dry branches, and a trunk. Two tumbleweeds appear rolling through the stage from right to left.
+
+Erroneously the game mentions Texas as an United States of America location, but based on history and the year of the events of the first Samurai Shodown game, which are developed at 1789, Texas was part of Mexico at the time. Therefore, the correct nationality of Earthquake should be Mexican.
+***
+
+<br>
+
+***
+### Tokyo
+
+This place serves as stage for [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#8-kyoshiro-senryo).
+
+#### Description
+Inside a Kabuki Theater, which recreates many aspects from classic Kabuki scenography. At the middle distance there are six musicians which are responsible for playing songs during the performance. In the left and right ends there are Sakura trees props wrapped by Shide, and a Kuroko is hiding in each tree, watching the match. In an upper platform further back there are more musicians, holding fans and banners with kanjis. The yokoita or atoza is located in the deepest part of the stage, where the kagamiita shows a traditional painting of a blue tiger.
+
+***
+
+<br>
+
+***
+### Versailles
+
+This place serves as stage for [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte).
+
+#### Description
+
+Inside an elegant palace hall, the floor is reflective marble black and white, with a pink carpet in the center of the hall with yellow embroidery on the edge; on the carpet **there are two gold candlesticks with four burning candles respectively, and each candlestick is destructible during a battle with a Slash attack. A pair of gold ceiling chandeliers adorned with jewelry and burning candles are located in the heights; these also are destructible**. On each side of the hall it can be seen a window decorated with pink room curtains. In the middle front on each side of the hall there are two marble statues of angels on pedestals. In the back of the room there is a big painting on the wall depicting an armed warrior on horseback subjecting an enemy.
+***
+
+<br>
+
+***
+### Yamagata
+
+This place serves as stage for [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#5-hanzo-hattori).
+
+#### Description
+
+At the site it can be seen two roads, one horizontal in the front, and another upright in the right side which lost in the distance. With some lawn, there are old wooden fences and one old tree trunk on which is posing a crow. More crows are posing on a small stone pillar and a Buddhist statue. Also it can be seen a piece of flag at the middle distance. Far in the background, there are shadow silhouettes of an old construction and another tree trunk. In the near front it can be seen three rice plants moving with the air. The sky is red with animations that gives waves effect, and at the left side the sky can be seen with orange and red tones. At the beginning of each round, some dry leaves appear flying with the air.
+***
+
+<br>
+
+***
+### Shimbara
+
+This place serves as stage for the [final Boss, Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa).
+
+#### Description
+
+This stage is divided in two forms: before and after defeat Amakusa one round. The final battle takes place inside a courtyard. In the center of the floor there is a red symbol, presumably painted with blood. Also, there is big stone with numerous engraved symbols and protected by many Shide. On both sides of the stone there are candles, and other small stones are placed through the courtyard. Behind the wall of the courtyard can be seen several buildings, highlighting the Shimabara Castle.
+
+If the player succeeds in beat Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance as Amakusa unleash his powers. The buildings in the background have collapsed while are wrapped in purple flames, the sky shows waves that change color, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.
+***
+
+<br><br>
 
 
 # Gameplay
