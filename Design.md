@@ -854,6 +854,10 @@ was nowhere to be found.
 
 # Analysis of Each Level
 
+## Stages
+
+The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stage's imaginary can be influenced by character's alignment in the storyline, nationality, and fighting style.
+
 
 # Gameplay
 
