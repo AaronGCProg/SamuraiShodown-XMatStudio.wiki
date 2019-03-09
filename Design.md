@@ -860,7 +860,7 @@ The Stage is the place where a match takes places in Samurai Shodown. Each chara
 
 In the story mode we will always fight on the current opponent's stage, and in the player Vs player mode we will always go randomly to the main scenario of one of the two characters chosen by the players. The scenarios that we can find in Samurai Shodown are:
 
-<br><br>
+<br>
 
 ***
 ### Gairyu Isle (Day Version)
