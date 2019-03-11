@@ -1,5 +1,5 @@
 <br>
-*OST
+# OST
 
 | Where does it play?  | Track Name | Starting point |
 | ------------- | ------------- |------------- |
