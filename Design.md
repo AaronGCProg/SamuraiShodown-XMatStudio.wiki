@@ -874,7 +874,11 @@ was nowhere to be found.
 
 ### Difficulty
 
-The difficulties of this game range from 0 (The simplest mode) to 8 (The most difficult mode) and the default game is usually in difficulty 4. (The most standard mode).
+The difficulties of this game in the Arcade mode range from 0 (The simplest mode) to 8 (The most difficult mode) and the default game is usually in difficulty 4 (The most standard mode). In the Arcade version you can not choose the difficulty from within the game. In the version for the Neo Geo AES (Home) there are four difficulties among which you can choose after starting the game: Easy, Normal, Hard, MVS.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Difficulty/homeDifficulty.png">
+</p>
 
 The game is not easy. SNK is pretty much infamous for its difficult CPU opponents and Samurai Shodown is a perfect representation of this. The computer never lets up on you, even on the lower difficulty levels. It also learns your patterns if you take to repeating battle maneuvers, so staying unpredictable is an absolute must.
 
