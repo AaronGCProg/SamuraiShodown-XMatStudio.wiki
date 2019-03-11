@@ -2,7 +2,6 @@
 ## Game workflow:
 
 ### Start/attract player:
-***
 
 ![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png)
 
