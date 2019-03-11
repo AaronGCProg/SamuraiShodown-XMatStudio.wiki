@@ -114,7 +114,9 @@
    * [Grab/Special Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/086_GroundFinish.wav)
 * Misc.
    * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/087_FinalDraw.wav)
-
+***
+>Note: The attacks are classificated this way because each group does NOT relate to an specific weapon type or character.
+***
 
 
 
