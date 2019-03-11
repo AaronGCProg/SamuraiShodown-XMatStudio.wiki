@@ -886,13 +886,13 @@ The computer is very smart, even on lower settings. The only difference is that 
 
 As you progress the campaign of your character the difficulty increases, being increasingly difficult than the previous to the point of reaching the [final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will be the most difficult of all.
 
-<p align="center">
-<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Ending1.png">
-</p>
-
 ### Story Progression
 
 The game has predefined routes for each character to give you the feeling that it is random, you can really afford not to follow an order as the opponent is not relevant. When winning the battle, the winner will dedicate a phrase to the loser, or to himself. The only relevant opponent in all the campaigns is [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will coincide as the final boss and after beating him we will unlock the "ending" of the character that we are leading, where we can learn a little more about the characters. Nevertheless the endings are very short scenes (Described in the card of each character.)
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Ending1.png">
+</p>
 
 <br>
 
