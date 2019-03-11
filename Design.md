@@ -1235,6 +1235,9 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 <br>
 
+## Collision Layout
+
+
 # Gameplay
 
 
