@@ -856,6 +856,26 @@ was nowhere to be found.
 
 ## Difficulty and Story Progression
 
+<br>
+
+### Difficulty
+
+The difficulties of this game range from 0 (The simplest mode) to 8 (The most difficult mode) and the default game is usually in difficulty 4. (The most standard mode).
+
+The game is not easy. SNK is pretty much infamous for its difficult CPU opponents and Samurai Shodown is a perfect representation of this. The computer never lets up on you, even on the lower difficulty levels. It also learns your patterns if you take to repeating battle maneuvers, so staying unpredictable is an absolute must.
+
+The computer is very smart, even on lower settings. The only difference is that they won't attack as much on higher levels. The computer uses a wait-for-opportunities-and-attack strategy. The computer will attack a few times to test your ability in the beginning of the round. For example, if you keep firing out fireballs, after a few blocks he will jump. The computer is also aware of time.  If it is winning, it will stall; if it is losing, it will attack very aggressively.
+
+As you progress the campaign of your character the difficulty increases, being increasingly difficult than the previous to the point of reaching the [final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will be the most difficult of all.
+
+<br>
+
+### Story Progression
+
+The game has predefined routes for each character to give you the feeling that it is random, you can really afford not to follow an order as the opponent is not relevant. When winning the battle, the winner will dedicate a phrase to the loser, or to himself. The only relevant opponent in all the campaigns is [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will coincide as the final boss and after beating him we will unlock the "ending" of the character that we are leading, where we can learn a little more about the characters. Nevertheless the endings are very short scenes (Described in the card of each character.)
+
+<br>
+
 ## Stages
 
 The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stage's imaginary can be influenced by character's alignment in the storyline, nationality, and fighting style. 
