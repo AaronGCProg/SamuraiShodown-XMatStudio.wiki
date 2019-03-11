@@ -17,7 +17,14 @@
 
 <br>
 
-* [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br><br>
+* [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level)<br>
+   * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
+   * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
+   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
+
+
+<br>
+
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
 * [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
 
