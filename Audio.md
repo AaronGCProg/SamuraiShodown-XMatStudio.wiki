@@ -57,7 +57,7 @@
    * [Charlotte Stage: Pilar Breaks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/059_CharlotteStagePilarBreak.wav)
    * [Charlotte Stage: Pilar Falls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/060_CharlotteStagePilarFall.wav)
 * General Sounds
-   * [Bomb Explosion](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/063_BombExplosio.wavn)
+   * [Bomb Explosion](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/063_BombExplosion.wav)
    * [Coin Drop 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/064_GoldDrop1.wav)
    * [Coin Drop 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/065_GoldDrop2.wav)
    * [Coin Drop 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/066_GoldDrop3.wav)
@@ -69,11 +69,46 @@
 * [Point Count](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/002_PointCount.wav)
 * [Low Health Left](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/003_LifeDrop.wav)
 * [Time Up](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/004_TimeUp.wav)
-
-
-
-
-
+## General Combat
+* Attacks
+   * [Slash 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/005_Slash1.wav)
+   * [Slash 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/006_Slash2.wav)
+   * [Slash 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/007_Slash3Hard.wav)
+   * [Small Slash 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/008_SSlash1.wav)
+   * [Small Slash 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/009_SSlash2.wav)
+   * [Small Slash 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/010_SSlashHard.wav)
+   * [High Slash 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/011_HSlash1.wav)
+   * [High Slash 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/012_HSlash2.wav)
+   * [High Slash 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/013_HSlash3.wav)
+   * [Stab 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/014_Stab1.wav)
+   * [Stab 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/015_Stab2.wav)
+   * [Stab 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/016_StabHard.wav)
+   * [Weapon Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/017_WeaponAttackNoConnect.wav)
+   * [Weapon Block](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/019_WeaponBlock.wav)
+   * [Weapon Block](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/020_WeaponBlock2.wav)
+   * [Weapon Block 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/020.5_WeaponBlock3.wav)
+   * [Weapon Sheath](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/021_WeaponPutAway.wav)
+   * [Punch](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/022_PunchConnect.wav)
+   * [Punch Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/023_WeaponNearPunchConnect.wav)
+   * [Kick](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/024_KickConnect.wav)
+   * [Kick Miss 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/025_LightKickMiss1.wav)
+   * [Kick Miss 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/026_LightKickMiss2.wav)
+   * [Kick Miss 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/027_HeavyKickMiss.wav)
+   * [Weapon Struggle 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/041_SwordStruggleLarge.wav)
+   * [Weapon Struggle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/042_SwordStruggleShort.wav)
+   * [Air Throw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/061_ThrowAirSound.wav)
+   * [Death Blood](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/062_DeathBlood.wav)
+   * [Start Throw & Weaponless Block](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/062_DeathBlood.wav)
+   * [Weapon Drop in the Ground](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/078_WeaponDropGround.wav)
+   * [Weapon Drop in the Snow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/080_WeaponDropSnow.wav)
+   * [Weapon Drop in the Wood 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/079_WeaponWoodenSound.wav)
+   * [Weapon Drop in the Wood 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/081_HardWoodenSound.wav)
+   * [Earthquake's Chain Drop](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/082_ETChainSoundDrop.wav)
+   * [Sword Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/084_SwordFinish.wav)
+   * [Kick/Punch Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/085_KickPunchFinish.wav)
+   * [Grab/Special Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/086_GroundFinish.wav)
+   * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/087_FinalDraw.wav)
+   * [Ground Kick](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/115_GroundKick.wav)
 
 
 
