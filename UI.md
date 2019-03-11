@@ -44,8 +44,8 @@ After Game Over the game will restart. If a player wins a match the game will sh
 ***
 ## HUD
 
-* **R1:**Player number and his score.
-* **R2:**Icon showing the rounds won by the player in that match.
-* **R3:**Number of credits left until Game Over. The player loses a credit every time he gets defeated in a match.
-* **R4:**Icon showing the word "KO" usually, or "END" in case that a player could win the match by winning this round. The word keeps changing color if a player is almost dead.
+* **R1:** Player number and his score.
+* **R2:** Icon showing the rounds won by the player in that match.
+* **R3:** Number of credits left until Game Over. The player loses a credit every time he gets defeated in a match.
+* **R4:** Icon showing the word "KO" usually, or "END" in case that a player could win the match by winning this round. The word keeps changing color if a player is almost dead.
 
