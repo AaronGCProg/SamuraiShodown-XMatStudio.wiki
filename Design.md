@@ -77,6 +77,10 @@ She is a underage French nobleman who prefers the company of commoners. While tr
   peasants with rakes and hoes.  He says "_Desist all!!  Go back to your_
   _huts._"  Charlotte rushes in very fast and mows down the noble.  She says " _We face the enemy.  Forward._"  The peasants cheer and follow her.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/CharlotteEnding.png">
+</p>
+
 ### Fighting Style
 Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which traveled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargable projectile.
 
@@ -193,6 +197,10 @@ His father was a friendly and fair sheriff. An iron hand against evil and injust
   join Galford and Poppy.  "_We're history. Let's go Poppy._" as he leaps to 
   the upper left and the dogs follow.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/GalfrodEnding.png">
+</p>
+
 ### Fighting Style
 When first introduced, he and Hanzo nearly mirrored each other in several aspects such as confusing foes with teleportation, illusions, and surprise piledriving. His main deviation from Hanzo is the addition of his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As the series progresses, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the creators, differentiates from Hanzo's fire as it only flies horizontally straight rather than traveling along the ground in a slinky-like motion. In the later games this projectile is changed to a quick execute but long recovery move and Hanzo's to be the opposite.
 
@@ -307,13 +315,17 @@ He is the most powerful of the Iga ninja, employed under the Tokugawa Shogunate.
 
 #### Ending Scene:
  Hanzo stands before the stone.  "_Oh no, my Amakusa. Stolen from me by death.  My son... life means nothing to me now. Poor soul.  I shall follow you to death._"  He readies his sword for seppuku (suicide ritual).
-  Suddenly, about five ninjas appear around him.  One of them speaks, "_Wait! We need you to teach us your skills._"  Hanzo contemplates, "_Hmmm._"  The
+  Suddenly, about five ninjas appear around him.  One of them speaks, "_Wait, Hanzo! We need you to teach us your skills._"  Hanzo contemplates, "_Hmmm._"  The
   other guy speaks again, "_Do not take this offer lightly._"  "_Very well._"
   Cut to a small room with a student on the left and a straw target on
   the right.  Hanzo is by the student and says, "_Act like a volcano and
   blow._"  The student executes a Bakuen-Ryu and immolates the target.
   The student says "_Yeah!_" and raises his fist in the air.  Hanzo gives
   a nod of approval.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/HanzoEnding.png">
+</p>
 
 ### Fighting Style
 Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical properties of style rather than its physical fighting techniques. He has the ability to teleport and trick his attackers with a decoy when they hit him. He can also create multiple illusions of himself in the hope of tricking his opponents for an open attack. Subsequently integrates a great emphasis on the grip with broken bones, a feature that follows him in his most recent appearances. When it was introduced for the first time, he and Galford almost reflected in most aspects. As the series progresses, however, Hanzo becomes the slightly slower but more powerful of the two ninja. Its projectile element is fire, while that of its counterpart, Galford, is lightning. You can throw shuriken and use a variety of bombs to stun or damage your enemies.
