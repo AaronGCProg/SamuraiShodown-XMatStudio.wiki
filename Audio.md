@@ -179,7 +179,38 @@
      * [Earthquake's Sprint](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/139_EQSprint.wav)
      * [Earthquake stops moving 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/140_EQmovementend.wav)
      * [Earthquake stops moving 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/141_EQmovementendt.wav)
-     * [Earthquake's Henchman appear when defeating the final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
+     * [Earthquake's Henchman appear when defeating the final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
+## Galford
+ * Voice
+     * [Attack ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/\galford/voice/\galford_attack1.wav)
+     * [Attack ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/\galford/voice/\galford_attack2.wav)
+     * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_celebration1.wav)
+     * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_celebration2.wav)
+     * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_finalscream.wav)
+     * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted1.wav)
+     * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted2.wav)
+     * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted3.wav)
+     * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted4.wav)
+     * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted5.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted16.wav)
+     * [Poppy's command attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_gopoppy.wav)
+     * [Plasma Blade Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_plasmablade.wav)
+     * [Galford Special Grab Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_strikehead.wav)
+
+ * FX
+     * [Galford Shadow Clone Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/099_GalfordAndHanzoClone.wav)
+     * [Log Trick Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/101_HanzoGalfordLogTrick.wav)
+     * [Special Grab Attack Start](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/102_GalfordSpecialGrabUpt.wav)
+     * [Special Grab Attack Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/103_GalfordSpecialGrabDrop.wav)
+     * [Plasma Blade Attack Cast](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/105_GalfordPlasmaRayCast.wav)
+     * [Plasma Blade Attack Travel](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/106_GalfordPlasmaRayAir.wav)
+     * [Plasma Blade Attack Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/107_GalfordPlasmaRayImpact.wav)
+     * [Poppy Howls When Galford Loses](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/108_PoppyHowl.wav)
+     * [Poppy's Machine Dog Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/109_PoppyMachineGunBite.wav)
+     * [Poppy Cries when is Attacked](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/110_poppySnif.wav)
+     * [Poppy Growls randomly during the combat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/111_PoppyGrr.wav
+     * [Poppy Barks when a characther Attacks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/112_PoppyBark.wav
+
 
 
 
