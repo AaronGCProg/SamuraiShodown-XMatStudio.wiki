@@ -140,6 +140,10 @@ He is a Texan who had trained under the same teacher as ex-sailor Galford, Ayame
   After a few seconds, they all reappear behind Earthquake and say "_We got it all
   boss_".  Earthquake says something like "_Let's go, rogues._"  They may disappear.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/EarthquakeEnding.png">
+<p align="center">
+
 ### Fighting Style
 One of Earthquake's earliest advantages over several fighters was the incredible reach of his kusarigama, reaching fighters from nearly the other side of the field without too much trouble. His main move was to spin rapidly and travel across the screen. His attacks are powerful but slow and his height makes him an easy target if he missed. His moves were also limited, making it sometimes difficult to catch quick characters. In Samurai Shodown II, he gained more ninjutsu techniques to better compensate for his weaknesses such as teleporting, fire breathing, and illusions. He also cannot be tossed into the air like other characters; if the throw command is used against him, a unique attack animation is substituted instead. If needed, he can also fight opponents with his farts and burps.
 
@@ -262,6 +266,10 @@ He is a member of the enigmatic Shiranui Clan, one that follows the "path of dar
   stopped by Mai's flame fandango technique.  Gen-An cries out and falls 
   to the ground.  His last word is, "_A... Azami_".  The screen darkens and 
   it says, "_1858 - Gen-An Shiranui dies_".
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/GenAnEnding.png">
+<p align="center">
 
 ### Fighting Style
 Fight with a claw, which can also be extended with a hidden chain. It can also release poisonous gas to its adversaries. One of the most notable advantages over other characters is the unusual priority of their kicks. Players can easily combine them and counteract most attacks.
@@ -392,6 +400,10 @@ During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. 
   leaps at her, and the screen freezes as he executes an aerial slash and Mai
   executes her flame fandango.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/HaomaruEnding.png">
+</p>
+
 ### Fighting Style
 Much of his fighting style revolves around fencing based on power, and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado. vertical.
 
@@ -461,6 +473,10 @@ His role is as a sensei to his own dojo and an agent to the bakufu (the then Jap
   He then puts on a big round straw hat and as he crouches to run off, the
   screen blacks out...
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/JuubeiEnding.png">
+</p>
+
 ### Fighting Style
 He fights with a katana plus wakizashi set making use of slow, powerful strikes. Early in the series, he became well known by players for his armed parrying move, a command that could counter certain strikes from his foes if timed correctly. 
 
@@ -522,6 +538,10 @@ He is a master of the ancient art of kabuki, using his ingenious interpretations
   hither._"   It opens up, revealing the musicians from Tokyo sitting around 
   Amakusa's area and a big audience at the bottom of the screen.  Kyoshiro
   comes out and starts dancing and whipping his hair around.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/KyoshiroEnding.png">
+</p>
 
 ### Fighting Style
 He fights with a spear and fans. He fights against opponents from afar and excels at medium distance, attracting his unsuspecting opponents to be caught in one of his special moves at close range and spear movements.
@@ -589,6 +609,10 @@ She continues to fulfill this role throughout the series protecting nature and d
   is walking towards the old men.  She jumps in the air before she gets to
   the men, lifting the dress and showing her rather skinny legs.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/NakoruruEnding.png">
+</p>
+
 ### Fighting Style
 Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahaha (in "Shura/Slash") or a wolf named Shikuru (in "Rasetsu/Bust" form and later Rera). To compensate for her short weapon range, players must rely on her speed to punish her opponents' mistakes. She can also recover from her moves a little quicker than other characters, making it easier for her to hit-and-run during fights. To balance her out with the rest of the cast, her attack strength is slightly weaker than most fighters. Her move set usually incorporates slightly longer ranged attacks that project her or her animal companions to her foes so her attack range isn't limited to her sword. She can also reflect projectiles with the move, Kamui Ryusei.
 
@@ -650,6 +674,10 @@ He is the greatest warrior and hero of his village, Green Hell. Hearing from the
   the old.  "_Oh, well.  Now that things are back to normal, I guess I can
   get rid of this._"  Tam Tam throws off his mask.  The mask flies off, but
   it is at such an angle that you still can't see his face.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/TamTamEnding.png">
+</p>
 
 ### Fighting Style
 Tam Tam rarely stands at his full height during fights, staying in a crouched position nearly the entire fight. He can use the length of his limbs and scimitar to stop opponents in their tracks with his light attacks being some of the quickest and longest ranged attacks in the game. He can also protect himself by throwing skulls, spitting out anti-air fireballs, and spinning in a split-kick move. His trademark skill is his defensive crouching stance, which can switch between either a low sweeping slash or unique jumping slash. Tam Tam's greatest flaw is slow speed, most apparent to players when he jumps, along with his lengthy animations, as they easily telegraph most of his special moves. Players who play Tam Tam should have a firm grasp of their opponent's moveset and use its flaws to their greatest advantage.
@@ -784,6 +812,10 @@ He hails from a powerful family that resides in China and acts as a general in t
   "_Very well.  I shall enter the fray myself._"  Picking up his sword, he 
   runs off saying, "_Come fools, feel my wrath!_"  The screen dims, and 
   it shows, "The fight was over.  Few people remember Wan Fu now."
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/Wan-FuEnding.png">
+</p>
 
 ### Fighting Style
 A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a dao, or a Chinese saber. His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently ripped off from a temple. His weapon changes again to a chúi, or a metallic mace, in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can fling his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
@@ -1146,8 +1178,8 @@ First round exclusive with Haohmaru.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa2.gif">
-
 <p align="center">
+
 Second round.
 </p>
 
@@ -1162,6 +1194,10 @@ Second round.
 In all scenarios there are certain components that are always present, such as coins, food or the referee himself.
 
 ### Kuroko
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/kuroko.gif">
+<p align="center">
 
 Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown because his other brothers were held hostage. He is the Referee in all the matches.
 
