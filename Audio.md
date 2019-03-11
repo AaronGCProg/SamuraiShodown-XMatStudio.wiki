@@ -118,6 +118,7 @@
 >Note: The attacks are classified this way because each group does NOT relate to a specific weapon type or character.
 ***
 ## Kuroko
+   * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
 
      * [Combat Starts](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
      * [Player 2 joins the game](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/001_-_VOICE_-_Kuroko_Voice_P2joins.wav)
