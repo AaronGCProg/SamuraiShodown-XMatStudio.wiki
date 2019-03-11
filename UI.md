@@ -36,7 +36,9 @@ If the mode is 1P, the opponent will say a sentence after the character selectio
 
 ![Game Over](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(9).png)
 
-After Game Over the game will restart. If a player wins a match the game will show the 1P character selection again and it will choose a different opponent from the one you defeated. If a player defeats the final boss an ending from that character will show and the final credits will appear. 
+After Game Over the game will restart. If a player wins a match the game will show the 1P character selection again and it will choose a different opponent from the one you defeated. If a player defeats the final boss an ending from that character will show and the final credits will appear.
+
+![Final Credits](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Credits.png) 
 
 
 ***
