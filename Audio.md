@@ -34,7 +34,7 @@
 | Credits | [28 - 祭り奏でる (スタッフロール) - The Festival Performed (Staff Roll)](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/ost/28%20-%20%E7%A5%AD%E3%82%8A%E5%A5%8F%E3%81%A7%E3%82%8B%20(%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%83%AD%E3%83%BC%E3%83%AB)%20-%20The%20Festival%20Performed%20(Staff%20Roll).ogg) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Credits.png) |
 | Continue Screen| [29 - 再演の所望 (コンティニュー) ～終演 (ゲームオーバー) - Call for an Encore (Continue)](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/ost/29%20-%20%E5%86%8D%E6%BC%94%E3%81%AE%E6%89%80%E6%9C%9B%20(%E3%82%B3%E3%83%B3%E3%83%86%E3%82%A3%E3%83%8B%E3%83%A5%E3%83%BC)%20%EF%BD%9E%E7%B5%82%E6%BC%94%20(%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC)%20-%20Call%20for%20an%20Encore%20(Continue).ogg) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/ContinueScreen.png) |
 # Sound Effects
-## Stage <br>
+## Stage 
      *  Bonus Stage
 * [Bonus Stage: Complete](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/043_BonusComplete.wav)
 * [Bonus Stage: Training Dummy Gets Cut 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/044_ScarecrowCut1.wav)
