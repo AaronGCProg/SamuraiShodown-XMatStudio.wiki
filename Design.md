@@ -1159,6 +1159,30 @@ Second round.
 
 ## On the Stage
 
+In all scenarios there are certain components that are always present, such as coins, food or the referee himself.
+
+### Kuroko
+
+Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown because his other brothers were held hostage. He is the Referee in all the matches.
+
+During duels, keep a red flag next to the player and a white flag next to the opponent, and if the position of the fighters changes, so will the flags, always pointing each to their corresponding. Each time one of the two fighters hits an attack on their opponent, he will raise the corresponding flag marking a point in favor of the aggressor. It will always move around the back of the stage, staying approximately in the center relative to the two fighters. Always mark the beginning of the duel, and the end pointing with both arms on the side of the winner.
+
+<br>
+
+### Rioter
+
+During duels at random intervals we can observe a character crossing the background from right to left, or from left to right, throwing objects from time to time that can influence combat. Its objective is to alter the strategy, change the combat situation and promote aggression and improvisation to obtain the rewards or avoid the threats launched by this man.
+
+#### Coins
+The option that least influences the combat itself are the coins, since it simply adds points to the final score.
+
+#### Food
+This object can be of great help in critical situations, since consuming it will cure a small portion of life that may help you survive a blow more.
+
+#### Bombs
+From time to time he will throw the only offensive object, which if it hits one of the two fighters will take away a portion of life, giving the victim a disadvantage.
+
+<br>
 
 # Gameplay
 
