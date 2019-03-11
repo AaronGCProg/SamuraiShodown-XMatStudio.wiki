@@ -2,30 +2,25 @@ UI
 Game workflow:
 
 Start/attract player:
-*IMG*
-
 ![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png)
-![Game Intro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(5).png)
-![Game title](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(6).png)
-![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
-![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
-![Character selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(7).png)
-
 
 When the game first starts a NEO GEO logo animation appears on screen followed by the SNK logo. If the player does not enter a coin(or presses a button in the console version), the opening animation is shown. It consists of a background with one of the playable characters (Haohmaru) cutting two lamps and a tree and a foreground with some text on it: “ A Samurai fears no death.Struggles to triumph over evil. And lives for one purpose: To destroy all enemies ”. The game title will show at the end of it.
-*IMG**IMG*
+![Game Intro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(5).png)
+![Game title](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(6).png)
 
-After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening a flashing text is appearing on screen “Push 1P or 2P Start button” If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. *IMG*
-
+After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening a flashing text is appearing on screen “Push 1P or 2P Start button” If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. 
+![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
+*IMG*-> Top scores
 
 When the player enters a coin, a difficulty menu shows up allowing you to select one of four options:
-*IMG*
+![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
 If a mode is not selected after a short time, the game will select it automatically and jump to a tutorial screen where it shows the different basic attacks with the animations. When any button is pressed the game will start.
 
 
 Menus/Main game:
 After the tutorial the character selection screen is shown allowing you to pick one of twelve playable characters. If the game mode is 1P the A.I. will select a random character after you select yours. If it is 2P both of the players select their characters at the same time. If a player does not select any character in a short period of time the game will select it automatically.
-*IMG*
+![Character selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(7).png)
+
 If the mode is 1P, the opponent will say a sentence after the character selection happens and an animation with a map will show. The animation will stop after a few frames, showing a certain location on the map and telling the player which level will be selected, based on the opponent.The game starts after that screen. The first player to win two rounds wins the fight. If the player wins a round, a pop up text will appear with information within the last round as hitting percentage, the remaining life and the overall score of that round. When one of the players wins a match an animation for the winning character shows and he says a sentence. In 2P mode after someone wins a match the game automatically switches to the character selection screen of the 1P mode. However, in 1P mode, after a game is lost, the game switches into a “continue” screen where the player has ten seconds to decide if he wants to continue playing. It also displays instructions to perform a special attack with the current character.
 *IMG*
 
