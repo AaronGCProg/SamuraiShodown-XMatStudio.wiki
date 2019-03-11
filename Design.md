@@ -854,9 +854,11 @@ was nowhere to be found.
 
 # Analysis of Each Level
 
+<br>
+
 ## Difficulty and Story Progression
 
-<br>
+
 
 ### Difficulty
 
