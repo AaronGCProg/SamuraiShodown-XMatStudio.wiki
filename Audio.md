@@ -192,7 +192,7 @@
      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted3.wav)
      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted4.wav)
      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted5.wav)
-     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted16.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_getshitted6.wav)
      * [Poppy's command attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_gopoppy.wav)
      * [Plasma Blade Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_plasmablade.wav)
      * [Galford Special Grab Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_strikehead.wav)
@@ -210,7 +210,28 @@
      * [Poppy Cries when is Attacked](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/110_poppySnif.wav)
      * [Poppy Growls randomly during the combat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/111_PoppyGrr.wav)
      * [Poppy Barks when a characther Attacks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/112_PoppyBark.wav)
+## Gen-An
+ * Voice
+     * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/008_GenAn_WinRound.wav)
+     * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/009_GenAn_WinRound2.wav)
+     * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/001_GenAn_FinalScream.wav)
+     * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/002_GenAn_GetsHit1.wav)
+     * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/003_GenAn_GetsHit2.wav)
+     * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/004_GenAn_GetsHit3.wav)
+     * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/005_GenAn_GetsHit4.wav)
+     * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/006_GenAn_GetsHit5.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/007_GenAn_GetsHit6.wav)
+     * [Special attack: Slaughter House](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/voice/000_GenAn_SpecialSlaughterhouse.wav)
 
+
+ * FX
+     * [Poison Cloud Puff Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/090_HaohmaruSpitAndGenAnPoisonCloud.wav)
+     * [Slaughter House Attack Trumble](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/125_GenanSlaughterhouseTumble.wav)
+     * [Weapon Idle 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/126_GenanWeaponIdle.wav)
+     * [Weapon Idle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/127_GenanWeaponIdle.wav)
+     * [Weapon Idle 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/128_GenanWeaponIdle.wav)
+     * [Weapon Idle 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
+    
 
 
 
