@@ -118,8 +118,7 @@
 >Note: The attacks are classified this way because each group does NOT relate to a specific weapon type or character.
 ***
 ## Kuroko
-   * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
-
+ * Battle Related 
      * [Combat Starts](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
      * [Player 2 joins the game](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/001_-_VOICE_-_Kuroko_Voice_P2joins.wav)
      * [Round win](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/002_-_VOICE_-_Kuroko_Voice_Ippon.wav)
@@ -129,6 +128,7 @@
      * [Second Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/006_Kuroko_Voice_SecondRound.wav)
      * [Third Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/007_Kuroko_Voice_ThirdRound.wav)
      * [Last Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/008_Kuroko_Voice_LastRound.wav)
+ * Character presentations
      * [Haomaru presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/009_Kuroko_Voice_Haomaru.wav)
      * [Ukyo presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/010_Kuroko_Voice_Ukyo.wav)
      * [Juubei presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/011_Kuroko_Voice_Juubei.wav)
