@@ -43,9 +43,14 @@ After Game Over the game will restart. If a player wins a match the game will sh
 
 ***
 ## HUD
+![HUD explained](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/hud%20explained.png)
 
 * **R1:** Player number and his score.
 * **R2:** Icon showing the rounds won by the player in that match.
 * **R3:** Number of credits left until Game Over. The player loses a credit every time he gets defeated in a match.
-* **R4:** Icon showing the word "KO" usually, or "END" in case that a player could win the match by winning this round. The word keeps changing color if a player is almost dead.
+* **R4:** Icon showing the word "KO" usually, or "END" in case that a player could win the match by winning this round. The word keeps changing color if a player is almost dead. It alternates between the original color and white.
+* **R5:** Time left until the round ends in seconds.
+* **R6:** Health bar. It decreases as the player's health. It is usually yellow but when the character's life goes below 25% it cycles between red and white almost as the word at top (see R4).
+* **R7:** Name of the character each player is playing at the moment(name at the left side for P1 and name at the right side for P2 or A.I.).
 
+* **R8:** Power bar. It gets filled up as the player gets hit. It has different colors ranging from green to yellow then orange and finally red. Next to it there is the word Pow, which increases its size as the pow bar gets filled. It also changes color. When gets full the character turns red and deals and recieves more damage than usual.
