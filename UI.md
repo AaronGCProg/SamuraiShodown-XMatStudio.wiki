@@ -13,8 +13,7 @@ After the animation the game changes into a short gameplay demonstration where t
 
 ![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
 
-*IMG*-> Top scores
-
+![Top Scores](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(10).png)
 When the player enters a coin, a difficulty menu shows up allowing you to select one of four options:
 
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
