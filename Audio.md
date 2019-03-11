@@ -61,7 +61,7 @@
 * [Coin Drop 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/067_GoldDrop4.wav)
 * [Ukyo Stage & Bonus Stage: Fireworks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/083_BonusFireworks.wav)
 ## UI
-* [Character Select](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/00_SelectCharacter.wav)
+* [Character Select](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/00_SelectCharacter.wav)
 * [Change between Characters](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/001_SwitchCharacter.wav)
 * [Point Count](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/002_PointCount.wav)
 * [Low Health Left](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/003_LifeDrop.wav)
