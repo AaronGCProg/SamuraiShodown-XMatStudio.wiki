@@ -115,9 +115,32 @@
 * Misc.
    * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/087_FinalDraw.wav)
 ***
->Note: The attacks are classificated this way because each group does NOT relate to an specific weapon type or character.
+>Note: The attacks are classified this way because each group does NOT relate to a specific weapon type or character.
 ***
+## Kuroko
 
+     * [Combat Starts](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
+     * [Player 2 joins the game](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/001_-_VOICE_-_Kuroko_Voice_P2joins.wav)
+     * [Round win](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/002_-_VOICE_-_Kuroko_Voice_Ippon.wav)
+     * [Round end](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/003_-_VOICE_-_Kuroko_Voice_EndRound.wav)
+     * [Match win](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/004_-_VOICE_-_Kuroko_Voice_Win_BonusStageComplete.wav)
+     * [First Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/005_Kuroko_Voice_FirstRound.wav)
+     * [Second Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/006_Kuroko_Voice_SecondRound.wav)
+     * [Third Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/007_Kuroko_Voice_ThirdRound.wav)
+     * [Last Round](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/008_Kuroko_Voice_LastRound.wav)
+     * [Haomaru presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/009_Kuroko_Voice_Haomaru.wav)
+     * [Ukyo presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/010_Kuroko_Voice_Ukyo.wav)
+     * [Juubei presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/011_Kuroko_Voice_Juubei.wav)
+     * [Hanzo presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/012_Kuroko_Voice_Hanzo.wav)
+     * [Galford presentation](https://github.com/AaronGCProg/SamuraiShodownXMatStudio/blob/master/audio/fx/kuroko/013_Kuroko_Galford.wav)
+     * [Nakoruru presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/014_Kuroko_Nakoruru.wav)
+     * [Tam Tam presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/015_Kuroko_TamTam.wav)
+     * [Charlotte presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/016_Kuroko_Charlotte.wav)
+     * [Gen-An presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/017_Kuroko_Genan.wav)
+     * [Kyoshiro presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/018_Kuroko_Kyoshiro.wav)
+     * [Earthquake presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/019_Kuroko_EQ.wav)
+     * [Wan Fu presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/020_Kuroko_WanFu.wav)
+     * [Amakusa presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/021_Kuroko_Amakusa.wav)
 
 
 
