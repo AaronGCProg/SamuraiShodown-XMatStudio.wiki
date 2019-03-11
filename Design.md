@@ -870,7 +870,9 @@ The computer is very smart, even on lower settings. The only difference is that 
 
 As you progress the campaign of your character the difficulty increases, being increasingly difficult than the previous to the point of reaching the [final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will be the most difficult of all.
 
-<br>
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Ending1.png">
+</p>
 
 ### Story Progression
 
