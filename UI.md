@@ -31,3 +31,7 @@ If the mode is 1P, the opponent will say a sentence after the character selectio
  If he decides to continue, the screen will jump to the 1P character selection screen and one credit will be subtracted. If he does not have enough credits the game will go to the Game Over screen. If he decides not to continue the game will also jump to the Game Over screen. 
 *IMG*
 After Game Over the game will restart. If a player wins a match the game will show the 1P character selection again and it will choose a different opponent from the one you defeated. If a player defeats the final boss an ending from that character will show and the final credits will appear. 
+
+
+***
+
