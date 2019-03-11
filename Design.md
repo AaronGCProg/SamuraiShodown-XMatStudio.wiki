@@ -746,6 +746,10 @@ Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Des
   sword, twirls it, and trims the stems.  The flowers land neatly around her 
   head.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
+</p>
+
 ### Fighting Style
 Ukyo is relatively defensive, relying on his quick sword strikes to punish his opponents' mistakes. Much of it focuses on quick draws of both battōjutsu and iaijutsu; in older games, Ukyo's stance was rather unique since it faced towards the background, while in later games it has been developed more into being akin to a battōjutsu-styled stance; both examples were stances that had him somewhat facing away from his foe (most likely due to his tuberculosis) which was a unique thing at the time in fighting games.
 
@@ -1193,6 +1197,7 @@ Second round.
 
 In all scenarios there are certain components that are always present, such as coins, food or the referee himself.
 
+***
 ### Kuroko
 
 <p align="center">
@@ -1202,9 +1207,11 @@ In all scenarios there are certain components that are always present, such as c
 Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown because his other brothers were held hostage. He is the Referee in all the matches.
 
 During duels, keep a red flag next to the player and a white flag next to the opponent, and if the position of the fighters changes, so will the flags, always pointing each to their corresponding. Each time one of the two fighters hits an attack on their opponent, he will raise the corresponding flag marking a point in favor of the aggressor. It will always move around the back of the stage, staying approximately in the center relative to the two fighters. Always mark the beginning of the duel, and the end pointing with both arms on the side of the winner.
+***
 
 <br>
 
+***
 ### Rioter
 
 During duels at random intervals we can observe a character crossing the background from right to left, or from left to right, throwing objects from time to time that can influence combat. Its objective is to alter the strategy, change the combat situation and promote aggression and improvisation to obtain the rewards or avoid the threats launched by this man.
@@ -1217,6 +1224,7 @@ This object can be of great help in critical situations, since consuming it will
 
 #### Bombs
 From time to time he will throw the only offensive object, which if it hits one of the two fighters will take away a portion of life, giving the victim a disadvantage.
+***
 
 <br>
 
