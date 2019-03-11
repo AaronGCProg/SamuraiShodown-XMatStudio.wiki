@@ -10,11 +10,13 @@ When the game first starts a NEO GEO logo animation appears on screen followed b
 ![Game title](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(6).png)
 
 After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening a flashing text is appearing on screen _“Push 1P or 2P Start button”_ If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. 
+
 ![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
 
 *IMG*-> Top scores
 
 When the player enters a coin, a difficulty menu shows up allowing you to select one of four options:
+
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
 
 If a mode is not selected after a short time, the game will select it automatically and jump to a tutorial screen where it shows the different basic attacks with the animations. When any button is pressed the game will start.
@@ -22,14 +24,18 @@ If a mode is not selected after a short time, the game will select it automatica
 
 ### Menus/Main game:
 After the tutorial the character selection screen is shown allowing you to pick one of twelve playable characters. If the game mode is 1P the A.I. will select a random character after you select yours. If it is 2P both of the players select their characters at the same time. If a player does not select any character in a short period of time the game will select it automatically.
+
 ![Character selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(7).png)
 
 If the mode is 1P, the opponent will say a sentence after the character selection happens and an animation with a map will show. The animation will stop after a few frames, showing a certain location on the map and telling the player which level will be selected, based on the opponent.The game starts after that screen. The first player to win two rounds wins the fight. If the player wins a round, a pop up text will appear with information within the last round as hitting percentage, the remaining life and the overall score of that round. When one of the players wins a match an animation for the winning character shows and he says a sentence. In 2P mode after someone wins a match the game automatically switches to the character selection screen of the 1P mode. However, in 1P mode, after a game is lost, the game switches into a _“continue”_ screen where the player has ten seconds to decide if he wants to continue playing. It also displays instructions to perform a special attack with the current character.
-*IMG*
+
+![Continue](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(8).png)
 
 ### End Game
  If he decides to continue, the screen will jump to the 1P character selection screen and one credit will be subtracted. If he does not have enough credits the game will go to the Game Over screen. If he decides not to continue the game will also jump to the Game Over screen. 
-*IMG*
+
+![Game Over](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(9).png)
+
 After Game Over the game will restart. If a player wins a match the game will show the 1P character selection again and it will choose a different opponent from the one you defeated. If a player defeats the final boss an ending from that character will show and the final credits will appear. 
 
 
