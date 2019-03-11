@@ -747,7 +747,7 @@ Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Des
   head.
 
 <p align="center">
-<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/UkyoEnding.png">
 </p>
 
 ### Fighting Style
