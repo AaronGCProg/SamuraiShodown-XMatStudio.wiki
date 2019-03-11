@@ -89,7 +89,7 @@
    * [Weapon Block 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/020.5_WeaponBlock3.wav)
    * [Weapon Sheath](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/021_WeaponPutAway.wav)
    * [Weapon Struggle 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/041_SwordStruggleLarge.wav)
-   * [Weapon Struggle 2](https://github.com/AaronGCProg/SamuraiShodown-
+   * [Weapon Struggle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/042_SwordStruggleShort.wav)
 * Close Combat Related
    * [Punch](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/022_PunchConnect.wav)
    * [Punch Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/023_WeaponNearPunchConnect.wav)
@@ -97,7 +97,6 @@
    * [Kick Miss 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/025_LightKickMiss1.wav)
    * [Kick Miss 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/026_LightKickMiss2.wav)
    * [Kick Miss 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/027_HeavyKickMiss.wav)
-XMatStudio/tree/master/audio/fx/generalcombat/042_SwordStruggleShort.wav)
    * [Air Throw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/061_ThrowAirSound.wav)
    * [Death Blood](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/062_DeathBlood.wav)
    * [Start Throw & Weaponless Block](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/062_DeathBlood.wav)
