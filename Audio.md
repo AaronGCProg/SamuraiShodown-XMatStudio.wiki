@@ -56,7 +56,7 @@
    * [Charlotte Stage: Chandelier Falls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/058_CharlotteStageUpFall.wav)
    * [Charlotte Stage: Pilar Breaks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/059_CharlotteStagePilarBreak.wav)
    * [Charlotte Stage: Pilar Falls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/060_CharlotteStagePilarFall.wav)
-*General Sounds
+* General Sounds
    * [Bomb Explosion](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/063_BombExplosio.wavn)
    * [Coin Drop 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/064_GoldDrop1.wav)
    * [Coin Drop 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/stagesound/065_GoldDrop2.wav)
