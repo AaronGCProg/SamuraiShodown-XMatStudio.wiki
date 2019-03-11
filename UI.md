@@ -11,10 +11,12 @@ When the game first starts a NEO GEO logo animation appears on screen followed b
 
 After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening a flashing text is appearing on screen “Push 1P or 2P Start button” If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. 
 ![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
+
 *IMG*-> Top scores
 
 When the player enters a coin, a difficulty menu shows up allowing you to select one of four options:
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
+
 If a mode is not selected after a short time, the game will select it automatically and jump to a tutorial screen where it shows the different basic attacks with the animations. When any button is pressed the game will start.
 
 
