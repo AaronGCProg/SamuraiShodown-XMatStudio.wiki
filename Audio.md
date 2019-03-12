@@ -207,7 +207,7 @@
      * [Plasma Blade Attack Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/107_GalfordPlasmaRayImpact.wav)
      * [Poppy Howls When Galford Loses](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/108_PoppyHowl.wav)
      * [Poppy's Machine Dog Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/109_PoppyMachineGunBite.wav)
-     * [Poppy Cries when is Attacked](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/110_poppySnif.wav)
+     * [Poppy Cries when it is Attacked](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/110_poppySnif.wav)
      * [Poppy Growls randomly during the combat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/111_PoppyGrr.wav)
      * [Poppy Barks when a characther Attacks](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/112_PoppyBark.wav)
 ## Gen-An
