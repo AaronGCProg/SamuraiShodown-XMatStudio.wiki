@@ -20,7 +20,7 @@
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level)<br>
    * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
    * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
-   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees)
+   * [Referees](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees)
 
 
 <br>
