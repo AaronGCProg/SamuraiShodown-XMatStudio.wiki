@@ -1234,7 +1234,24 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 <br>
 
-## Collision Layout
+
+# Collision Layout
+
+## Characters Hitboxes
+
+
+
+***
+
+### 1. Charlotte
+
+|  Attack Type   |   Low Range   |  Long Range    |  Framerate    |
+| ------------- | ------------- |------------- |------------- |
+| Light Attack | Screenshot | Screenshot | Framerate |
+| Heavy Attack | Screenshot | Screenshot | Framerate |
+
+***
+
 
 
 # Gameplay
