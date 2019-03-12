@@ -289,7 +289,7 @@
 
 ## Jubei
   * Voice
-      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
+  * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
       * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attackstrong.wav)
       * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration.wav)
       * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration2.wav)
@@ -300,14 +300,42 @@
       * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted4.wav)
       * [Special 1: Geyser Thrust Initial Sound](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_nikkasuinitial.wav)
       * [Special 2: Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_shigetsutoh.wav)
+    
 
   * FX
 
       * [Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/fx/094_JubeiWaveMissile.wav)
       * [Tsunami Sabre Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/fx/095_JubeiWaveMissileImpact.wav)
-      * [Geyser Thrust Energy Column](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/091_SwordAirCelebrationAndCMoonSlash.wav)
+      * [Geyser Thrust Energy Column](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/fx/097_JubeiSpecialSlashUp.wav)
 
      
+## Kyoshiro
+  * Voice
+       * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_attack1.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_attack2.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_celebration1.wav)
+      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_celebration2.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_getshitted4.wav)
+      * [Special 1: Lion's Tail Blast ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_lionstail.wav)
+      * [Special 2: Twisting Heavens](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/voice/kyoshiro_twistingheavens.wav)
+
+  * FX
+
+      * [Twisting Heavens Cast](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/131_KyoshiroTwistingHeavens.wav)
+      * [Twisting Heavens Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/132_KyoshiroTwistingHeavens.wav)
+      * [Lion's Tail Blast & Dance of Fire](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/133_KyoshiroLionsTailBlastAndDanceofFire.wav)
+      * [Stick into the ground when doing a round kick](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/134_KyosihroRoundKickAirStickInGroundAndCutWindFan.wav)
+      * [Stick into the ground ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/135_KyoshiroWoodenStickGround.wav)
+      * [Slash A Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/136_KyoshiroAmiss.wav)
+      * [Rotating Sword during Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/137_KyoshiroCelebration.wav)
+
+
+
+
 ## Ukyo
   * Voice
 
@@ -328,7 +356,7 @@
 
   * FX
 
-    * [Special: Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/fx/092_UkyoConcealedSabreSwallaowSwipe.wav)
+    * [Special: Concealed Sabre Swallow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/fx/092_UkyoConcealedSabreSwallaowSwipe.wav)
 
     
 
