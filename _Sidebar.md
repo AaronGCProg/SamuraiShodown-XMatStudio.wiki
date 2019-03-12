@@ -16,8 +16,8 @@
    3.4 [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) 
 
 
-4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
-   4.1[WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow)
+4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)<br>
+   4.1[WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow)<br>
    4.2[HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud)
 
 
