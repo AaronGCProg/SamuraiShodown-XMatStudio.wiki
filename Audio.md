@@ -70,7 +70,7 @@
 * [Low Health Left](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/003_LifeDrop.wav)
 * [Time Up](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/004_TimeUp.wav)
 ## General Combat
-* Weapon Related
+* Weapon Related (*)
    * [Slash 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/005_Slash1.wav)
    * [Slash 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/006_Slash2.wav)
    * [Slash 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/007_Slash3Hard.wav)
