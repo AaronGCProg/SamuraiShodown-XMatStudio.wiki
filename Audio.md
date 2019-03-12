@@ -115,7 +115,7 @@
 * Misc.
    * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/087_FinalDraw.wav)
 ***
->(*)Note: The attacks are classified this way because each group does NOT relate to a specific weapon type or character. Each character uses sound of up to three attack types; which makes it basically random.
+>(*)[Note](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#note1): The attacks are classified this way because each group does NOT relate to a specific weapon type or character. Each character uses sound of up to three attack types; which makes it basically random.
 ***
 ## Kuroko
  * Battle Related 
