@@ -289,7 +289,7 @@
 
 ## Jubei
   * Voice
-  * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
       * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attackstrong.wav)
       * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration.wav)
       * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration2.wav)
