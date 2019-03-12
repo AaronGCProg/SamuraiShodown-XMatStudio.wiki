@@ -429,7 +429,49 @@
       * [Special: Exploding Wave throw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
       *[Special: Exploding Wave impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/stagesound/063_BombExplosion.wav)
       * [Special: Slicing Gust](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/123_CharlottePowerGradationAndWanFu2ndSuper.wav)
-    
+
+## Amakusa
+  * Voice
+
+      * [Disappear after getting hit](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_disappear.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_celebration1.wav)
+      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_celebration2.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted5.wav)
+      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_getshitted6.wav)
+      * [Laught while fighting](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_laught.wav)
+      * [Fumikomi & Hikigome Warp](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_laught.wav)
+
+
+
+  * FX
+
+      * [Disappear after getting hit](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/150_AmakusaDissapear.wav)
+      * [Appears](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/146_AmakusaAppear.wav)
+      * [Fumikomi & Hikigome Warp](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/145_AmakusaQuickTeleport.wav)
+      * [Meshii Gokushi Reiha](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/147_AmakusaSpiritFire.wav)
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/148_AmakusaBallAttack.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/149_AmakusaBallAttack2.wav)
+      * [Unu Anten Nyumetsu Seyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/151_AmakusaKamikazeDrop.wav)
+      * [Dark Center](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/fx/152_AmakusaDarkCenter.wav)
+
+
+## Unreleased/Unused
+  * [1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/036_Unkown.wav)
+  * [2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/037_Unkown2.wav)
+  * [3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3 (2).wav)
+  * [4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3 (3).wav)
+  * [5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/088.wav)
+  * [6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/100.wav)
+  * [7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/130.wav)
+  * [8](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/138.wav)
+  * [9](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/144.wav)
+
+     
 
 
 
