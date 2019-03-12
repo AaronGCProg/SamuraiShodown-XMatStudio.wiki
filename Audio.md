@@ -360,6 +360,30 @@
 
 
 
+## Tam Tam
+  * Voice
+
+      * [Jump](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_jump.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_celebration.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted5.wav)
+      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_getshitted6.wav)
+      * [Special: Paguna Deos](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_pagunadeos.wav)
+      * [Special: Paguna Paguna](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/voice/tamtam_pagunapaguna.wav)
+
+  * FX
+    
+      * [Special: Mula Gaboora](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/fx/121_TamTamSkullThrow.wav)
+      * [Special: Paguna Deos](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/fx/122_TamTamRollingKick.wav)
+      * [Special: Ahau Gabara](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/fx/119_TamTamFlamethrowerAttack.wav)
+      * [Special: Ahau Gabara impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/tamtam/fx/120_TamTamFlamethrowerImpact.wav)
+
+
+
 
 ## Ukyo
   * Voice
@@ -383,6 +407,28 @@
 
     * [Special: Concealed Sabre Swallow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/fx/092_UkyoConcealedSabreSwallaowSwipe.wav)
 
+
+
+
+## Wan Fu
+  * Voice
+
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_attack.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_attack2.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_celebration.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_getshitted4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_getshitted5.wav)
+      * [Special: Exploding Wave](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/voice/wanfu_special.wav)
+
+  * FX
+
+      * [Special: Exploding Wave throw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
+      *[Special: Exploding Wave impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/stagesound/063_BombExplosion.wav)
+      * [Special: Slicing Gust](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/123_CharlottePowerGradationAndWanFu2ndSuper.wav)
     
 
 
