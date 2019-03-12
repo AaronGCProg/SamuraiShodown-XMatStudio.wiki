@@ -90,6 +90,10 @@
    * [Weapon Sheath](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/021_WeaponPutAway.wav)
    * [Weapon Struggle 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/041_SwordStruggleLarge.wav)
    * [Weapon Struggle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/042_SwordStruggleShort.wav)
+***
+> #### Weapon Related Note
+> The attacks are classified this way because each group does NOT relate to a specific weapon type or character. Each character uses sound of up to three attack types; which makes it basically random.
+***
 * Close Combat Related
    * [Punch](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/022_PunchConnect.wav)
    * [Punch Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/023_WeaponNearPunchConnect.wav)
@@ -114,10 +118,7 @@
    * [Grab/Special Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/086_GroundFinish.wav)
 * Misc.
    * [Last Draw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/087_FinalDraw.wav)
-***
-> #### Weapon Related Note
-> The attacks are classified this way because each group does NOT relate to a specific weapon type or character. Each character uses sound of up to three attack types; which makes it basically random.
-***
+
 ## Kuroko
  * Battle Related 
      * [Combat Starts](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kuroko/000_-_VOICE_-_Kuroko_Voice_StartCombat.wav)
