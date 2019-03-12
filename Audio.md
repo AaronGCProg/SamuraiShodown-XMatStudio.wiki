@@ -175,12 +175,12 @@
      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_getshitted3.wav)
      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_getshitted4.wav)
      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_getshitted5.wav)
-     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_getshitted16.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_getshitted6.wav)
      * [Earthquake's Jump](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/voice/eq_jump.wav)
  * FX
      * [Earthquake's Sprint](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/139_EQSprint.wav)
      * [Earthquake stops moving 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/140_EQmovementend.wav)
-     * [Earthquake stops moving 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/141_EQmovementendt.wav)
+     * [Earthquake stops moving 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/141_EQmovementend.wav)
      * [Earthquake's Henchman appear after Amakusa's defeat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
 ## Galford
  * Voice
