@@ -326,7 +326,7 @@
   * FX
 
       * [Twisting Heavens Cast](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/131_KyoshiroTwistingHeavens.wav)
-      * [Twisting Heavens Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/132_KyoshiroTwistingHeavens.wav)
+      * [Twisting Heavens Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/132_KyoshiroTwisting%20Heavens.wav)
       * [Lion's Tail Blast & Dance of Fire](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/133_KyoshiroLionsTailBlastAndDanceofFire.wav)
       * [Stick into the ground when doing a round kick](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/134_KyosihroRoundKickAirStickInGroundAndCutWindFan.wav)
       * [Stick into the ground ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/135_KyoshiroWoodenStickGround.wav)
