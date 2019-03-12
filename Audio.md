@@ -231,8 +231,8 @@
      * [Special Slaughter House Attack Trumble](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/125_GenanSlaughterhouseTumble.wav)
      * [Standing up with the Weapon 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/126_GenanWeaponIdle.wav)
      * [Standing up with the Weapon 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/127_GenanWeaponIdle.wav)
-     * [Standing up with the Weapon 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/128_GenanWeaponIdle.wav)
-     * [Standing up with the Weapon 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
+     * [Standing up with the Weapon 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
+     * [Standing up with the Weapon 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/130_GenanWeaponIdle.wav)
 
 ## Hanzo
   * Voice
