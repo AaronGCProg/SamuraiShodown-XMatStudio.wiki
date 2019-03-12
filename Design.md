@@ -20,7 +20,7 @@
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level)<br>
    * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
    * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
-   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
+   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees)
 
 
 <br>
@@ -1200,10 +1200,9 @@ Second round.
 
 <br><br>
 
-## On the Stage
+## Referees
 
-In all scenarios there are certain components that are always present, such as coins, food or the referee himself.
-
+In all scenarios there are certain components that are always present, such as coins, food, bombs which is responsible for distributing them during the battle the Rioter referee, or the Kuroko, who marks each step during combat, beginning, end and others with two flags.
 ***
 ### Kuroko
 
