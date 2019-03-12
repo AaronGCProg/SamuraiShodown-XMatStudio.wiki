@@ -1,3 +1,39 @@
+# Page Index
+
+* [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
+   * [Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#stage)
+   * [UI](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ui)
+   * [General Combat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#general-combat)
+   * [Kuroko (referee)](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#kuroko)
+   * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#charlotte)
+   * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#earthquake)
+   * [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#galford)
+   * [Gen-An](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#gen-an)
+   * [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#hanzo)
+   * [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#haohmaru)
+   * [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#jubei)
+   * [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#kyoshiro)
+   * [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#nakoruru)
+   * [Tam-Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#tam-tam)
+   * [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ukyo)
+   * [Wan-Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#wan-fu)
+   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#amakusa)
+   * [Unreleased/Unused](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#unreleasedunused)
+
+
+<br>
+
+* [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost)<br>
+   * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
+   * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
+   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
+
+
+<br>
+
+* [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
+* [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
+
 
 # OST
 
@@ -430,7 +466,7 @@
       *[Special: Exploding Wave impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/stagesound/063_BombExplosion.wav)
       * [Special: Slicing Gust](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/123_CharlottePowerGradationAndWanFu2ndSuper.wav)
 
-## Amakusa
+## Final Boss - Amakusa
   * Voice
 
       * [Disappear after getting hit](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/amakusa/voice/amakusa_disappear.wav)
