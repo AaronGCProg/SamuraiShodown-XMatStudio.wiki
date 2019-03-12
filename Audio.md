@@ -184,8 +184,8 @@
      * [Earthquake's Henchman appear after Amakusa's defeat](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/eq/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
 ## Galford
  * Voice
-     * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/\galford/voice/galford_attack1.wav)
-     * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/\galford/voice/galford_attack2.wav)
+     * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_attack1.wav)
+     * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_attack2.wav)
      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_celebration1.wav)
      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_celebration2.wav)
      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/voice/galford_finalscream.wav)
