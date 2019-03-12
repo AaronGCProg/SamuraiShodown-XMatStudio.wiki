@@ -1,4 +1,8 @@
 # Page Index
+* [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost)<br>
+   * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
+   * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
+   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
 
 * [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
    * [Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#stage)
@@ -19,20 +23,6 @@
    * [Wan-Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#wan-fu)
    * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#amakusa)
    * [Unreleased/Unused](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#unreleasedunused)
-
-
-<br>
-
-* [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost)<br>
-   * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
-   * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
-   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
-
-
-<br>
-
-* [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
-* [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
 
 
 # OST
