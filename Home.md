@@ -53,13 +53,33 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 
 # Index
-* [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki)
-* [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)
-* [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)
-* [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
-* [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)
-* [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
-* [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
+1. [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
+    1.1 [Game Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#samurai-shodown) <br>
+    1.2 [Team Members](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
+
+2. [General Analysis](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/General-Analysis)   
+    2.1 [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) <br>
+    2.2 [Similar Games](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#similar-games) <br>
+    2.3 [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
+    2.4 [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) <br>
+    2.5 [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game)
+
+3. [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)<br>
+   3.1 [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
+   3.2 [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br>
+   3.3 [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br>
+   3.4 [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) 
+
+
+4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)
+
+5. [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)<br>
+   5.1 [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
+   5.2 [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
+
+6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
+
+7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
 
 <br>
 
