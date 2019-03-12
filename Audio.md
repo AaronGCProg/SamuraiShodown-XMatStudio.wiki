@@ -236,7 +236,6 @@
 
 ## Hanzo
   * Voice
-
       * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/003_Hanzo_Hit.wav)
       * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/000_Hanzo_RoundWin.wav)
       * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/004_Hanzo_RoundWin2.wav)
@@ -258,8 +257,35 @@
       * [Special Ninja Shrike Dash grab drop](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/103_GalfordSpecialGrabDrop.wav)
       * [Special Ninja Shadow Split](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/099_GalfordAndHanzoClone.wav)
       * [Special Ninja Exploding Rage Blast impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/093_NakoruruamahahaFlightImpactAndHanzoExplosion.wav)
-      
 
+## Haohmaru
+  * Voice
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_attacklong1.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_attacklong2.wav)
+      * [Attack 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_attacklong3.wav)
+      * [Attack 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_attackshort1.wav)
+      * [Attack 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_attackshort1.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_celebration1.wav)
+      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_celebration2.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted5.wav)
+      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted6.wav)
+      * [Gets hit 7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted7.wav)
+      * [Gets hit 8](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted8.wav)
+      * [Gets hit 9](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_getshitted9.wav)
+      * [Special 1: Crescent Moon Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_kogetsuzan.wav)
+      * [Special 2: Cyclone Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/voice/haohmaru_senpuuretsuzan.wav)
+
+  * FX
+
+      * [Special Cyclone Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/089_HaohmaruTornado.wav)
+      * [Spit before a battle](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/090_HaohmaruSpitAndGenAnPoisonCloud.wav)
+      * [Sword sound during the Celebration & Special Cresent Moon Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/091_SwordAirCelebrationAndCMoonSlash.wav)
+     
 ## Ukyo
   * Voice
 
