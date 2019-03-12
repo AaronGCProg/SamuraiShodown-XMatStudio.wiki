@@ -290,17 +290,16 @@
 ## Jubei
   * Voice
       * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
-      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1strong.wav)
-      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration1.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attackstrong.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration.wav)
       * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration2.wav)
       * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_finalscream.wav)
       * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted1.wav)
       * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted2.wav)
       * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted3.wav)
       * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted4.wav)
-    
       * [Special 1: Geyser Thrust Initial Sound](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_nikkasuinitial.wav)
-      * [Special 2: Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_shigetsutohn.wav)
+      * [Special 2: Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_shigetsutoh.wav)
 
   * FX
 
