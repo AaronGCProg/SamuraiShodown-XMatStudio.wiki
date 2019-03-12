@@ -331,7 +331,32 @@
       * [Stick into the ground when doing a round kick](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/134_KyosihroRoundKickAirStickInGroundAndCutWindFan.wav)
       * [Stick into the ground ](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/135_KyoshiroWoodenStickGround.wav)
       * [Slash A Miss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/136_KyoshiroAmiss.wav)
-      * [Rotating Sword during Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/137_KyoshiroCelebration.wav)
+      * [Spinning Sword during Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/kyoshiro/fx/137_KyoshiroCelebration.wav)
+
+## Nakoruru
+  * Voice
+       * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_attack1.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_attack2.wav)
+      * [Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voicenakoruru_celebration.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted5.wav)
+      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_getshitted6.wav)
+      * [Special 1: Annu Mutsube](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_annumutsube.wav)
+      * [Summon Mamahaha](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/voice/nakoruru_summoneagle.wav)
+
+  * FX
+
+      * [Mamahaha Flight 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/093_NakoruruamahahaFlightImpactAndHanzoExplosion.wav)
+      * [Mamahaha Flight 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/098_NakoruruaMahaha Flight.wav)
+      * [Mamahaah Flight, Mamahaah's growl](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/117_NakoruruEagleAttack.wav)
+      * [Annu Mutsube](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/113_NakoruruAnnu Mutsube.wav)
+      * [Sword Spin Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/114_NakoruruSwordSpinCelebration.wav)
+      * [Summon Mamahaha Response](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/116_NakoruruEagleCall.wav)
+      * [Mamahaha Flying](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/118_NakoruruEagleWinds.wav)
 
 
 
