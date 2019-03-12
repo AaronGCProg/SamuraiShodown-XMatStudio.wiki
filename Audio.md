@@ -273,7 +273,7 @@
      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/006_Ukyo_GetsHit5.wav)
      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/007_Ukyo_GetsHit6.wav)
      * [Gets hit 7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/008_Ukyo_GetsHit7.wav)
- * [Special: Concealed Sabre Snowfall Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/011_Ukyo_SpecialSlash.wav)
+     * [Special: Concealed Sabre Snowfall Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/011_Ukyo_SpecialSlash.wav)
      * [Special:Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_SpecialSabre.wav)
 
   * FX
