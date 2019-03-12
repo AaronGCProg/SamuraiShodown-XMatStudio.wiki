@@ -199,7 +199,7 @@
 
  * FX
      * [Galford Shadow Clone Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/099_GalfordAndHanzoClone.wav)
-     * [Log Trick Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/101_HanzoGalfordLogTrick.wav)
+     * [Head Replica Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/101_HanzoGalfordLogTrick.wav)
      * [Special Grab Attack Start](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/102_GalfordSpecialGrabUpt.wav)
      * [Special Grab Attack Finish](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/103_GalfordSpecialGrabDrop.wav)
      * [Plasma Blade Attack Cast](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/galford/fx/105_GalfordPlasmaRayCast.wav)
