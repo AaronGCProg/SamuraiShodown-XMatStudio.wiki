@@ -17,8 +17,9 @@
 
 
 4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)<br>
-   4.1[WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow)<br>
-   4.2[HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud)
+   4.1 [WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
+   4.2 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
+
 
 
 5. [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)<br>
