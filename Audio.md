@@ -231,6 +231,55 @@
      * [Weapon Idle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/127_GenanWeaponIdle.wav)
      * [Weapon Idle 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/128_GenanWeaponIdle.wav)
      * [Weapon Idle 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
+
+## Hanzo
+  * Voice
+
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/003_Hanzo_Hit.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/000_Hanzo_RoundWin.wav)
+      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/004_Hanzo_RoundWin2.wav)
+      * [Final Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/005_Hanzo_FinalScream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/006_Hanzo_GetsHit1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/007_Hanzo_GetsHit2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/008_Hanzo_GetsHit3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/009_Hanzo_GetsHit4.wav)
+      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/010_Hanzo_GetsHit5.wav)
+      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/011_Hanzo_GetsHit6.wav)
+      * [Special 1: Ninja Exploding Rage Blast](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/001_Hanzo_SpecialBlast.wav)
+      * [Special 2: Ninja Shrike Dash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/voice/002_Hanzo_SpecialDash.wav)
+
+  * FX
+
+      * [Log Trick Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/101_HanzoGalfordLogTrick.wav)
+      * [Special Ninja Windsplitter](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/104_HanzoNinjaWindsplitter.wav)
+      * [Special Ninja Shrike Dash grab up](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/102_GalfordSpecialGrabUp.wav)
+      * [Special Ninja Shrike Dash grab drop](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/103_GalfordSpecialGrabDrop.wav)
+      * [Special Ninja Shadow Split](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/099_GalfordAndHanzoClone.wav)
+      * [Special Ninja Exploding Rage Blast impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/hanzo/fx/093_NakoruruamahahaFlightImpactAndHanzoExplosion.wav)
+      
+
+## Ukyo
+  * Voice
+
+     * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/009_Ukyo_RoundWin.wav)
+     * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/010_Ukyo_RoundWin2.wav)
+     * [Celebration 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/000_Ukyo_GameWin.wav)
+     * [Celebration 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_GameWin2.wav)
+     * [Special: Concealed Sabre Snowfall Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/011_Ukyo_SpecialSlash.wav)
+     * [Special:Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_SpecialSabre.wav)
+     * [Final Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/001_Ukyo_FinalScream.wav)
+     * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/002_Ukyo_GetsHit1.wav)
+     * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/003_Ukyo_GetsHit2.wav)
+     * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/004_Ukyo_GetsHit3.wav)
+     * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/005_Ukyo_GetsHit4.wav)
+     * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/006_Ukyo_GetsHit5.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/007_Ukyo_GetsHit6.wav)
+     * [Gets hit 7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/008_Ukyo_GetsHit7.wav)
+
+  * FX
+
+    * [Special: Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/fx/092_UkyoConcealedSabreSwallaowSwipe.wav)
+
     
 
 
