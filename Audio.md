@@ -351,9 +351,9 @@
   * FX
 
       * [Mamahaha Flight 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/093_NakoruruamahahaFlightImpactAndHanzoExplosion.wav)
-      * [Mamahaha Flight 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/098_NakoruruaMahaha Flight.wav)
+      * [Mamahaha Flight 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/098_NakoruruaMahaha%20Flight.wav)
       * [Mamahaah Flight, Mamahaah's growl](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/117_NakoruruEagleAttack.wav)
-      * [Annu Mutsube](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/113_NakoruruAnnu Mutsube.wav)
+      * [Annu Mutsube](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/113_NakoruruAnnu%20Mutsube.wav)
       * [Sword Spin Celebration](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/114_NakoruruSwordSpinCelebration.wav)
       * [Summon Mamahaha Response](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/116_NakoruruEagleCall.wav)
       * [Mamahaha Flying](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/nakoruru/fx/118_NakoruruEagleWinds.wav)
