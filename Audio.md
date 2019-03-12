@@ -225,12 +225,12 @@
 
 
  * FX
-     * [Poison Cloud Puff Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/090_HaohmaruSpitAndGenAnPoisonCloud.wav)
-     * [Slaughter House Attack Trumble](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/125_GenanSlaughterhouseTumble.wav)
-     * [Weapon Idle 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/126_GenanWeaponIdle.wav)
-     * [Weapon Idle 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/127_GenanWeaponIdle.wav)
-     * [Weapon Idle 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/128_GenanWeaponIdle.wav)
-     * [Weapon Idle 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
+     * [Special Poison Cloud Puff Attack](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/090_HaohmaruSpitAndGenAnPoisonCloud.wav)
+     * [Special Slaughter House Attack Trumble](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/125_GenanSlaughterhouseTumble.wav)
+     * [Standing up with the Weapon 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/126_GenanWeaponIdle.wav)
+     * [Standing up with the Weapon 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/127_GenanWeaponIdle.wav)
+     * [Standing up with the Weapon 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/128_GenanWeaponIdle.wav)
+     * [Standing up with the Weapon 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/genan/fx/129_GenanWeaponIdle.wav)
 
 ## Hanzo
   * Voice
@@ -265,8 +265,6 @@
      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/010_Ukyo_RoundWin2.wav)
      * [Celebration 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/000_Ukyo_GameWin.wav)
      * [Celebration 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_GameWin2.wav)
-     * [Special: Concealed Sabre Snowfall Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/011_Ukyo_SpecialSlash.wav)
-     * [Special:Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_SpecialSabre.wav)
      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/001_Ukyo_FinalScream.wav)
      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/002_Ukyo_GetsHit1.wav)
      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/003_Ukyo_GetsHit2.wav)
@@ -275,6 +273,8 @@
      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/006_Ukyo_GetsHit5.wav)
      * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/007_Ukyo_GetsHit6.wav)
      * [Gets hit 7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/008_Ukyo_GetsHit7.wav)
+ * [Special: Concealed Sabre Snowfall Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/011_Ukyo_SpecialSlash.wav)
+     * [Special:Concealed Sabre Swallaow Swipe](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/ukyo/voice/012_Ukyo_SpecialSabre.wav)
 
   * FX
 
