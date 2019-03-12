@@ -463,8 +463,8 @@
 ## Unreleased/Unused
   * [1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/036_Unkown.wav)
   * [2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/037_Unkown2.wav)
-  * [3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3 (2).wav)
-  * [4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3 (3).wav)
+  * [3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3%20(2).wav)
+  * [4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/038_Unkown3%20(3).wav)
   * [5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/088.wav)
   * [6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/100.wav)
   * [7](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/unused/130.wav)
