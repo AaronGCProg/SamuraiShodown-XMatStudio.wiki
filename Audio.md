@@ -285,6 +285,29 @@
       * [Special Cyclone Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/089_HaohmaruTornado.wav)
       * [Spit before a battle](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/090_HaohmaruSpitAndGenAnPoisonCloud.wav)
       * [Sword sound during the Celebration & Special Cresent Moon Slash](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/091_SwordAirCelebrationAndCMoonSlash.wav)
+
+
+## Jubei
+  * Voice
+      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1.wav)
+      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_attack1strong.wav)
+      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration1.wav)
+      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_celebration2.wav)
+      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_finalscream.wav)
+      * [Gets hit 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted1.wav)
+      * [Gets hit 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted2.wav)
+      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted3.wav)
+      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_getshitted4.wav)
+    
+      * [Special 1: Geyser Thrust Initial Sound](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_nikkasuinitial.wav)
+      * [Special 2: Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/voice/jubei_shigetsutohn.wav)
+
+  * FX
+
+      * [Tsunami Sabre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/fx/094_JubeiWaveMissile.wav)
+      * [Tsunami Sabre Impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/jubei/fx/095_JubeiWaveMissileImpact.wav)
+      * [Geyser Thrust Energy Column](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/haohmaru/fx/091_SwordAirCelebrationAndCMoonSlash.wav)
+
      
 ## Ukyo
   * Voice
