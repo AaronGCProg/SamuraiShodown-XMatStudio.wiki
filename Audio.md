@@ -149,7 +149,7 @@
      * [Attack 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_attack.wav)
      * [Attack 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_attack2.wav)
      * [Attack 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_attack3.wav)
-     * [Attack 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/charlotte_attack4.wav)
+     * [Attack 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_attack4.wav)
      * [Celebration 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_celebration.wav)
      * [Celebration 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_celebration2.wav)
      * [Death Scream](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_finalscream.wav)
@@ -158,7 +158,7 @@
      * [Gets hit 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_getshitted3.wav)
      * [Gets hit 4](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_getshitted4.wav)
      * [Gets hit 5](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_getshitted5.wav)
-     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_getshitted16.wav)
+     * [Gets hit 6](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_getshitted6.wav)
      * [Special 1: Power Gradation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_powergradation.wav)
      * [Special 2: Splash Fount](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/charlotte/voice/charlotte_splashfount.wav)
  * FX
