@@ -1245,10 +1245,14 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 ### 1. Charlotte
 
-|  Attack Type   |   Low Range   |  Long Range    |  Framerate    |
-| ------------- | ------------- |------------- |------------- |
-| Light Attack | Screenshot | Screenshot | Framerate |
-| Heavy Attack | Screenshot | Screenshot | Framerate |
+### Standing
+
+|  Attack Type   |   Low Range   |  Framerate    |  Long Range    |  Framerate    |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Corta.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Larga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  |
+| Light Attack (Disarmed) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  |
+| Medium Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueMedio_DePie_Corta.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueMedio_DePie_Larga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  |
+| Medium Attack (Disarmed) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  |
 
 ***
 
