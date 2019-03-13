@@ -21,9 +21,22 @@
    * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
    * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
    * [Referees](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees)
-
-
 <br>
+
+* [Collision Layout](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) <br>
+   * [Charlotte Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte-hitboxes)
+   * [Earthquake Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake-hitboxes)
+   * [Galford Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford-hitboxes)
+   * [Gen'an Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#4-genan-hitboxes)
+   * [Hanzo Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#5-hanzo-hitboxes)
+   * [Haohmaru Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru-hitboxes)
+   * [Jubei Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#7-jubei-hitboxes)
+   * [Kyoshiro Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#8-kyoshiro-hitboxes)
+   * [Nakoruru Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru-hitboxes)
+   * [Tam Tam Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#10-tam-tam-hitboxes)
+   * [Ukyo Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#11-ukyo-hitboxes)
+   * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu-hitboxes)
+
 
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
 * [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
