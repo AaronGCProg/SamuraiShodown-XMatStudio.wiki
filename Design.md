@@ -1256,6 +1256,12 @@ Next we have the movements of the characters with their hitbox in each one. It i
 
 In addition, there are movements that although technically are different exactly the same animation is used, reason why it could seem that there are repeated images.
 
+Also in each movement we can see how many frames lasts, divided into three parts:
+
+* **D:** Delay, the frames that the attack takes to be effective.
+* **T:** Total, the total frames of the attack. If you subtract the delay and the recovery we can know how much time has been effective.
+* **R:** Recovery, once the effectiveness is over, the time it takes to recover to launch another action.
+
 
 ***
 ### 1. Charlotte Hitboxes
@@ -1264,7 +1270,7 @@ In addition, there are movements that although technically are different exactly
 
 |  Attack Type   |   Low Range   |  Framerate    |  Long Range    |  Framerate    |
 | ------------- | ------------- |------------- |------------- |------------- |
-| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Corta.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Larga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  |
+| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Corta.gif) |   D: 6  <br> T: 16  <br> R: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_Larga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  |
 | Light Attack (Disarmed) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  |
 | Medium Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueMedio_DePie_Corta.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueMedio_DePie_Larga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  |
 | Medium Attack (Disarmed) | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/Pie/ataqueLigero_DePie_DesarmadoCortaLarga.gif) |  |
