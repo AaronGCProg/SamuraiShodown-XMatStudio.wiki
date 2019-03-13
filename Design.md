@@ -1239,7 +1239,7 @@ Second round.
 
 ## Referees
 
-In all scenarios there are certain components that are always present, such as coins, food, bombs which is responsible for distributing them during the battle the Rioter referee, or the Kuroko, who marks each step during combat, beginning, end and others with two flags.
+In all scenarios there are certain components that are always present, such as coins, food, bombs which is responsible for distributing them during the battle the The Edo Express Delivery Man, or the Kuroko, who marks each step during combat, beginning, end and others with two flags.
 ***
 ### Kuroko
 
@@ -1255,7 +1255,7 @@ During duels, keep a red flag next to the player and a white flag next to the op
 <br>
 
 ***
-### Rioter
+### The Edo Express Delivery Man
 
 During duels at random intervals we can observe a character crossing the background from right to left, or from left to right, throwing objects from time to time that can influence combat. Its objective is to alter the strategy, change the combat situation and promote aggression and improvisation to obtain the rewards or avoid the threats launched by this man.
 
