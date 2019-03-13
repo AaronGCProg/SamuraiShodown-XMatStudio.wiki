@@ -2029,6 +2029,17 @@ Also in each movement we can see how many frames lasts, divided into three parts
 
 # Gameplay
 
+All information in this section has been extracted from the [MANUAL of Samurai Shodown.](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/Samurai_Shodown_Manual.pdf).
+
+This game is differentiated by the importance of each hit individually, without the need to chain long combos. It is this way, we have several mechanics that completely condition the Gameplay. All the characters share very basic movements such as loose or strong strokes, or weak or strong kicks, but all have a few special abilities that differentiate them from others. We will start by studying the events between the two opponents that can happen during the fight:
+
+|  Special Generic Actions  |   Image   |   Description  |
+| ------------- | ------------- | ------------- |
+| Dashes | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | Tap twice to rush the enemy forward, or do a "Flying retreat" to gain distance with the enemy. ||
+| The Methods of Mayhem | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | Each character has his own arsenal of special moves and attacks. Many of these attacks require a weapon, so keep a grip on your sword at all times. ||
+| Locking Swords | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/lockingSwords.PNG) | When your character locks swords with his opponent, punch that A button repeatedly as if your life depends on it. ||
+| Losing your Weapon | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/losingWeapon.PNG) | After your recover from the shame of being disarmed, get off your backside and get that sword. Fight your way to your weapon and press A Button to get it back. ||
+| The "No Pain, No Pain" Sprint | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/NoPainNoPain.PNG) | Stop your opponents sword attack by rushing into your opponent's chest. A great way to foil your adversaries and a great topic for stories at boring cocktail parties. ||
 
 # Controls
 
