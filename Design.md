@@ -2043,7 +2043,9 @@ This game is differentiated by the importance of each hit individually, without 
 
 # Controls
 
-
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/controls_Captures/samuraishodowntitlecard.PNG">
+<p align="center">
 
 <br> <br> 
 ***
