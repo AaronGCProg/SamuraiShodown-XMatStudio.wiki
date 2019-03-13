@@ -1,4 +1,3 @@
-# UI
 ## Game workflow:
 
 ### Start/attract player:
