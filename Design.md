@@ -2036,6 +2036,40 @@ Also in each movement we can see how many frames lasts, divided into three parts
 
 All information in this section has been extracted from the [MANUAL of Samurai Shodown](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/Samurai_Shodown_Manual.pdf).
 
+Each match consists of two duels. The first player to win two duels proceeds on to the next opponent. In the case where there is no winner, the judge will decide the victory:
+
+* Lose all of your power, and you die. You also lose.
+
+* If the battle is not decided within the given time limit, the competitor with the most life remaining wins. The other guy loses.
+
+* A tie will result if none of the above conditions are met.
+
+* If a victor is still unchosen after 3 rounds, a fourth round will be conducted. The result of this battle will determine the winner.
+
+<br>
+
+#### Bonus Stages
+As you proceed through the game, Bonus Stages will appear. From various places, straw dummies will periodically appear. Position your character carefully and plan your slices to the closest fraction of a second to cut these dummies and rack up those points.
+
+<br>
+
+#### Round Bonuses
+Bonus points are determined by the amount of time, life and attack power of your character remaining after each battle.
+
+* Power: The more life remaining, the more points you will receive.
+
+* Time: Bonus points are determined by the remaining time multiplied by 100.
+
+* Attack power: This bonus is determined as Number of Times Attacked / Number of Attacks.
+
+* After your character wins a duel, sometimes money flies out of your opponents pockets, this too is included in the bonus.
+
+<br>
+
+
+
+<br>
+
 This game is differentiated by the importance of each hit individually, without the need to chain long combos. It is this way, we have several mechanics that completely condition the Gameplay. All the characters share very basic movements such as loose or strong strokes, or weak or strong kicks, but all have a few special abilities that differentiate them from others. We will start by studying the events between the two opponents that can happen during the fight:
 
 |  Special Generic Actions  |   Image   |   Description  |
@@ -2045,6 +2079,33 @@ This game is differentiated by the importance of each hit individually, without 
 | Locking Swords | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/lockingSwords.PNG) | When your character locks swords with his opponent, punch that A button repeatedly as if your life depends on it. ||
 | Losing your Weapon | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/losingWeapon.PNG) | After your recover from the shame of being disarmed, get off your backside and get that sword. Fight your way to your weapon and press A Button to get it back. ||
 | The "No Pain, No Pain" Sprint | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/NoPainNoPain.PNG) | Stop your opponents sword attack by rushing into your opponent's chest. A great way to foil your adversaries and a great topic for stories at boring cocktail parties. ||
+
+#### The Rage Gauge!
+As your receive various blows, your Rage Gauge, located in the lower half of the screen, will increase. When it begins to flash, your character will anger, reaching full power. At this time your attacks and Methods of Mayhem will be at their deadliest. On the other hand, during this time, if your character is attacked, the damage he receives will be proportionally larger too. So if you happen to get angry, remember to stay cool.
+
+* The rate at which the Rage Gauge rises varies with each character.
+
+* The Rage Gauge will continue for a limited time in the subsequent ronud Bonus.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/rageGaugeMax.png">
+<p align="center">
+
+
+## Character's Special Moves
+
+It's time to get use of the specialization of each character. Each character has a few unique abilities to gain advantage in certain situations and defining the character as agile, strong, distance, etc ... These skills in the manual are defined as: The Methods of Mayhem, which we briefly mentioned before.
+
+***
+### Charlotte Moves
+|  Special Generic Actions  |   Image   |   Description  |
+| ------------- | ------------- | ------------- |
+| Dashes | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | Tap twice to rush the enemy forward, or do a "Flying retreat" to gain distance with the enemy. ||
+| The Methods of Mayhem | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | Each character has his own arsenal of special moves and attacks. Many of these attacks require a weapon, so keep a grip on your sword at all times. ||
+| Locking Swords | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/lockingSwords.PNG) | When your character locks swords with his opponent, punch that A button repeatedly as if your life depends on it. ||
+| Losing your Weapon | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/losingWeapon.PNG) | After your recover from the shame of being disarmed, get off your backside and get that sword. Fight your way to your weapon and press A Button to get it back. ||
+| The "No Pain, No Pain" Sprint | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/NoPainNoPain.PNG) | Stop your opponents sword attack by rushing into your opponent's chest. A great way to foil your adversaries and a great topic for stories at boring cocktail parties. ||
+***
 
 # Controls
 
