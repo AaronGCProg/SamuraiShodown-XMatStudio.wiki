@@ -2067,8 +2067,7 @@ Bonus points are determined by the amount of time, life and attack power of your
 <br>
 
 
-
-<br>
+### Duel Events
 
 This game is differentiated by the importance of each hit individually, without the need to chain long combos. It is this way, we have several mechanics that completely condition the Gameplay. All the characters share very basic movements such as loose or strong strokes, or weak or strong kicks, but all have a few special abilities that differentiate them from others. We will start by studying the events between the two opponents that can happen during the fight:
 
