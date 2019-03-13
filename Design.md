@@ -35,7 +35,7 @@
    * [Nakoruru Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru-hitboxes)
    * [Tam Tam Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#10-tam-tam-hitboxes)
    * [Ukyo Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#11-ukyo-hitboxes)
-   * [Wan Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu-hitboxes)
+   * [Wan Fu Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu-hitboxes)
 
 
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
@@ -1871,7 +1871,7 @@ In addition, there are movements that although technically are different exactly
 ***
 
 ***
-### 11. Ukyo
+### 11. Ukyo Hitboxes
 
 ### Standing
 
@@ -1934,7 +1934,7 @@ In addition, there are movements that although technically are different exactly
 ***
 
 ***
-### 12. Wan Fu
+### 12. Wan Fu Hitboxes
 
 ### Standing
 
