@@ -1007,6 +1007,13 @@ At the floor it can be seen green grass, and in the center of the battlefield th
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/greenhellTamtam.gif">
 </p>
 
+
+|  Destroyable Item  |   Animation   |
+| ------------- | ------------- |
+| Totem | ![Tam Tam map Totem](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedTotem.gif) ||
+
+
+
 ***
 
 <br>
@@ -1043,6 +1050,10 @@ In the middle of a bamboo forest, the floor is fully covered by dry bamboo leave
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/kochiJubei.gif">
 </p>
 
+|  Destroyable Item  |   Animation   |
+| ------------- | ------------- |
+| Bamboo | ![Jubei map Bamboo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedBamboo.gif) ||
+
 ***
 
 <br>
@@ -1060,6 +1071,10 @@ Inside a green cave, on the top there are many stalactites of which the water dr
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
 </p>
 
+|  Destroyable Item  |   Animation   |
+| ------------- | ------------- |
+| Bonfire | ![Gen'an map Bonfire](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedBonfire.gif) ||
+
 ***
 
 <br>
@@ -1076,6 +1091,10 @@ Eighteenth century version of Port of San Francisco during the sunset, the dock 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/sanfranciscoGalford.gif">
 </p>
+
+|  Destroyable Item  |   Animation   |
+| ------------- | ------------- |
+| Barrel | ![Galford map Barrel](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedBarrel.gif) ||
 
 ***
 
@@ -1145,6 +1164,11 @@ Inside an elegant palace hall, the floor is reflective marble black and white, w
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/versaillesCharlotte.gif">
 </p>
+
+|  Destroyable Item  |   Animation   |
+| ------------- | ------------- |
+| Chandelier | ![Charlotte map Chandelier](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedChandelier.gif) ||
+| Lamp | ![Charlotte map Lamp](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/destroyedLamp.gif) ||
 
 ***
 
