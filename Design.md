@@ -1242,7 +1242,6 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 
 ***
-
 ### 1. Charlotte
 
 ### Standing
@@ -1302,6 +1301,51 @@ From time to time he will throw the only offensive object, which if it hits one 
 | ------------- | ------------- |------------- |
 | 1 | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/AtaqueEspecial1.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | |
 2 | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Charlotte/AtaqueEspecial2.gif)  | Delay: 6  <br> Total: 16  <br> Recover: 5 | |
+***
+
+***
+### 2. Earthquake
+
+### Standing
+
+|  Attack Type   |   Low Range   |  Framerate    |  Long Range    |  Framerate    |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataqueLigero_DePie_CortaLarga.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataqueLigero_DePie_CortaLarga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  ||
+| Medium Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataqueMedio_DePie_CortaLarga.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataqueMedio_DePie_CortaLarga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Heavy Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataquePesado_DePie_Corta.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/ataquePesado_DePie_Larga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Light Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaLigera_DePie_CortaLarga.gif) |   Delay: 4  <br> Total: 53  <br> Recover: 17  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaLigera_DePie_CortaLarga.gif) |  Delay: 4  <br> Total: 53  <br> Recover: 17  ||
+| Medium Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaMedia_DePie_CortaLarga.gif) |   Delay: 8  <br> Total: 55  <br> Recover: 16  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaMedia_DePie_CortaLarga.gif) |  Delay: 8  <br> Total: 55  <br> Recover: 16  ||
+| Heavy Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaFuerte_DePie_CortaLarga.gif) |   Delay: 10  <br> Total: 52  <br> Recover: 14  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Pie/patadaFuerte_DePie_CortaLarga.gif) |  Delay: 10  <br> Total: 52  <br> Recover: 14  ||
+
+### Crouched
+
+|  Attack Type   |   Low Range   |  Framerate    |  Long Range    |  Framerate    |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueLigero_Agachado_CortaLarga.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueLigero_Agachado_CortaLarga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  ||
+| Medium Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueMedio_Agachado_CortaLarga.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueMedio_Agachado_CortaLarga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Heavy Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueFuerte_Agachado_CortaLarga.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/ataqueFuerte_Agachado_CortaLarga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Light Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaLigera_Agachado_CortaLarga.gif) |   Delay: 4  <br> Total: 53  <br> Recover: 17  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaLigera_Agachado_CortaLarga.gif) |  Delay: 4  <br> Total: 53  <br> Recover: 17  ||
+| Medium Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaMedia_Agachado_CortaLarga.gif) |   Delay: 8  <br> Total: 55  <br> Recover: 16  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaMedia_Agachado_CortaLarga.gif) |  Delay: 8  <br> Total: 55  <br> Recover: 16  ||
+| Heavy Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaFuerte_Agachado_CortaLarga.gif) |   Delay: 10  <br> Total: 52  <br> Recover: 14  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Agachado/patadaFuerte_Agachado_CortaLarga.gif) |  Delay: 10  <br> Total: 52  <br> Recover: 14  ||
+
+### Jumping
+
+|  Attack Type   |   Low Range   |  Framerate    |  Long Range    |  Framerate    |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Light Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataqueLigero_Saltando_CortaLarga.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataqueLigero_Saltando_CortaLarga.gif) |  Delay: 6 <br> Total: 18 <br> Recover: 2  ||
+| Medium Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataqueMedio_Saltando_CortaLarga.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataqueMedio_Saltando_CortaLarga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Heavy Attack | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataquePesado_Saltando_CortaLarga.gif) |   Delay: 10  <br> Total: 27  <br> Recover: 4  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/ataquePesado_Saltando_CortaLarga.gif) |  Delay: 14 <br> Total: 27 <br> Recover: 4  ||
+| Light Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaLigera_Saltando_CortaLarga.gif) |   Delay: 4  <br> Total: 53  <br> Recover: 17  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaLigera_Saltando_CortaLarga.gif) |  Delay: 4  <br> Total: 53  <br> Recover: 17  ||
+| Medium Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaMedio_Saltando_CortaLarga.gif) |   Delay: 8  <br> Total: 55  <br> Recover: 16  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaMedio_Saltando_CortaLarga.gif) |  Delay: 8  <br> Total: 55  <br> Recover: 16  ||
+| Heavy Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaFuerte_Saltando_CortaLarga.gif) |   Delay: 10  <br> Total: 52  <br> Recover: 14  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaFuerte_Saltando_CortaLarga.gif) |  Delay: 10  <br> Total: 52  <br> Recover: 14  |
+| Heavy Diagonal Kick | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaFuerte_SaltandoDiagonal_CortaLarga.gif) |  | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/Saltando/patadaFuerte_SaltandoDiagonal_CortaLarga.gif) |  |
+
+### Special Attack
+
+|  Special Number Attack   |   Hitboxes   |  Framerate    |
+| ------------- | ------------- |------------- |
+| 1 | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/AtaqueEspecial1.gif) |   Delay: 6  <br> Total: 16  <br> Recover: 5  | |
+2 | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/colliderLayouts/Characters/Earthquake/AtaqueEspecial2.gif)  | Delay: 6  <br> Total: 16  <br> Recover: 5 | |
 ***
 
 
