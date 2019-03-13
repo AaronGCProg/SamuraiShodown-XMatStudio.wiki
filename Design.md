@@ -20,8 +20,7 @@
 * [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level)<br>
    * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
    * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
-   * [Referees](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees)
-<br>
+   * [Referees](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#referees) <br>
 
 * [Collision Layout](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) 
    * [Charlotte Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte-hitboxes)
@@ -35,10 +34,11 @@
    * [Nakoruru Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#9-nakoruru-hitboxes)
    * [Tam Tam Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#10-tam-tam-hitboxes)
    * [Ukyo Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#11-ukyo-hitboxes)
-   * [Wan Fu Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu-hitboxes)
+   * [Wan Fu Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#12-wan-fu-hitboxes) <br>
 
 
-* [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br><br>
+* [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br>
+
 * [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
 
 # Narrative Structure
