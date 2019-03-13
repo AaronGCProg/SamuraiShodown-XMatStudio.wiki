@@ -54,3 +54,8 @@ After Game Over the game will restart. If a player wins a match the game will sh
 * **R7:** Name of the character each player is playing at the moment(name at the left side for P1 and name at the right side for P2 or A.I.).
 
 * **R8:** Power bar. It gets filled up as the player gets hit. It has different colors ranging from green to yellow then orange and finally red. Next to it there is the word Pow, which increases its size as the pow bar gets filled. It also changes color. When gets full the character turns red and deals and recieves more damage than usual.
+
+
+***
+
+![Spritesheet of the User interface and HUD elements.](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/User%20Interface%20Spritesheet.png)
