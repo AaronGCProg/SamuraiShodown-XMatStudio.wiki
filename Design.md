@@ -1239,10 +1239,13 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 ## Characters Hitboxes
 
+Next we have the movements of the characters with their hitbox in each one. It is necessary to specify that some of the movements there is only attack hitbox during some frames in the same position. If the attack hitbox is changing instead of an image you can see a gif format with the interpretation of the situation.
+
+In addition, there are movements that although technically are different exactly the same animation is used, reason why it could seem that there are repeated images.
 
 
 ***
-### 1. Charlotte
+### 1. Charlotte Hitboxes
 
 ### Standing
 
@@ -1304,7 +1307,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 2. Earthquake
+### 2. Earthquake Hitboxes
 
 ### Standing
 
@@ -1350,7 +1353,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 
 ***
-### 3. Galford
+### 3. Galford Hitboxes
 
 ### Standing
 
@@ -1418,7 +1421,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 4. Gen'an
+### 4. Gen'an Hitboxes
 
 ### Standing
 
@@ -1463,7 +1466,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 5. Hanzo
+### 5. Hanzo Hitboxes
 
 ### Standing
 
@@ -1530,7 +1533,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 6. Haohmaru
+### 6. Haohmaru Hitboxes
 
 ### Standing
 
@@ -1593,7 +1596,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 7. Jubei
+### 7. Jubei Hitboxes
 
 ### Standing
 
@@ -1659,7 +1662,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 8. Kyoshiro
+### 8. Kyoshiro Hitboxes
 
 ### Standing
 
@@ -1724,7 +1727,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 9. Nakoruru
+### 9. Nakoruru Hitboxes
 
 ### Standing
 
@@ -1791,7 +1794,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 ***
 
 ***
-### 10. Tam Tam
+### 10. Tam Tam Hitboxes
 
 ### Standing
 
