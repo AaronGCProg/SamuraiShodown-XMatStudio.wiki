@@ -2099,113 +2099,128 @@ It's time to get use of the specialization of each character. Each character has
 ### Charlotte Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ------------- | ------------- | ------------- |
-| Splash Fount | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | Tap Slash Button repeatedly. ||
-| Power Gradation | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬋⬇⬊ + Slash||
+| Splash Fount | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/charlotte/splashFount.PNG) | Tap Slash Button repeatedly. ||
+| Power Gradation | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/charlotte/powerGradation.PNG) | ⬋⬇⬊ + Slash||
 ***
+
+<br>
 
 ***
 ### Earthquake Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ------------- | ------------- | ------------- |
-| Fat Hound | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | While Jumping, ⬇ + Kick repeatedly.  ||
-| Fat Chainsaw | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | Slash repeatedly. ||
-| Triangle Jump | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | During Jump at ether side of the screen, press joystick in the oposite direction of the Jump.||
+| Fat Hound | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/earthquake/fatHound.PNG) | While Jumping, ⬇ + Kick repeatedly.  ||
+| Fat Chainsaw | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/earthquake/fatChainsaw.PNG) | Slash repeatedly. ||
+| Triangle Jump | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/earthquake/triangleJump.PNG) | During Jump at ether side of the screen, press joystick in the oposite direction of the Jump.||
 ***
 
-***
-### Earthquake Special Moves
-|  Special Attack  |   Image   |   Input  |
-| --------------------------- | ------------- | ------------- |
-| Fat Hound | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | While Jumping, ⬇ + Kick repeatedly.  ||
-| Fat Chainsaw | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | Slash repeatedly. ||
-| Triangle Jump | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | During Jump at ether side of the screen, press joystick in the oposite direction of the Jump.||
-***
+<br>
 
 ***
 ### Galford Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ------------- | ------------- | ------------- |
-| Head Strike | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | Move near opponent, then  ➡ ⬇ ⬊ + Kick  ||
-| Plasma Blade | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬇ ⬊ ➡ + Slash ||
-| Rush Dog | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬇ ⬋ ⬅ + Slash||
+| Head Strike | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/headstrike.PNG) | Move near opponent, then  ➡ ⬇ ⬊ + Kick  ||
+| Plasma Blade | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/plasmaBlade.PNG) | ⬇ ⬊ ➡ + Slash ||
+| Rush Dog | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/rushDog.PNG) | ⬇ ⬋ ⬅ + Slash||
 ***
+
+<br>
 
 ***
 ### Gen'an Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ------------- | ------------- | ------------- |
-| Poison Cloud Puff | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬊ ➡ + Slash||
-| Slaughter House Tumble | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) |➡ ⬇ ⬊ + Slash   ||
+| Poison Cloud Puff | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/genan/poisonCloudPuff.PNG) | ⬇ ⬊ ➡ + Slash||
+| Slaughter House Tumble | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/genan/slaughterHouseTumble.PNG) |➡ ⬇ ⬊ + Slash   ||
 ***
+
+<br>
 
 ***
 ### Hanzo Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Flying Spikeball | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬊ ➡ + Kick||
-| Ninja Teleportation Jig | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) |⬅ ⬊ ⬇ ⬋ ➡ + B, C, D Buttons      ||
-| Shrike Dash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) |Move near opponent, then ➡ ⬇ ⬊ + Kick    ||
+| Flying Spikeball | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/flyingSpikeball.PNG) | ⬇ ⬊ ➡ + Kick||
+| Ninja Teleportation Jig | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/ninjaTeleportationJig.PNG) |⬅ ⬊ ⬇ ⬋ ➡ + B, C, D Buttons      ||
+| Shrike Dash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/shrikeDash.PNG) |Move near opponent, then ➡ ⬇ ⬊ + Kick    ||
 ***
+
+<br>
 
 ***
 ### Haohmaru Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Cyclone Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬊ ➡ + Slash||
-| Crescent Moon Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ➡ ⬋ ⬇ ⬊ + Slash||
+| Cyclone Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/haohmaru/cycloneSlash.PNG) | ⬇ ⬊ ➡ + Slash||
+| Crescent Moon Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/haohmaru/crescentMoonSlash.PNG) | ➡ ⬋ ⬇ ⬊ + Slash||
 ***
+
+<br>
 
 ***
 ### Jubei Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Tsunami Sabre | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ➡ ⬇ ⬊ + Slash||
-| Geyser Thrust | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬇ ⬊ ➡ + Slash||
-| Sabre Thrash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | Push Slash repeatedly||
+| Tsunami Sabre | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/jubei/tsunamiSabre.PNG) | ➡ ⬇ ⬊ + Slash||
+| Geyser Thrust | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/jubei/geyserThrust.PNG) | ⬇ ⬊ ➡ + Slash||
+| Sabre Thrash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/jubei/sabreThrash.PNG) | Push Slash repeatedly||
 ***
+
+<br>
 
 ***
 ### Kyoshiro Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Jumping Lion | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬋ ⬅ + Kick||
-| Kabuki Crunch Dance | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ➡ ⬋ ⬇ ⬊ + Slash||
-| Twirling Flame | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬋ ⬇ ⬊ ➡ + Slash ||
+| Jumping Lion | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/jumpingLion.PNG) | ⬇ ⬋ ⬅ + Kick||
+| Kabuki Crunch Dance | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/kabukiCrunchDance.PNG) | ➡ ⬋ ⬇ ⬊ + Slash||
+| Twirling Flame | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/twirlingFlame.PNG) | ⬋ ⬇ ⬊ ➡ + Slash ||
 ***
+
+<br>
 
 ***
 ### Nakoruru Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Annu Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬅ ⬋ ⬇ + Slash||
-| Lela Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬇ ⬊ ➡+ Slash||
-| Amube Yatoro | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ➡ ⬊ ⬇ ⬋ ⬅ + Slash ||
+| Annu Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/annuMutsabe.PNG) | ⬅ ⬋ ⬇ + Slash||
+| Lela Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/lelaMutsube.PNG) | ⬇ ⬊ ➡+ Slash||
+| Amube Yatoro | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/amubeYatoro.PNG) | ➡ ⬊ ⬇ ⬋ ⬅ + Slash ||
 ***
+
+<br>
 
 ***
 ### Tam Tam Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Moora Gaboora | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬊ ➡ + Slash||
-| Paguna Dios | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬇ ⬋ ⬅ + Kick||
-| Paguna Paguna | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ⬅ brietly, then ➡ + Slash||
+| Moora Gaboora | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/tamtam/MooraGaboora.PNG) | ⬇ ⬊ ➡ + Slash||
+| Paguna Dios | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/tamtam/PagunaDios.PNG) | ⬇ ⬋ ⬅ + Kick||
+| Paguna Paguna | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/tamtam/PagunaPaguna.PNG) | ⬅ brietly, then ➡ + Slash||
 ***
+
+<br>
 
 ***
 ### Ukyo Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Snowfall Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬋ ⬅ + Slash||
-| Swallow Swipe | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | While jumping, ⬋ ⬇ ⬊ ➡ + Slash||
+| Snowfall Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/ukyo/snowfallSlash.PNG) | ⬇ ⬋ ⬅ + Slash||
+| Swallow Swipe | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/ukyo/swallowSwipe.PNG) | While jumping, ⬋ ⬇ ⬊ ➡ + Slash||
 ***
+
+<br>
 
 ***
 ### Wan Fu Special Moves
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
-| Coufucious Thunder Bomb | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/dashes.PNG) | ⬇ ⬋ ⬅ + Slash||
-| Confucious Whirlwing | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/methodsOfMayhem.PNG) | ➡ ⬇ ⬊ + Slash||
+| Coufucious Thunder Bomb | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/wanfu/coufuciousthunderbomb.PNG) | ⬇ ⬋ ⬅ + Slash||
+| Confucious Whirlwing | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/wanfu/confuciouswhirlwing.PNG) | ➡ ⬇ ⬊ + Slash||
 ***
+
+<br><br>
 
 # Controls
 
