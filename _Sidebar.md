@@ -12,7 +12,7 @@
 3. [Design](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Design)<br>
    3.1 [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
    3.2 [Analysis of Each Level](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) <br>
-   3.3 [Collision Layout](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) <br>
+   3.3 [Collision Layout & Framerate](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) <br>
    3.4 [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) <br>
    3.5 [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) 
 
