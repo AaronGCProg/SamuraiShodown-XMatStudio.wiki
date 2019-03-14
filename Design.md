@@ -24,7 +24,7 @@
 
 <br>
 
-* [Collision Layout](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) 
+* [Collision Layout & Framerate](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout-&-framerate) 
    * [Charlotte Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte-hitboxes)
    * [Earthquake Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake-hitboxes)
    * [Galford Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford-hitboxes)
@@ -1279,7 +1279,7 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 # Collision Layout
 
-## Characters Hitboxes
+## Characters Hitboxes & Framerate
 
 Next we have the movements of the characters with their hitbox in each one. It is necessary to specify that some of the movements there is only attack hitbox during some frames in the same position. If the attack hitbox is changing instead of an image you can see a gif format with the interpretation of the situation.
 
