@@ -95,6 +95,26 @@
 * [Point Count](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/002_PointCount.wav)
 * [Low Health Left](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/003_LifeDrop.wav)
 * [Time Up](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/ui/004_TimeUp.wav)
+## General Movement
+   * [Character Fall](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/028_LightCharacterFall.wav)
+   * [Earthquake Fall](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/029_EQFalling.wav)
+   * [Character Jump](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/030_LightJumpAir.wav)
+   * [Tam Tam & Wan-Fu Jump](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/031_HeavyJumpAir.wav)
+   * [Character Land Ground](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/032_CharacterLandingGround.wav)
+   * [EQ Lands](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/033_EQLanding.wav)
+   * [Character Lands Wood](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/034_CharacterLandingWood.wav)
+   * [Character Lands Snow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/035_CharacterLandingSnow.wav)
+   * [Character Run Ground](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/069_RunGround.wav)
+   * [Character Run Stop](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/070_RunStopGround.wav)
+   * [Character Run Snow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/071_RunSnow.wav)
+   * [Character Run Snow Stop](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/072_RunStopSnow.wav)
+   * [Character Run Wood](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/073_LightRunWood.wav)
+   * [Tam Tam & Wan-Fu Run Wood](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/074_HeavyRunWood.wav)
+   * [Kyoshiro Run in his own Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/075_KyoshiroRunOwnStage.wav)
+   * [Tam Tam & Wan-Fu Run](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/076_HeavyRunGround.wav)
+   * [Gen-An Run](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalmovement/077_GenanRun.wav)
+
+
 ## General Combat
 * Weapon Related [*](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#weapon-related-note)
    * [Slash 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/audio/fx/generalcombat/005_Slash1.wav)
