@@ -2123,6 +2123,15 @@ It's time to get use of the specialization of each character. Each character has
 | Head Strike | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/headstrike.PNG) | Move near opponent, then  ➡ ⬇ ⬊ + Kick  ||
 | Plasma Blade | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/plasmaBlade.PNG) | ⬇ ⬊ ➡ + Slash ||
 | Rush Dog | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/galford/rushDog.PNG) | ⬇ ⬋ ⬅ + Slash||
+
+|  Secondary Special Attack  |   Input  |
+| ---------------------------- | ------------------ |
+| Triangle Jump | During Jump at ether side of the screen, press joystick in the oposite direction of the Jump.||
+| Ninja Teleportation | ➡ ⬅ ⬋ ⬇ ⬊ + A or D||
+| Head Replica Attack | When attacked Guard + B, C, D Buttons||
+| Rear Replica Attack | ➡ ⬊ ⬇ ⬋ ⬅ + B, C, D Buttons||
+| Machine Gun Dog | ⬇ ⬋ ⬅ + C||
+| Diving Dog | ⬇ ⬋ ⬅ + D||
 ***
 
 <br>
@@ -2144,6 +2153,13 @@ It's time to get use of the specialization of each character. Each character has
 | Flying Spikeball | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/flyingSpikeball.PNG) | ⬇ ⬊ ➡ + Kick||
 | Ninja Teleportation Jig | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/ninjaTeleportationJig.PNG) |⬅ ⬊ ⬇ ⬋ ➡ + B, C, D Buttons      ||
 | Shrike Dash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/hanzo/shrikeDash.PNG) |Move near opponent, then ➡ ⬇ ⬊ + Kick    ||
+
+|  Secondary Special Attack  |   Input  |
+| ---------------------------- | ------------------ |
+| Triangle Jump | During Jump at ether side of the screen, press joystick in the oposite direction of the Jump.||
+| Ninja Shadow Replicates | ➡ ⬅ ⬋ ⬇ ⬊ + A or D||
+| Ninja Exploding Dragon | ⬅ briefly, then ➡ + Slash||
+
 ***
 
 <br>
@@ -2176,6 +2192,11 @@ It's time to get use of the specialization of each character. Each character has
 | Jumping Lion | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/jumpingLion.PNG) | ⬇ ⬋ ⬅ + Kick||
 | Kabuki Crunch Dance | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/kabukiCrunchDance.PNG) | ➡ ⬋ ⬇ ⬊ + Slash||
 | Twirling Flame | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/kyoshiro/twirlingFlame.PNG) | ⬋ ⬇ ⬊ ➡ + Slash ||
+
+|  Secondary Special Attack  |   Input  |
+| ---------------------------- | ------------------ | 
+| Wheel of Blood Smoke | While jumping, ⬇ + A B||
+| Whirlwind Fan | ⬇ ⬋ ⬅ + Slash||
 ***
 
 <br>
@@ -2185,8 +2206,15 @@ It's time to get use of the specialization of each character. Each character has
 |  Special Attack  |   Image   |   Input  |
 | ---------------------------- | ------------------ | ----------------------------------------------- |
 | Annu Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/annuMutsabe.PNG) | ⬅ ⬋ ⬇ + Slash||
-| Lela Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/lelaMutsube.PNG) | ⬇ ⬊ ➡+ Slash||
+| Lela Mutsube | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/lelaMutsube.PNG) | ⬇ ⬊ ➡ + Slash||
 | Amube Yatoro | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/nakoruru/amubeYatoro.PNG) | ➡ ⬊ ⬇ ⬋ ⬅ + Slash ||
+
+|  Secondary Special Attack  |   Input  |
+| ---------------------------- | ------------------ |
+| Mamahaha Flight | ⬅ ⬋ ⬇ + C ||
+| Yatoro Poku | While flying ⬇ or ⬊ or ⬋ + Slash or Kick||
+| Kamui Mutsube | While flying Slash or Kick||
+| Mamahaha Call | When disarmed ⬇ ⬋ ⬅ + C or ➡ ⬋ ⬇ ⬊ ⬅||
 ***
 
 <br>
@@ -2208,6 +2236,10 @@ It's time to get use of the specialization of each character. Each character has
 | ---------------------------- | ------------------ | ----------------------------------------------- |
 | Snowfall Slash | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/ukyo/snowfallSlash.PNG) | ⬇ ⬋ ⬅ + Slash||
 | Swallow Swipe | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/ukyo/swallowSwipe.PNG) | While jumping, ⬋ ⬇ ⬊ ➡ + Slash||
+
+|  Secondary Special Attack  |   Input  |
+| ---------------------------- | ------------------ |
+| Swallow Swipe | While Jumping, ⬋ ⬇ ⬊ ➡ + Slash||
 ***
 
 <br>
