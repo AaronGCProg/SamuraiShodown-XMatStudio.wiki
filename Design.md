@@ -24,7 +24,7 @@
 
 <br>
 
-* [Collision Layout & Framerate](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout-&-framerate) 
+* [Collision Layout & Framerate](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#collision-layout) 
    * [Charlotte Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte-hitboxes)
    * [Earthquake Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake-hitboxes)
    * [Galford Hitboxes](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#3-galford-hitboxes)
