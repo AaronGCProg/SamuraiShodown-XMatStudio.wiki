@@ -2092,6 +2092,44 @@ As your receive various blows, your Rage Gauge, located in the lower half of the
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/rageGaugeMax.png">
 <p align="center">
 
+<br>
+
+#### Character Statistics
+
+No character is equal to any other. All have different characteristics that make them better or worse in certain situations, gaining higher quality in duels. Below we can see a table of characteristics of all the characters:
+
+* AL - Attack Level when rage meter full
+* MT - Time rage meter stays full
+* MF - Speed at which rage meter fills up
+* SC - Sword-catching ability        
+* WD - Weapon durability             
+* RS - Running speed                 
+* HS - Hopping back speed            
+* JD - Jump distance (horizontal)    
+* NA - Not Applicable
+* SL    - Skill when swords lock
+* WS(F) - Walking speed (forwards)
+* WS(B) - Walking speed (backwards)
+* JH    - Jump height
+* HT    - Hang time
+
+|  Character  | AL | MT | MF | SC | SL | WD | WS(F) | RS | WS(B) | HS | JH | JD | HT |
+| ----------- | -- | -- | -- | -- | -- | -- | ----- | -- | ----- | -- | -- | -- | -- |
+| Amakusa   | 10 | 3  | 10 | 4  | 10 | 10 |   9   | NA |   10  | NA |  6 | 7  |  8 ||
+| Charlotte | 2 | 8  | 6 | 1 | 2 | 6 |   7   | 5 |   7  | 6 |  5 | 3  |  1 ||
+| Earthquake | 3 | 10  | 3 | 8 | 2 | 5 |   3   | 3 |   4  | 1 |  8 | 6 |  2 ||
+| Galford | 5 | 6  | 2 | 6 | 4 | 5 |   8   | 7 |   9  | 10 |  7 | 9 |  6 ||
+| Gen-An  | 5 | 8  | 4 | 3 | 4 | 6 |   5   | 7 |   5  | 5 |  6 | 6 |  5 ||
+| Hanzo  | 2 | 8  | 2 | 5 | 8 | 5 |   8   | 7 |   9  | 10 |  7 | 9 |  6 ||
+| Haohmaru  | 7 | 4  | 7 | 6 | 6 | 7 |   5   | 6 |   7  | 7 |  4 | 8 |  4 ||
+| Jubei  | 8 | 3  | 2 | 10 | 8 | 7 |   5   | 6 |   7  | 7 |  4 | 7 |  5 ||
+| Kyoshiro  | 7 | 4  | 3 | 3 | 1 | 4 |   6   | 8 |   8  | 4 |  9 | 3 |  10 ||
+| Nakoruru  | 7 | 6  | 4 | 6 | 3 | 3 |  10  | 10 |  5  | 9 |  7 | 10 |  3 ||
+| Tam Tam  | 4 | 8 | 6 | 3 | 7 | 5 |  7  | 5 |  2  | 2 |  9 | 5 |  9 ||
+| Ukyo  | 9 | 6 | 1 | 8 | 5 | 3 |  4  | 9 |  5  | 8 |  4 | 2 |  8 ||
+| Wan Fu  | 4 | 10 | 7 | 2 | 8 | 8 |  4  | 4 |  3  | 3 |  3 | 4 |  7 ||
+
+<br>
 
 ## Character's Special Moves
 
@@ -2253,6 +2291,22 @@ It's time to get use of the specialization of each character. Each character has
 | Coufucious Thunder Bomb | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/wanfu/coufuciousthunderbomb.PNG) | ⬇ ⬋ ⬅ + Slash||
 | Confucious Whirlwing | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/wanfu/confuciouswhirlwing.PNG) | ➡ ⬇ ⬊ + Slash||
 ***
+
+<br>
+
+The most powerful attacks in the game:
+
+|  Character  | Move | Attack Level |
+| ----------- | ---- | ------------ |
+| Jubei   | A Hasso Happa | 68 ||
+| Charlotte   | AB Splash Fount | 55 ||
+| Wan Fu   | Bakutentou (any) | 48 ||
+| Earthquake   | Standing AB, Far | 44 ||
+| Jubei   | B Hasso Happa | 44 ||
+| Hanzo   | CD Mozu Otoshi | 43 ||
+| Wan Fu  | Standing AB, Far | 42 ||
+
+As a point of reference, Haohmaru's long range standing AB is a 38.
 
 <br><br>
 
