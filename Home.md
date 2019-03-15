@@ -33,22 +33,22 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 # Team Members
 ### Aaron Guerrero
-* Code
+* General Analysis and Design sections
 * [AaronGCProg](https://github.com/AaronGCProg)
 
 
 ### Àlex Melenchón
-* Code
+* Sound and Art sections
 * [AlexMelenchon](https://github.com/AlexMelenchon)
 
 
 ### David Carrasquet
-* Code
+* Sound and Art sections
 * [davidcarrasquet](https://github.com/davidcarrasquet)
 
 
 ### Óscar Perez
-* Code
+* UI and Art sections
 * [oscarpm5](https://github.com/oscarpm5)
 
 
