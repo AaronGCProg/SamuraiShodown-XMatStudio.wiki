@@ -2120,13 +2120,34 @@ All these mentioned cases are about the forward dash, however the back dash is a
 
 |  Character  | Frames | Distance |
 | ----------- | ---- | ------------ |
-| Haohmaru   | A Hasso Happa | 68 ||
-| Nakoruru   | AB Splash Fount | 55 ||
-| Ukyo   | Bakutentou (any) | 48 ||
-| Jubei   | Standing AB, Far | 44 ||
-| Hanzo  | B Hasso Happa | 44 ||
-| Garford   | CD Mozu Otoshi | 43 ||
-| Tam Tam  | Standing AB, Far | 42 ||
+| Haohmaru   | 17 | 132 ||
+| Nakoruru   | 18 | 148 ||
+| Ukyo   | 17 | 153 ||
+| Jubei   | 18 | 172 ||
+| Hanzo  | 17 | 144 ||
+| Garford   | 17 | 144 ||
+| Tam Tam  | 19 | 108 ||
+| Charlotte  | 13 | 88 ||
+|  Wan Fu | 19 | 122 ||
+| Kyoshiro  | 23 | 167 ||
+| Earthquake  | 16 | 119 ||
+|  Genan | 19 | 162 ||
+
+
+
+Nombre	Todo	Distancia * 7
+Haomaru	17F	132
+Nakoruru	18F	148
+Ukyo	17F	153
+Jubei	18F	172
+Hanzo	17F	144
+Garford	17F	144
+Tam Tam	19F	108
+Charlotte	13F	88
+Ilusion	19F	162
+Loco	23F	167
+Arskeik	16F	119
+Tigre rey	19F	122
 
 ***
 
