@@ -2098,22 +2098,22 @@ As your receive various blows, your Rage Gauge, located in the lower half of the
 
 No character is equal to any other. All have different characteristics that make them better or worse in certain situations, gaining higher quality in duels. Below we can see a table of characteristics of all the characters:
 
-* AL - Attack Level when rage meter full
-* MT - Time rage meter stays full
-* MF - Speed at which rage meter fills up
-* SC - Sword-catching ability        
-* WD - Weapon durability             
-* RS - Running speed                 
-* HS - Hopping back speed            
-* JD - Jump distance (horizontal)    
-* NA - Not Applicable
-* SL    - Skill when swords lock
-* WS(F) - Walking speed (forwards)
-* WS(B) - Walking speed (backwards)
-* JH    - Jump height
-* HT    - Hang time
+* **AL** - Attack Level when rage meter full
+* **MT** - Time rage meter stays full
+* **MF** - Speed at which rage meter fills up
+* **SC** - Sword-catching ability        
+* **WD** - Weapon durability             
+* **RS** - Running speed                 
+* **HS** - Hopping back speed            
+* **JD** - Jump distance (horizontal)    
+* **NA** - Not Applicable
+* **SL**    - Skill when swords lock
+* **WS(F)** - Walking speed (forwards)
+* **WS(B)** - Walking speed (backwards)
+* **JH**    - Jump height
+* **HT**    - Hang time
 
-|  Character  | AL | MT | MF | SC | SL | WD | WS(F) | RS | WS(B) | HS | JH | JD | HT |
+|  Character  | **AL** | **MT** | **MF** | **SC** | **SL** | **WD** | **WS(F)** | **RS** | **WS(B)** | **HS** | **JH** | **JD** | **HT** |
 | ----------- | -- | -- | -- | -- | -- | -- | ----- | -- | ----- | -- | -- | -- | -- |
 | Amakusa   | 10 | 3  | 10 | 4  | 10 | 10 |   9   | NA |   10  | NA |  6 | 7  |  8 ||
 | Charlotte | 2 | 8  | 6 | 1 | 2 | 6 |   7   | 5 |   7  | 6 |  5 | 3  |  1 ||
@@ -2128,6 +2128,21 @@ No character is equal to any other. All have different characteristics that make
 | Tam Tam  | 4 | 8 | 6 | 3 | 7 | 5 |  7  | 5 |  2  | 2 |  9 | 5 |  9 ||
 | Ukyo  | 9 | 6 | 1 | 8 | 5 | 3 |  4  | 9 |  5  | 8 |  4 | 2 |  8 ||
 | Wan Fu  | 4 | 10 | 7 | 2 | 8 | 8 |  4  | 4 |  3  | 3 |  3 | 4 |  7 ||
+
+
+The most powerful attacks in the game:
+
+|  Character  | Move | Attack Level |
+| ----------- | ---- | ------------ |
+| Jubei   | A Hasso Happa | 68 ||
+| Charlotte   | AB Splash Fount | 55 ||
+| Wan Fu   | Bakutentou (any) | 48 ||
+| Earthquake   | Standing AB, Far | 44 ||
+| Jubei   | B Hasso Happa | 44 ||
+| Hanzo   | CD Mozu Otoshi | 43 ||
+| Wan Fu  | Standing AB, Far | 42 ||
+
+As a point of reference, Haohmaru's long range standing AB is a 38.
 
 <br>
 
@@ -2292,21 +2307,6 @@ It's time to get use of the specialization of each character. Each character has
 | Confucious Whirlwing | ![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/specialmoves/wanfu/confuciouswhirlwing.PNG) | ➡ ⬇ ⬊ + Slash||
 ***
 
-<br>
-
-The most powerful attacks in the game:
-
-|  Character  | Move | Attack Level |
-| ----------- | ---- | ------------ |
-| Jubei   | A Hasso Happa | 68 ||
-| Charlotte   | AB Splash Fount | 55 ||
-| Wan Fu   | Bakutentou (any) | 48 ||
-| Earthquake   | Standing AB, Far | 44 ||
-| Jubei   | B Hasso Happa | 44 ||
-| Hanzo   | CD Mozu Otoshi | 43 ||
-| Wan Fu  | Standing AB, Far | 42 ||
-
-As a point of reference, Haohmaru's long range standing AB is a 38.
 
 <br><br>
 
