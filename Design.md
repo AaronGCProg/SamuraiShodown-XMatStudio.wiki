@@ -2104,19 +2104,42 @@ Dash consists of three actions: preparation action, execution action and detenti
 
 Depending on the character, there will be a time when you will be invulnerable to any impact during this preparation operation. The execution operation will start immediately after this preparation operation ends. Durant the execution moves you can perform Special Moves while running, but you can not perform other actions other normal techniques, throw, guard and jump.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/dashMechanic.png">
+<p align="center">
+
 During the execution operation stage if you hit the enemy with the orange collision shown below, you will enter a trial by the sword where both players are going to resolve a event in his advantage against the other one.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/dashHitboxSwordRush.png">
+<p align="center">
 
 Once we are in this situation there are only three outcomes:
 
 * Both carry a sword, and fight to disarm the other.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/twoSwords.png">
+<p align="center">
+
+
 * One was already disarmed and disarms the one who carries the sword with a key with the appropriate timing.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/oneSword.png">
+<p align="center">
+
 * Both are unarmed, collide falling and rejoin.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/noneSword.png">
+<p align="center">
 
 Finally during the detention action stage, if we have not started one of the events mentioned above, we have the option of going backwards if we can press for more than two frames in counter-direction. We can also order the opposite, accompanying the joystick to the same direction as the dash and start a race against the enemy.
 
 All these mentioned cases are about the forward dash, however the back dash is also a great evasive skill that can get us out of big problems. Then you can see a table of how many frames take to start and end the backward evasive dash and how much distance they move, since in this case you can not start events and have a more accurate time.
+
+#### Backstep
 
 |  Character  | Frames | Distance |
 | ----------- | ---- | ------------ |
@@ -2132,25 +2155,33 @@ All these mentioned cases are about the forward dash, however the back dash is a
 | Kyoshiro  | 23 | 167 ||
 | Earthquake  | 16 | 119 ||
 |  Genan | 19 | 162 ||
-
-
-
-Nombre	Todo	Distancia * 7
-Haomaru	17F	132
-Nakoruru	18F	148
-Ukyo	17F	153
-Jubei	18F	172
-Hanzo	17F	144
-Garford	17F	144
-Tam Tam	19F	108
-Charlotte	13F	88
-Ilusion	19F	162
-Loco	23F	167
-Arskeik	16F	119
-Tigre rey	19F	122
-
 ***
 
+***
+#### Guard
+
+The position of the guard is composed of three parts: "preparation of the guard posture → completion of the guard posture → return of the guard posture". Then you can see a table of the frames that take all the characters in each stage at the time of guarding.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/guardMechanic.png">
+<p align="center">
+
+|  Character  | Preparation | Completion | Return |
+| ----------- | ---- | ------------ | ------------ |
+| Haohmaru   | 3 | 5 | 5 ||
+| Nakoruru   | 4 | 8 | 3 ||
+| Ukyo   | 4 | 5 | 7 ||
+| Jubei   | 3 | 3 | 3 ||
+| Hanzo  | 7 | 7 | 8 ||
+| Garford   | 7 | 7 | 8 ||
+| Tam Tam  | 6 | 2 | 6 ||
+| Charlotte  | 2 | 3 | 2 ||
+|  Wan Fu | 5 | 2 | 5 ||
+| Kyoshiro  | 4 | 4 | 6 ||
+| Earthquake  | 10 | 3 | 10 ||
+|  Genan | 4 | 4 | 5 ||
+
+***
 
 
 <br>
