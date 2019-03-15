@@ -2094,7 +2094,47 @@ As your receive various blows, your Rage Gauge, located in the lower half of the
 
 <br>
 
-#### Character Statistics
+### Game Mechanics
+
+In this section, we will talk about detailed mechanics from a technical point of view of Samurai Shodown, which some mechanics have been mentioned before, or will be briefly afterwards as simple events. However, we believe it is convenient to pass these "events" to detailed mechanics and understand them, with a beginning, a development, an end and behind all this a usefulness.
+
+***
+#### Dash
+Dash consists of three actions: preparation action, execution action and detention action. Unlike other games, keep in mind that there are several limitations.
+
+Depending on the character, there will be a time when you will be invulnerable to any impact during this preparation operation. The execution operation will start immediately after this preparation operation ends. Durant the execution moves you can perform Special Moves while running, but you can not perform other actions other normal techniques, throw, guard and jump.
+
+During the execution operation stage if you hit the enemy with the orange collision shown below, you will enter a trial by the sword where both players are going to resolve a event in his advantage against the other one.
+
+Once we are in this situation there are only three outcomes:
+
+* Both carry a sword, and fight to disarm the other.
+
+* One was already disarmed and disarms the one who carries the sword with a key with the appropriate timing.
+
+* Both are unarmed, collide falling and rejoin.
+
+Finally during the detention action stage, if we have not started one of the events mentioned above, we have the option of going backwards if we can press for more than two frames in counter-direction. We can also order the opposite, accompanying the joystick to the same direction as the dash and start a race against the enemy.
+
+All these mentioned cases are about the forward dash, however the back dash is also a great evasive skill that can get us out of big problems. Then you can see a table of how many frames take to start and end the backward evasive dash and how much distance they move, since in this case you can not start events and have a more accurate time.
+
+|  Character  | Frames | Distance |
+| ----------- | ---- | ------------ |
+| Haohmaru   | A Hasso Happa | 68 ||
+| Nakoruru   | AB Splash Fount | 55 ||
+| Ukyo   | Bakutentou (any) | 48 ||
+| Jubei   | Standing AB, Far | 44 ||
+| Hanzo  | B Hasso Happa | 44 ||
+| Garford   | CD Mozu Otoshi | 43 ||
+| Tam Tam  | Standing AB, Far | 42 ||
+
+***
+
+
+
+<br>
+
+### Character Statistics
 
 No character is equal to any other. All have different characteristics that make them better or worse in certain situations, gaining higher quality in duels. Below we can see a table of characteristics of all the characters:
 
