@@ -8,13 +8,13 @@
 
 # General Analysis
 
-Samurai Shodown is known for being a highly competitive game that requires lots of skill and experience to master it. We say that it is a difficult to master game because even though is easy to play it you have a huge variety of in-game combat choices which go from pushing only a button to throwing a hit with multiple button combos.
+Samurai Shodown is known for being a highly competitive game that requires lots of skill and experience to master it. We say that it is difficult to master game because even though is easy to play it you have a huge variety of in-game combat choices which go from pushing only a button to throwing a hit with multiple button combos.
 
-Furthermore we think that is a very competitive game because it is a fast-paced game based on one-on-one battles in short time spans. So you got a short period to show that you are better than your opponent.
+Furthermore, we think that is a very competitive game because it is a fast-paced game based on one-on-one battles in short time spans. So you got a short period to show that you are better than your opponent.
 
 On that basis, Samurai Shodown is a game made for hardcore gamers due to it is complexity that accommodates to their greater skill and experience. 
 
-Among its competence, Samurai Shodown gained reputation for being a fast-paced game. Moreover, the game was focused more in greater and more powerful kicks than combos, unlike in Street Fighter. Furthermore, Samurai Shodown includes a Fury system. Everytime a character gets damaged, his fury measurer rises up and the character skin turns gradually red. When the fury acumulator is full, the character attack damage gets duplicated.
+Among its competence, Samurai Shodown gained a reputation for being a fast-paced game. Moreover, the game was focused more in greater and more powerful kicks than combos, unlike in Street Fighter. Furthermore, Samurai Shodown includes a Fury system. Everytime a character gets damaged, his fury measurer rises up and the character skin turns gradually red. When the fury acumulator is full, the character attack damage gets duplicated.
 
 
 ## Genre: 
