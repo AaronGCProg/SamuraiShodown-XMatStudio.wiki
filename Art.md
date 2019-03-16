@@ -34,3 +34,13 @@ This place serves as stage for Galford*link*. It is located in an 18th century v
 
  #### Seian
 This stage is related to Wan-Fu. Seian is the romanization of the word Xi’an an actual region of china. The stage consists of a foreground featuring a palace with statues and a background with traditional chinese buildings.
+
+
+<br> <br> 
+***
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art).<br> 
+> * Go to the [Previous Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio) or [References Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/References). <br> 
+> * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
+***
