@@ -20,6 +20,9 @@ The main characters are heavily based in the traditional japanese illustration t
 
 In the concept we can see reflected the reflection of his personality: confident, enjoy combat. Judging by its position, it transmits dynamism and energy. It would be an easy character to empathize with, and in fact considered the protagonist of Samurai Shodown.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/haohmaruConcept.gif">
+</p>
 
 ***
 
@@ -28,6 +31,9 @@ In the concept we can see reflected the reflection of his personality: confident
 
 In Jubei's concept we can understand that he is an older man, with a more serious gesture and a calmer posture that does not transmit the same energy as the previous one. However the use of the two swords, and the patch gives us to understand that it is an experienced swordsman.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/jubeiConcept.gif">
+</p>
 
 ***
 
@@ -36,6 +42,9 @@ In Jubei's concept we can understand that he is an older man, with a more seriou
 
 In this concept we can appreciate Hanzo, his clothes as well as his posture indicate that he is a prestigious Ninja, the scarf and the leaves raised by the wind enhance his speed and dynamism. The darkness of the character itself resembles the shadows giving it a somber and effective personality.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/hanzoConcept.gif">
+</p>
 
 ***
 
@@ -44,6 +53,9 @@ In this concept we can appreciate Hanzo, his clothes as well as his posture indi
 
 In Charlotte's concept we can observe a woman who tries to highlight her beauty. It is a thin character with a very fine weapon explaining that precision and speed will be his strengths, in addition to a style far removed from the oriental, put his proud position as a fencer.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/charlotteConcept.gif">
+</p>
 
 ***
 
@@ -52,6 +64,9 @@ In Charlotte's concept we can observe a woman who tries to highlight her beauty.
 
 This concept would resemble in some aspects to the concept of Hanzo, by the meshes of his arms, the scarf and other aspects of his clothing is understood that it is a Ninja, however it is not a conventional ninja. He does not cover his face, and this is used to draw a jovial and smiling face that conveys very different things than Hanzo. You could say that it transmits "light" instead of "darkness". In addition you can see a dog that judging by its posture and sharp shapes, will also be used for combat.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/galfordConcept.gif">
+</p>
 
 ***
 
@@ -60,6 +75,9 @@ This concept would resemble in some aspects to the concept of Hanzo, by the mesh
 
 In the Ukyo concept we can observe a very calm, serious and elegant gesture. It is understood by his straight and well-placed hair that cares for his appearance, as well as his plain clothes, without spots or irregularities. In addition to posing with the sword without drawing completely, we can understand that it is a character with a more defensive concept.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/ukyoConcept.gif">
+</p>
 
 ***
 
@@ -68,6 +86,9 @@ In the Ukyo concept we can observe a very calm, serious and elegant gesture. It 
 
 Nakoruru is a jovial and dynamic character. In the concept you can see wide clothes and a tie in the hair which highlights his early age. In addition we can see that it is accompanied by a hawk that seems to obey the position of his arm.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/nakoruruArt.gif">
+</p>
 
 ***
 
@@ -76,6 +97,9 @@ Nakoruru is a jovial and dynamic character. In the concept you can see wide clot
 
 Kyoshiro stands out of great aggression and dynamism. It also stands out for an overly crouched posture and for the rarity of holding both strands of hair with both hands. His expression conveys aggressiveness and that it is someone surly, in addition to traditional paintings as well as clothing.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/kyoshiroConcept.gif">
+</p>
 
 ***
 
@@ -84,6 +108,9 @@ Kyoshiro stands out of great aggression and dynamism. It also stands out for an 
 
 Genan is a character that transmits madness, a character clearly disturbed and that is not a human being unlike the others. He also uses an unconventional weapon and can draw it as a more peturist character.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/genanConcept.gif">
+</p>
 
 ***
 
@@ -92,6 +119,9 @@ Genan is a character that transmits madness, a character clearly disturbed and t
 
 In the concept of Earthquake we can observe first its volume, being a character that could be considered gigantic next to the others. In addition to a sharp weapon makes use of a chain with a club at the end. We can observe several tattoos of flames by the body as well as some cuts, which suggests that it is problematic and aggressive.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/earthQuake.png">
+</p>
 
 ***
 
@@ -100,6 +130,9 @@ In the concept of Earthquake we can observe first its volume, being a character 
 
 In the case of Tam Tam we can observe a character who, for his posture as well as his appearance, is different from the rest. Clearly it is a character that belongs to an isolated tribe or small tribe with very marked customs.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/tamtamConcept.png">
+</p>
 
 ***
 
@@ -108,6 +141,9 @@ In the case of Tam Tam we can observe a character who, for his posture as well a
 
 In the concept of Wan Fu we can observe a great man, unlike Earthquake more muscular than bulky for other reasons. Carries a gigantic sword and is in a rush towards someone which highlights aggressiveness. However, the expression on his face does not seem as badly intentioned as Earthquake's.
 
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/wanFuConcept.png">
+</p>
 
 ***
 
