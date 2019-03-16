@@ -12,7 +12,7 @@
 
 ### Start/attract player:
 
-![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png width="250" height="250")
+![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png)
 
 When the game first starts a NEO GEO logo animation appears on screen followed by the SNK logo. If the player does not enter a coin(or presses a button in the console version), the opening animation is shown. It consists of a background with one of the playable characters (Haohmaru) cutting two lamps and a tree and a foreground with some text on it: _“ A Samurai fears no death.Struggles to triumph over evil. And lives for one purpose: To destroy all enemies ”._ The game title will show at the end of it.
 ![Game Intro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(5).png)
