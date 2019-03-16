@@ -18,7 +18,7 @@
    * [Tam-Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#tam-tam)
    * [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ukyo)
    * [Wan-Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#wan-fu)
-   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#amakusa)
+   * [Final Boss - Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#final-boss---amakusa)
    * [Unreleased/Unused](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#unreleasedunused)
 
 
