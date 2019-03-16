@@ -72,7 +72,7 @@ Spritesheet of the User interface and HUD elements.
 
 <br> <br> 
 ***
-> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#page-index).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#page-index).<br> 
 > * Go to the [Previous Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design) or [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
