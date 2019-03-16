@@ -1,3 +1,10 @@
+# Page Index
+
+* [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#mood-analysis) <br>
+
+* [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
+
+
 # Mood analysis:
 
 The art style in Samurai shodown is inspired by the 1700s world, as the game is set in 1788, so the scenery fits in the traditional/historical category. It has a lot of variety especially in the levels because they  are are set in completely different locations around the world. The colors used are intense in most cases resembling a more cartoony look but that can also happen as a consequence of the limitations of consoles in that period.
