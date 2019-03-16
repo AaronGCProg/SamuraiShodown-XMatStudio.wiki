@@ -254,14 +254,14 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 </p>
 
  #### Yamagata
-This stage is related to [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#hanzo).
+This stage is related to [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#hanzo). Yamagata is a small region of the main island in Japan. The scenery of the level is set in the afternoon with a cloudy red sky and a lot of wind. We can see the effects of the wind in the plants of the foreground which move from side to side and in the clouds which are rolling fast. The scene is kind of tetric and destroyed.
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/hanzo) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/yamagataHanzo.gif">
 </p>
 
  #### Texas
-This stage is related to [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#earthquake). S
+This stage is related to [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#earthquake).  The level is set in the mid-west in North America. In the background we can see the typicall rock formations originated in that place. We can also see some tumbleweed as a wink to western movies.
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/eq) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
