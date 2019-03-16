@@ -2450,6 +2450,54 @@ It's time to get use of the specialization of each character. Each character has
 
 # Controls
 
+<br>
+
+***
+## AES / Controller Version
+
+Here we can observe the controls in the AES version of the Neo Geo that would be completely assimilated to the adaptation in a modern-day driver. This image comes from the Japanese manual of the AES version of Samurai Shodown.
+
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/controls_Captures/samuraishodownAEScontrols.PNG">
+<p align="center">
+
+### Buttons
+
+#### Slash (Hit)
+
+* A: Weak Attack
+* B: Medium Attack
+* A + B: Strong Attack
+
+#### Kick
+
+* C: Weak Kick
+* D: Medium Kick
+* C + D: Strong Kick
+
+The **joystick** on the left would be the same of arcade joystick, so it would be used for guard, dashes, jumping, bending and all mobility in general.
+
+In addition to the two central buttons they could be defined as "**Select and Start**". They would serve to start the game when "Pulsa Start" is presented on the game's presentation screen, to skip cinematic and other extra functions that do not affect the gameplay.
+
+<br>
+
+###Ergonomics
+
+The ergonomics of the controller in this case can not be defined, because any adaptation of the game in any console involves using a different controller. But we can define the one of the original, the controller of the Neo Geo AES:
+
+The feeling of ergonomics can always change according to the shape of the hand and user preferences, however the controller of the Neo Geo had good reviews on how much comfort, to the point of selling adaptations nowadays for more modern consoles or for PC with the original command shape.
+
+***
+
+<br>
+
+***
+## Arcade Version
+
+
+
+***
+
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/controls_Captures/samuraishodowntitlecard.PNG">
 <p align="center">
