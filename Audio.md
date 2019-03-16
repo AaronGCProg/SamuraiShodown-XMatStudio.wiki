@@ -522,16 +522,10 @@
 
 
 
-
-
-
-
-
-
 <br> <br> 
 ***
 > * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
-> * Go to the [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
+> * Go to the [Previous Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI) or [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art). <br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
 > _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
