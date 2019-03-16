@@ -1,8 +1,8 @@
 # Page Index
 
 * [Game Workflow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) 
+   * [Start / Attract player mode](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#Start/Attract-player-mode) <br>
    * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
-   * [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
    * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
 
 * [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
@@ -10,21 +10,20 @@
 
 ## Game workflow:
 
-### Start/attract player:
+### Start/Attract player mode:
 
+When the game first starts a NEO GEO logo animation appears on screen followed by the SNK logo. Then some pink leaves start falling from the top of the screen. If the player does not enter a coin(or presses a button in the console version), the opening animation is shown. It consists of a background with one of the playable characters (Haohmaru) cutting two lamps and a tree and a foreground with some text on it: _“ A Samurai fears no death.Struggles to triumph over evil. And lives for one purpose: To destroy all enemies ”._ The game title will show at the end of it with a sword passing through the title's letters. A flashing text will appear on screen with the words _“Push 1P or 2P Start button”_ to attract the player.
 ![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png)
-
-When the game first starts a NEO GEO logo animation appears on screen followed by the SNK logo. If the player does not enter a coin(or presses a button in the console version), the opening animation is shown. It consists of a background with one of the playable characters (Haohmaru) cutting two lamps and a tree and a foreground with some text on it: _“ A Samurai fears no death.Struggles to triumph over evil. And lives for one purpose: To destroy all enemies ”._ The game title will show at the end of it.
 ![Game Intro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(5).png)
 ![Game title](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(6).png)
 
-After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening a flashing text is appearing on screen _“Push 1P or 2P Start button”_ If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. 
+After the animation the game changes into a short gameplay demonstration where two characters fight each other and then the top scores screen appears. While the fight is happening the same attract text _“Push 1P or 2P Start button”_ keeps showing on the screen. If the player has not entered a coin (or pressed the start button) by then, the game will show the top 5 scores and then return to the NEO GEO logo and loop again. 
 
 ![Game Demo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(3).png)
 
 ![Top Scores](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(10).png)
 
-When the player enters a coin, a difficulty menu shows up allowing you to select one of four options:
+When the player enters a coin, a difficulty menu shows up allowing you to select one of four options consisting on the four different level difficulty: Easy , Medium, Hard and MVS (the difficulty for the arcade).
 
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
 
