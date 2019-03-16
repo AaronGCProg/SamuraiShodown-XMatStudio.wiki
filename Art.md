@@ -195,6 +195,7 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuHaohmaru.gif">
 </p>
+
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/ukyo) to see the stages.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuUkyo.gif">
