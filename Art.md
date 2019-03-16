@@ -267,8 +267,16 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
 </p>
 
+#### Tokyo
+This stage is related to [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#kyoshiro).
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/kyoshiro) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/tokyoKyoshiro.gif">
+</p>
+
  #### Shimbara
-This stage is related to [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#amakusa).
+This stage is related to [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#amakusa). Shimbara was a japanese peninsula where an armed uprising of catholic peasants happened in 1638. In the level background we can see a tall building which is indeed a castle. That castle is named Hara and was used as a base for the peasants of the rebellion.
+This level has two different backgrounds depending on the round of the match you are playing. A normal one for the first round and a destroyed one for the second round. If the character you are playing is Haohmaru some man playing instruments appear in the normal background.
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusa1) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa1.gif">
