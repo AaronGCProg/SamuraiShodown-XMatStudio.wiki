@@ -245,16 +245,39 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/seianWanfu.gif">
 </p>
 
+ #### Versailles
+This stage is related to [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#charlotte). S
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/charlotte) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/versaillesCharlotte.gif">
+</p>
+
+ #### Yamagata
+This stage is related to [Hanzo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#hanzo).
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/hanzo) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/yamagataHanzo.gif">
+</p>
+
+ #### Texas
+This stage is related to [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#earthquake). S
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/eq) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
+</p>
+
  #### Shimbara
 This stage is related to [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#amakusa).
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusa1) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa1.gif">
 </p>
+
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusa2) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa2.gif">
 </p>
+
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusakyoshiroend) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusaHaohmaru.gif">
