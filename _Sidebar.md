@@ -19,9 +19,10 @@
 
 4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)<br>
    4.1 [WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
-   4.2 [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
-   4.3 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
-   4.4 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#spritesheet) <br>
+   4.2 [Amakusa Encounters](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
+   4.3 [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
+   4.4 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
+   4.5 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#spritesheet) <br>
 
 
 
