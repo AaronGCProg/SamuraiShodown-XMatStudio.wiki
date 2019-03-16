@@ -73,6 +73,7 @@
 
 * Concept Art Library - https://www.creativeuncut.com/art_samurai-shodown_a.html
 * Pinterest - https://www.pinterest.es/
+* Also extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
 
 <br>
 
