@@ -34,6 +34,6 @@
 6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art) <br>
    6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#Mood-analysis) <br>
    6.2 [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
-   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
+   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#Level-Art-Analysis) <br>
 
 7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
