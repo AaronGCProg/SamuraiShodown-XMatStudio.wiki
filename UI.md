@@ -1,7 +1,7 @@
 # Page Index
 
 * [Game Workflow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) 
-   * [Start / Attract player mode](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#Start/Attract-player-mode) <br>
+   * [Start / Attract player mode](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#StartAttract-player-mode) <br>
    * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
    * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
 
