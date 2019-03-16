@@ -68,12 +68,25 @@ After round three there is a bonus stage and after that stage Amakusa makes his 
 
 ![Amakusa second appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/WildStrike.png)
 
-When winning round 5 the boss talks to the character and tries to convince him to join him but after the character's refusal Amakusa threathens to kill him.
+When winning round five the boss talks to the character and tries to convince him to join him but after the character's refusal Amakusa threathens to kill the character.
 
-*link!*
+![Amakusa third appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(16).png)
 
+After completing round six an animation shows where you can see Amakusa destroying a building and saying: _"Know my vengeance You murderer of my ancestors"._
 
-***
+![Amakusa fourth appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(19).png)
+
+When the bonus stage after stage six has been completed, Amakusa shows again with an animation similar to to the one in his first appearance and says: _"You fight well. But, my ambition will be realized!"_.
+
+![Amakusa fifth appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(20).png)
+
+After the twelfth fight Amakusa reappears and reffering to the character says: _"You seek me? I am touched. Come, my friend... and die!"_.
+
+![Amakusa sixth appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(18).png)
+
+Just right before the last fight where you face the boss, Amakusa comes into scene and says:_"Come on, come on! I promise to kill you quikly"_.
+
+![Amakusa seventh appearance](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(21).png)
 
 ## UI Navigation Map
 You can see the screen flow (or navigation map) in the next image.
