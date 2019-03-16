@@ -57,7 +57,7 @@
 
 ## UI References
 
-* All extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
+* Without references, all extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
 
 <br>
 
