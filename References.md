@@ -4,6 +4,30 @@
 
 ## General Analysis References
 
+* Similar Games References
+   * Heavyweight Champ Wikipedia - https://en.wikipedia.org/wiki/Heavyweight_Champ
+   * Knights in Armor History Videogames - https://ultimatehistoryvideogames.jimdo.com/knights-in-armor/
+   * Karate Champ - https://es.wikipedia.org/wiki/Karate_Champ
+   * The Last Blade Wikipedia - https://en.wikipedia.org/wiki/The_Last_Blade
+   * Time Killers Wikipedia - https://en.wikipedia.org/wiki/Time_Killers
+   * Kizuna Encounter Wikipedia - https://en.wikipedia.org/wiki/Kizuna_Encounter
+   * Darkstalkers Wikipedia - https://en.wikipedia.org/wiki/Darkstalkers
+   * Guilty Gear Wikipedia - https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)
+   * Soul Edge Wikipedia - https://en.wikipedia.org/wiki/Soul_Edge
+   * Mace: The Dark Age - https://en.wikipedia.org/wiki/Mace:_The_Dark_Age
+   * Fatal Fury: King of Fighters - https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters
+   * Street Fighter II: The World Warrior - https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior
+   * Tekken - https://en.wikipedia.org/wiki/Tekken_(video_game)
+
+<br>
+
+* Interview with Yasuhi Adachi - https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
+* Neo Geo Development Wiki - https://wiki.neogeodev.org/index.php?title=AES_hardware
+* ROM cartridge Wikipedia - https://en.wikipedia.org/wiki/ROM_cartridge
+* Neo Geo Programming Manual - http://furrtek.free.fr/noclass/neogeo/NeoGeoPM.pdf
+* Neo Geo Hardware Specification - https://archive.org/stream/NeoGeoHardwareSpecification/NeoGeoProgrammersGuide#page/n1/mode/2up
+* SNK Corporation Official Web Site - https://www.snk-corp.co.jp/us/profile/
+
 
 <br>
 
