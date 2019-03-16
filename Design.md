@@ -1291,32 +1291,39 @@ Also in each movement we can see how many frames lasts, divided into three parts
 * **T:** Total, the total frames of the attack. This number can vary depending on the Stiffness.
 * **R:** Real effect, the number of frames in whose the attack is effective, in other words, when the hitbox is active.
 * **Stiffness:** It is basically a multiplier of frames to force the style of gameplay of Samurai Shodown, which is focused in heavy attacks and refuses to encourage combos, into the players.
-As you can see on this table, the amount of Total frames of the attacking player varies depending on his the state, position, and whether te openent block or not:
+As you can see on this table, the amount of Total frames of the attacking player varies depending on his the state, position, and whether the opponent block or not:
 
 ### Regular Attacks
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+|------------- |------------- |
 | -+0% | -50% |
 |  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
+|------------- |------------- |------------- |
 | +10% | -20% | -80% |
  | Hit (standing up)| Hit(crouching |
+|------------- |------------- |
 | +90% | -10% |
 
 ### Strong Attacks
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+|------------- |------------- |
 | -33% | -50% |
 |  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
+|------------- |------------- |------------- |
 | +25% | +10% | +33% |
 
 ### Special Attacks
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+|------------- |------------- |
 | -33% | -50% |
  | Hit (standing up)| Hit(crouching |
+|------------- |------------- |
 | -20% | -25% |
 ***
 > #### Note
 > These calculations are based on the highest number of frames and they apply to the player which is making the attack.
 > The lower the better.
-> If the attack is missed, you go through the highest numer of frames possible.
+> If the attack is missed, you go through the highest number of frames possible.
 ***
 
 ***
