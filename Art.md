@@ -1,13 +1,13 @@
-###Mood analysis:
+# Mood analysis:
 
 The art style in Samurai shodown is inspired by the 1700s world, as the game is set in 1788, so the scenery fits in the traditional/historical category. It has a lot of variety especially in the levels because they  are are set in completely different locations around the world. The colors used are intense in most cases resembling a more cartoony look but that can also happen as a consequence of the limitations of consoles in that period.
 
 The main characters are heavily based in the traditional japanese illustration technique used in manga. The characters are stylized and they represent various stereotypes and icons of different cultures. Every character has its own level which goes accordingly to each one’s personality and culture.
 
 
-### Sprites
+# Sprites
 
-Level art:
+## Level art
 This subsection of the art page is an enlargement of the  Analysis of Each Level section which you can find in the Design section linked here: *link* 
 
 The game consists of thirteen different levels or stages each one with his own character associated to it. You can see more information about the different stages here:*Link*
