@@ -13,7 +13,11 @@ The art style in Samurai shodown is inspired by the 1700s world, as the game is 
 
 The main characters are heavily based in the traditional japanese illustration technique used in manga. The characters are stylized and they represent various stereotypes and icons of different cultures. Every character has its own level which goes accordingly to each one’s personality and culture.
 
+<br><br>
+
 ## Character's Concept Art
+
+<br>
 
 ***
 ### Haohmaru
@@ -26,6 +30,8 @@ In the concept we can see reflected the reflection of his personality: confident
 
 ***
 
+<br>
+
 ***
 ### Jubei
 
@@ -36,6 +42,8 @@ In Jubei's concept we can understand that he is an older man, with a more seriou
 </p>
 
 ***
+
+<br>
 
 ***
 ### Hanzo
@@ -48,6 +56,8 @@ In this concept we can appreciate Hanzo, his clothes as well as his posture indi
 
 ***
 
+<br>
+
 ***
 ### Charlotte
 
@@ -58,6 +68,8 @@ In Charlotte's concept we can observe a woman who tries to highlight her beauty.
 </p>
 
 ***
+
+<br>
 
 ***
 ### Galford
@@ -70,6 +82,8 @@ This concept would resemble in some aspects to the concept of Hanzo, by the mesh
 
 ***
 
+<br>
+
 ***
 ### Ukyo
 
@@ -80,6 +94,8 @@ In the Ukyo concept we can observe a very calm, serious and elegant gesture. It 
 </p>
 
 ***
+
+<br>
 
 ***
 ### Nakoruru
@@ -92,6 +108,8 @@ Nakoruru is a jovial and dynamic character. In the concept you can see wide clot
 
 ***
 
+<br>
+
 ***
 ### Kyoshiro
 
@@ -102,6 +120,8 @@ Kyoshiro stands out of great aggression and dynamism. It also stands out for an 
 </p>
 
 ***
+
+<br>
 
 ***
 ### Gen'an
@@ -114,6 +134,8 @@ Genan is a character that transmits madness, a character clearly disturbed and t
 
 ***
 
+<br>
+
 ***
 ### Earthquake
 
@@ -125,6 +147,8 @@ In the concept of Earthquake we can observe first its volume, being a character 
 
 ***
 
+<br>
+
 ***
 ### Tam Tam
 
@@ -135,6 +159,8 @@ In the case of Tam Tam we can observe a character who, for his posture as well a
 </p>
 
 ***
+
+<br>
 
 ***
 ### Wan Fu
