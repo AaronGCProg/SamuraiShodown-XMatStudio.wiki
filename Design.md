@@ -2459,7 +2459,7 @@ It's time to get use of the specialization of each character. Each character has
 ***
 ## AES / Controller Version
 
-Here we can observe the controls in the AES version of the Neo Geo that would be completely assimilated to the adaptation in a modern-day driver. This image comes from the Japanese manual of the AES version of Samurai Shodown.
+Here we can observe the controls in the AES version of the Neo Geo that would be completely assimilated to the adaptation in a modern-day controller, but in this case this controller version is trying to simulate Arcade style. This image comes from the Japanese manual of the AES version of Samurai Shodown.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/controls_Captures/samuraishodownAEScontrols.PNG">
