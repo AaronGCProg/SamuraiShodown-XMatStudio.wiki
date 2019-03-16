@@ -6,7 +6,7 @@
    * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
    * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
 
-* [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI Navigation Map) <br>
+* [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
 * [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
 
 
