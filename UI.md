@@ -59,7 +59,7 @@ This map is divided into different rows which define diferent stages in the game
 In the first row you can see the Start/Attract player section, a loop to catch the potential's player attention.
 In the second one there are two screenshoots corresponding to the Level Select/Tutorial section where you just go through it one single time and allows you to select the level difficulty and learn about the basic controls and attacks.
 The third row shows the character selection and enemy selection, a stage that happens once every match.
-The final row shows the different ways to end a match. If you have enough credits the continue screen shows and redirects you to the previous row. If you don't have any credits it is a Game Over and the game restarts. Otherwhise if you defeat the final boss a final cutscene appears and the 
+The final row shows the different ways to end a match. If you have enough credits the continue screen shows and redirects you to the previous row. If you don't have any credits it is a Game Over and the game restarts. Otherwhise if you defeat the final boss a final cutscene appears (unique in every character) and the final credits show, proving you have beaten the game.
 
 ![UI Workflow Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow_map.png)
 ***
