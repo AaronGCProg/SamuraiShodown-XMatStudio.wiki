@@ -1,3 +1,13 @@
+# Page Index
+
+* [Game Workflow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
+   * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
+   * [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
+   * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
+
+* [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
+
+
 ## Game workflow:
 
 ### Start/attract player:
@@ -59,3 +69,12 @@ After Game Over the game will restart. If a player wins a match the game will sh
 ## Spritesheet
 Spritesheet of the User interface and HUD elements.
 [![Spritesheet of the User interface and HUD elements.](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/User%20Interface%20Spritesheet.png)](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/User%20Interface%20Spritesheet.png)
+
+<br> <br> 
+***
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#page-index).<br> 
+> * Go to the [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design).<br> 
+> * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
+***
