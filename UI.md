@@ -10,7 +10,7 @@
 
 ## Game workflow:
 
-### Start/Attract player mode:
+### Start/Attract player section:
 
 When the game first starts a NEO GEO logo animation appears on screen followed by the SNK logo. Then some pink leaves start falling from the top of the screen. If the player does not enter a coin(or presses a button in the console version), the opening animation is shown. It consists of a background with one of the playable characters (Haohmaru) cutting two lamps and a tree and a foreground with some text on it: _“ A Samurai fears no death.Struggles to triumph over evil. And lives for one purpose: To destroy all enemies ”._ The game title will show at the end of it with a sword passing through the title's letters. A flashing text will appear on screen with the words _“Push 1P or 2P Start button”_ to attract the player.
 ![NeoGeo/Snk](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(4).png)
@@ -23,6 +23,7 @@ After the animation the game changes into a short gameplay demonstration where t
 
 ![Top Scores](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(10).png)
 
+### Level Select/Tutorial
 When the player enters a coin, a difficulty menu shows up allowing you to select one of four options consisting on the four different level difficulty: Easy , Medium, Hard and MVS (the difficulty for the arcade).
 
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
@@ -30,7 +31,7 @@ When the player enters a coin, a difficulty menu shows up allowing you to select
 If a mode is not selected after a short time, the game will select it automatically and jump to a tutorial screen where it shows the different basic attacks with the animations. When any button is pressed the game will start.
 
 
-### Menus/Main game:
+### Menus/Main Game:
 After the tutorial the character selection screen is shown allowing you to pick one of twelve playable characters. If the game mode is 1P the A.I. will select a random character after you select yours. If it is 2P both of the players select their characters at the same time. If a player does not select any character in a short period of time the game will select it automatically.
 
 ![Character selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(7).png)
@@ -52,7 +53,15 @@ After Game Over the game will restart. If a player wins a match the game will sh
 ***
 
 ## UI Navigation Map
+You can see the screen flow (or navigation map) in the next image.
+This map is divided into different rows which define diferent stages in the game workflow. The screen flow in each row goes from left to right.
 
+In the first row you can see the Start/Attract player section, a loop to catch the potential's player attention.
+In the second one there are two screenshoots corresponding to the Level Select/Tutorial section where you just go through it one single time and allows you to select the level difficulty and learn about the basic controls and attacks.
+The third row shows the character selection and enemy selection, a stage that happens once every match.
+The final row shows the different ways to end a match. If you have enough credits the continue screen shows and redirects you to the previous row. If you don't have any credits it is a Game Over and the game restarts. Otherwhise if you defeat the final boss a final cutscene appears and the 
+
+![UI Workflow Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow_map.png)
 ***
 
 ## HUD
