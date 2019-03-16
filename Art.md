@@ -45,7 +45,7 @@ This stage is related to Wan-Fu. Seian is the romanization of the word Xi’an a
 
 <br> <br> 
 ***
-> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#page-index).<br> 
 > * Go to the [Previous Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio) or [References Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/References). <br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
