@@ -32,7 +32,7 @@
 
 
 6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art) <br>
-   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
+   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Mood Analysis) <br>
    6.2 [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
    6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
 
