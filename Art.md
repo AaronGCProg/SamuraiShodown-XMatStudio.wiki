@@ -247,7 +247,7 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 </p>
 
  #### Versailles
-This stage is related to [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#charlotte). S
+This stage is related to [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#charlotte). Versailles is a palace located near Paris where the treaty of Versailles was signed one year before the game history was set. The level is filled with bright ornaments making an opulent scenery. It recreates very well the essence of the palace and the life of the nobility living there.
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/charlotte) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/versaillesCharlotte.gif">
