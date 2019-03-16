@@ -74,18 +74,23 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 4. [UI](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/UI)<br>
    4.1 [WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
-   4.2 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
-   4.3 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#spritesheet) <br>
+   4.2 [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
+   4.3 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
+   4.4 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#spritesheet) <br>
+
 
 
 5. [Audio](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Audio)<br>
    5.1 [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
    5.2 [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
 
-6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
+
+6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art) <br>
+   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
+   6.2 [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
+   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
 
 7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
-
 <br>
 
 > _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
