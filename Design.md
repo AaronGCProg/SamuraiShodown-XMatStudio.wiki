@@ -48,7 +48,7 @@
 
 <br>
 
-* [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) <br><br>
+* [Controls](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#controls) 
    * [AES / Controller](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#aes--controller-version)
    * [Arcade](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#arcade-version)
 
