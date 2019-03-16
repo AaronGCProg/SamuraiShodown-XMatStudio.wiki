@@ -1,6 +1,5 @@
 # Page Index
 * [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost)<br>
-   * [Difficulty and Story Progression](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#difficulty-and-story-progression)
    * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
    * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
 
