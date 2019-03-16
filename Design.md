@@ -1328,8 +1328,8 @@ As you can see on this table, the amount of Total frames of the attacking player
 | -20% | -25% |
 ***
 > #### Note
-> These calculations are based on the highest number of frames and they apply to the player which is making the attack.
-> The lower the better.
+> These calculations are based on the highest number of frames and they apply to the player which is making the attack.<br>
+> The lower the better.<br>
 > If the attack is missed, you go through the highest number of frames possible.
 ***
 
