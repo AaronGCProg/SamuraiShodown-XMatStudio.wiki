@@ -14,10 +14,10 @@
    * Darkstalkers Wikipedia - https://en.wikipedia.org/wiki/Darkstalkers
    * Guilty Gear Wikipedia - https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)
    * Soul Edge Wikipedia - https://en.wikipedia.org/wiki/Soul_Edge
-   * Mace: The Dark Age - https://en.wikipedia.org/wiki/Mace:_The_Dark_Age
-   * Fatal Fury: King of Fighters - https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters
-   * Street Fighter II: The World Warrior - https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior
-   * Tekken - https://en.wikipedia.org/wiki/Tekken_(video_game)
+   * Mace: The Dark Age Wikipedia - https://en.wikipedia.org/wiki/Mace:_The_Dark_Age
+   * Fatal Fury: King of Fighters Wikipedia - https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters
+   * Street Fighter II: The World Warrior Wikipedia - https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior
+   * Tekken Wikipedia - https://en.wikipedia.org/wiki/Tekken_(video_game)
 
 <br>
 
