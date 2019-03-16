@@ -59,7 +59,7 @@ After Game Over the game will restart. If a player wins a match the game will sh
 
 ### Amakusa encounters
 
-The final boss makes some appearences along the game while the player keeps defeating the other characters in the 1P mode. After wining the 3rd match Amakusa makes his first appearence as a shadow, without revealing his identity and says:> I awake from 100 years of sleep to kick some butt!.
+The final boss makes some appearences along the game while the player keeps defeating the other characters in the 1P mode. After wining the 3rd match Amakusa makes his first appearence as a shadow, without revealing his identity and says:> I awake from 100 years of sleep to kick some butt!.> 
 
 
 ***
