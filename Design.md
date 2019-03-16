@@ -2481,11 +2481,11 @@ In addition to the two central buttons they could be defined as "**Select and St
 
 <br>
 
-###Ergonomics
+### Ergonomics
 
 The ergonomics of the controller in this case can not be defined, because any adaptation of the game in any console involves using a different controller. But we can define the one of the original, the controller of the Neo Geo AES:
 
-The feeling of ergonomics can always change according to the shape of the hand and user preferences, however the controller of the Neo Geo had good reviews on how much comfort, to the point of selling adaptations nowadays for more modern consoles or for PC with the original command shape.
+The official controller of the Neo Geo AES did not have to hold with both hands, it was to place it in a site simulating the platform of an arcade, but the advantage with the arcade is that it is not static and within the limitation of the cable you can place it as you prefer. The feeling of ergonomics can always change according to the shape of the hand and user preferences, however the controller of the Neo Geo had good reviews on how much comfort, to the point of selling adaptations nowadays for more modern consoles or for PC with the original command shape.
 
 ***
 
@@ -2494,13 +2494,22 @@ The feeling of ergonomics can always change according to the shape of the hand a
 ***
 ## Arcade Version
 
-
-
-***
+The controls of the arcade version could be defined as the most popular for this game, since in general it triumphed much more in the world of the Arcade.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/controls_Captures/samuraishodowntitlecard.PNG">
 <p align="center">
+
+The image of the official manual is applied in the same way for the Arcade version or the AES of the Neo Geo since it is composed of a Joystick and four buttons, as in any of the two versions. However, we will use to talk about the ergonomics in how much the Arcade.
+
+### Ergonomics
+
+If you are a player accustomed to the controllers of home consoles, probably when trying the first few times the system of an arcade will be uncomfortable and you will not be able to finish enjoying the game. In fact that usually happens to a large part of the players accustomed to pads. There is no specific "correct" way to use an Arcade, you will have to find the most comfortable positions for your hands. And obviously the grip (joystick) can be more or less comfortable.
+
+As an analysis of X-Mat Studio we would dare to say that the versions of home controllers exceed in ergonomics and comfort the static arcade versions for obvious reasons.
+
+***
+
 
 <br> <br> 
 ***
