@@ -182,7 +182,7 @@ In the concept of Wan Fu we can observe a great man, unlike Earthquake more musc
 
 X
 
-# Level of Art Analysis
+# Level Art Analysis
 
 ## Level art
 This subsection of the art page is an enlargement of the  Analysis of Each Level section which you can find in the Design section linked [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) 
