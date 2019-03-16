@@ -1,6 +1,7 @@
+> ATTENTION: We can not assure that after the date of March 17, 2019 the external links continue to work, since we do not have control over those domains. However we put them here because they have helped us get information to build this Wiki about Samurai Shodown.
 
 
-<br>
+<br><br>
 
 ## General Analysis References
 
