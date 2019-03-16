@@ -52,6 +52,8 @@
    * [AES / Controller](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#aes--controller-version)
    * [Arcade](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#arcade-version)
 
+<br><br>
+
 # Narrative Structure
 
 Tokisada Amakusa is the leader of a rebellion in Shimbara, Japan. To his disgrace, Amakusa was defeated by the army of the Tokugawa Shogun and executed, but his soul remained wandering in the darkness. 150 years later, moving into the 18th century, Amakusa is resurrected by the god of darkness Ambrosia, using the body of Shinzo Hattori (son of ninja Hanzo Hattori) to help him create chaos in the world.
