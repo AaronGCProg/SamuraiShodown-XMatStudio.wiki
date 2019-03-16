@@ -38,7 +38,7 @@
 * Samurai Shodown Official Manual - https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/Samurai_Shodown_Manual.pdf
 * SNK Fandom Wiki - https://snk.fandom.com/wiki/Samurai_Shodown_(series)
 * Strategy Wiki - https://strategywiki.org/wiki/Samurai_Shodown/Getting_Started
-* Samurai Shodown Fandom WIKI - https://samurai-shodown.fandom.com/wiki/Category:Samurai_Shodown_II_stages
+* Samurai Shodown Fandom Wiki - https://samurai-shodown.fandom.com/wiki/Category:Samurai_Shodown_II_stages
 * Samurai Shodown Aniv - http://samuraianiv.snk-corp.co.jp/english/character/haohmaru/index.php
 * Mikes Arcade - https://www.mikesarcade.com/cgi-bin/spies.cgi?action=url&type=info&page=samurai.txt
 * Samurai Spirits Original TXT - http://samuraispirits.net/game/faqs/ss.txt
