@@ -9,9 +9,11 @@
 
 # Mood analysis:
 
-The art style in Samurai shodown is inspired by the 1700s world, as the game is set in 1788, so the scenery fits in the traditional/historical category. It has a lot of variety especially in the levels because they are set in completely different locations around the world. The colors used are intense in most cases resembling a more cartoony look but that can also happen as a consequence of the limitations of consoles in that period.
+The art style in Samurai Shodown is inspired by the 1700s world, as the game is set in 1788, so the scenery fits in the traditional/historical category. This sets the game in the Edo period (江戸時代). This period is characterized by economic mostly by acultural, economic and social growth and also by how Japan isolated itself from the rest of the world (鎖国, sakoku). This is why most of the characters are from Japan and why the ones that are foreign make such a huge deal traveling to it. 
 
-The main characters are heavily based in the traditional japanese illustration technique used in manga. The characters are stylized and they represent various stereotypes and icons of different cultures. Every character has its own level which goes accordingly to each one’s personality and culture.
+Despite all of that, the game has a lot of variety, especially in the levels because they are set in completely different locations around the world, which means that not only the Japanese culture is represented but others as well. Although, it is mandatory to say that they are all stereotypes. The colors used are intense in most cases resembling a more cartoony look but that can also happen as a consequence of the limitations of consoles in that period.
+
+The main characters are heavily based in the traditional Japanese illustration techniques: in one hand, we can see the influence in the traditional way of the Japanese art (the lines that seem to never end and the general flow and movement of the characters), which raised in the 18th century. And, on the other hand, we can see a huge influence of manga in the general character design.  used in manga. The characters are stylized and they represent various stereotypes and icons of different cultures. Every character has its own level which goes accordingly to each one’s personality and culture.
 
 <br><br>
 
@@ -22,7 +24,7 @@ The main characters are heavily based in the traditional japanese illustration t
 ***
 ### Haohmaru
 
-In the concept we can see reflected the reflection of his personality: confident, enjoy combat. Judging by its position, it transmits dynamism and energy. It would be an easy character to empathize with, and in fact considered the protagonist of Samurai Shodown.
+Wearing a traditional white and black Hakama (traditional samurai clothing from the Edo period), we are introduced to Haohmaru, the series' mascot. The white resembles his pure heart but it contrasts with the black and his angular shape, which resembles his reflection of his personality: confident, enjoys combat. Judging by its position, it transmits dynamism and energy. It would be an easy character to empathize with, and in fact, considered the protagonist of Samurai Shodown.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterConceptArt/haohmaruConcept.gif">
