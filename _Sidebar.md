@@ -1,4 +1,4 @@
-1. [Welcome Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
+1. [Home](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
     1.1 [Game Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#samurai-shodown) <br>
     1.2 [Team Members](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
 
