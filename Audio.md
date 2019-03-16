@@ -1,7 +1,5 @@
 # Page Index
 * [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost)<br>
-   * [Stages](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#stages)
-   * [On the Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#on-the-stage)
 
 * [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
    * [Stage](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#stage)
