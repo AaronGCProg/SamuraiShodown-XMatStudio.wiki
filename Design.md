@@ -2161,7 +2161,7 @@ During the execution operation stage if you hit the enemy with the orange collis
 
 Once we are in this situation there are only three outcomes:
 
-* Both carry a sword, and fight to disarm the other.
+* Both carry a sword, and fight to disarm the other. **Weapons take damage when they exchange hits, and they can be broken.**
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/twoSwords.png">
@@ -2179,6 +2179,7 @@ Once we are in this situation there are only three outcomes:
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/noneSword.png">
 <p align="center">
+
 
 Finally during the detention action stage, if we have not started one of the events mentioned above, we have the option of going backwards if we can press for more than two frames in counter-direction. We can also order the opposite, accompanying the joystick to the same direction as the dash and start a race against the enemy.
 
