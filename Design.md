@@ -41,6 +41,10 @@
 <br>
 
 * [Gameplay](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#gameplay) 
+   * [Duel Events](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#duel-events)
+   * [Game Mechanics](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#game-mechanics)
+   * [Character Statistics](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#character-statistics)
+   * [Character's Special Moves](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#characters-special-moves)
 
 <br>
 
