@@ -52,7 +52,7 @@ Tokisada Amakusa is the leader of a rebellion in Shimbara, Japan. To his disgrac
 
 His plan includes using the spiritual energy of the stone “Palenque” of Green Hell, the village of Tam Tam, to bring Ambrosia to the world of mortals. For this, through a tournament of sword fighting, he summoned the most powerful warriors on the planet, where after defeating them, he would absorb their energy and give it to Ambrosia, so that he would strengthen himself and in this way, master the world.
 
-With this simple story we will enter a world full of violence and honor, where the struggle for victory is the highest aspiration of each of our twelve characters, without counting the final boss Shiro Tokisada Amakusa about whom we have spoken. The twelve characters are defined by: 
+With this simple story, we will enter a world full of violence and honor, where the struggle for victory is the highest aspiration of each of our twelve characters, without counting the final boss Shiro Tokisada Amakusa about whom we have spoken. The twelve characters are defined by: 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/AaronGCProg/SamuraiShodown-XMatStudio/master/Wiki%20Screenshots/designWiki_captures/1_charactersShodown_NS.png">
@@ -92,7 +92,7 @@ With this simple story we will enter a world full of violence and honor, where t
 She is a proud woman, perceived as being something manly for those of her home country since she speaks in the same way as a soldier. Although she is harsh and boastful during the fighting, Charlotte is a gentle and generous nomad traveler who loves her countrymen faithfully. Generally avoids the feminine suits, although it will dress with these if the occasion requires it.
 
 ### History
-She is a underage French nobleman who prefers the company of commoners. While traveling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up traveling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
+She is an underage French nobleman who prefers the company of commoners. While traveling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up traveling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
 
 #### Ending Scene:
  Charlotte stands in front of the rock.  "_Far East tour... what a let_
@@ -107,7 +107,7 @@ She is a underage French nobleman who prefers the company of commoners. While tr
 </p>
 
 ### Fighting Style
-Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which traveled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargable projectile.
+Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which traveled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargeable projectile.
 
 #### Main Powers
 
@@ -211,7 +211,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 ***
 
 ### Personality
-Contrary to the seriousness of his fighting style, Galford is an optimistic and cheerful person, and is the most lighthearted of franchise's ninja characters. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He also regrets leaving his mother and sisters, aware that he was supposed to help the family's income and protect them as the "man of the house", but knows that he cannot rest until justice has been served.
+Contrary to the seriousness of his fighting style, Galford is an optimistic and cheerful person and is the most lighthearted of the franchise's ninja characters. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He also regrets leaving his mother and sisters, aware that he was supposed to help the family's income and protect them as the "man of the house", but knows that he cannot rest until justice has been served.
 
 ### History
 His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfill his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
@@ -1287,10 +1287,37 @@ In addition, there are movements that although technically are different exactly
 
 Also in each movement we can see how many frames lasts, divided into three parts:
 
-* **D:** Delay, the frames that the attack takes to be effective.
-* **T:** Total, the total frames of the attack. If you subtract the delay and the recovery we can know how much time has been effective.
-* **R:** Recovery, once the effectiveness is over, the time it takes to recover to launch another action.
+* **D:** Delay, the frames that the attack takes to be effective. In other words, the frames between the frame you declared the attack and the frame in which the hitbox starts to be effective.
+* **T:** Total, the total frames of the attack. This number can vary depending on the Stiffness.
+* **R:** Real effect, the number of frames in whose the attack is effective, in other words, when the hitbox is active.
+* **Stiffness:** It is basically a multiplier of frames to force the style of gameplay of Samurai Shodown, which is focused in heavy attacks and refuses to encourage combos, into the players.
+As you can see on this table, the amount of Total frames of the attacking player varies depending on his the state, position, and whether te openent block or not:
 
+### Regular Attacks
+|  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+| -+0% | -50% |
+|  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
+| +10% | -20% | -80% |
+ | Hit (standing up)| Hit(crouching |
+| +90% | -10% |
+
+### Strong Attacks
+|  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+| -33% | -50% |
+|  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
+| +25% | +10% | +33% |
+
+### Special Attacks
+|  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
+| -33% | -50% |
+ | Hit (standing up)| Hit(crouching |
+| -20% | -25% |
+***
+> #### Note
+> These calculations are based on the highest number of frames and they apply to the player which is making the attack.
+> The lower the better.
+> If the attack is missed, you go through the highest numer of frames possible.
+***
 
 ***
 ### 1. Charlotte Hitboxes
