@@ -472,7 +472,7 @@
   * FX
 
       * [Special: Exploding Wave throw](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/143__EQSubNinjaSoundAndWanFuTrhrowAttack.wav)
-      *[Special: Exploding Wave impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/stagesound/063_BombExplosion.wav)
+      * [Special: Exploding Wave impact](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/stagesound/063_BombExplosion.wav)
       * [Special: Slicing Gust](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/audio/fx/wanfu/fx/123_CharlottePowerGradationAndWanFu2ndSuper.wav)
 
 ## Final Boss - Amakusa
