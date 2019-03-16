@@ -48,7 +48,6 @@ The game starts after that screen. The first player to win two rounds wins the f
 
 ![Continue](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(8).png)
 
-The final boss 
 ### End Game
  If he decides to continue, the screen will jump to the 1P character selection screen and one credit will be subtracted. If he does not have enough credits the game will go to the Game Over screen. If he decides not to continue the game will also jump to the Game Over screen. 
 
@@ -57,6 +56,10 @@ The final boss
 After Game Over the game will restart. If a player wins a match the game will show the 1P character selection again and it will choose a different opponent from the one you defeated. If a player defeats the final boss an ending from that character will show and the final credits will appear.
 
 ![Final Credits](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Credits.png) 
+
+### Amakusa encounters
+
+The final boss makes some appearences along the game while the player keeps defeating the other characters in the 1P mode. After wining the 3rd match Amakusa makes his first appearence as a shadow, without revealing his identity and says: _> I awake from 100 years of sleep to kick some butt!._
 
 
 ***
