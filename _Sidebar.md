@@ -29,6 +29,10 @@
    5.1 [OST](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
    5.2 [Sound Effects](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#sound-effects) <br>
 
+
 6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art)
+   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
+   6.2 [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
+   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
 
 7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
