@@ -261,7 +261,7 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 </p>
 
  #### Texas
-This stage is related to [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#earthquake). S
+This stage is related to [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#earthquake). S
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/eq) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
