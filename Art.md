@@ -182,35 +182,41 @@ In the concept of Wan Fu we can observe a great man, unlike Earthquake more musc
 
 X
 
-# Level Art Analysis
+# Level of Art Analysis
 
 ## Level art
-This subsection of the art page is an enlargement of the  Analysis of Each Level section which you can find in the Design section linked here: *link* 
-
-The game consists of thirteen different levels or stages each one with his own character associated to it. You can see more information about the different stages here:*Link*
+This subsection of the art page is an enlargement of the  Analysis of Each Level section which you can find in the Design section linked [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#analysis-of-each-level) 
 
 #### Gairyu Isle
 
-This stage has two different versions: one for Haohmaru *link* and one for Ukyo *link* being the first one the day version and the second one the night version of the stage. It is set on the seaside and features an arid and rocky landscape being the nature itself without man-made objects.
+This stage has two different versions: one for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#haohmaru) and one for [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#ukyo) being the first one the day version and the second one the night version of the stage. It is set on the seaside and features an arid and rocky landscape being the nature itself without man-made objects, resembling the classic samurai fight scene that the film industry popularized. Click [here]() to see the stages.
+
+<p align="left">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuHaohmaru.gif">
+</p>
+<p align="right">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuUkyo.gif">
+</p>
+
  
 #### Green Hell
-This level is related to Tam Tam*link*. The landscape features man made objects with an Inca’s theme and is set in the Amazon rainforest. The color scheme is diverse featuring a set of blues, pinks and browns along with bright yellows and oranges on the floor.
+This level is related to [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#tam-tam). The landscape features man-made objects with an Inca’s theme and is set in the Amazon rainforest. The color scheme is diverse featuring a set of blues, pinks, and browns along with bright yellows and oranges on the floor.
 
 #### Hokkaido:
-This stage is associated to Nakoruru*link*. Hokkaido is the second largest island in Japan and it has some of the most beautiful snowy landscape of Japan. The level is set in a snowy location on Hokkaido and it consists of a cottage with a japanese designs and some animals around it due to her eagerness to protect nature.
+This stage is associated with Nakoruru*link*. Hokkaido is the second largest island in Japan and it has some of the most beautiful snowy landscape of Japan. The level is set in a snowy location on Hokkaido and it consists of a cottage with Japanese designs and some animals around it due to her eagerness to protect nature.
 
 
 #### Kochi
-This place is related to Jubei.*link*. Kochi is the name of a region located in the main Japan island. The scenery is set in a bamboo forest with a traditional japanese house in the middle similar to that of  the Hokkaido level.
+This place is related to Jubei.*link*. Kochi is the name of a region located in the main Japan island. The scenery is set in a bamboo forest with a traditional Japanese house in the middle similar to that of the Hokkaido level.
 
 #### Onigami isle
-Serves as a stage for Gen’an.*link* Onigami is an imaginary remote island located in the pacific. The level is tetric, the setting is a kind of sanctuary with candles illuminating skulls placed in holes on the wall of a cave.
+Serves as a stage for Gen’an.*link* Onigami is an imaginary remote island located in the Pacific. The level is spooky, the setting is a kind of sanctuary with candles illuminating skulls placed in holes on the wall of a cave.
 
 #### San Francisco
-This place serves as stage for Galford*link*. It is located in an 18th century version of the San Francisco dock with some ships on the background. In the animation a crowd watching the fight can be seen. The setting of the level fits nicely with Galford’s background history as a young lonewolf.
+This place serves as a stage for Galford*link*. It is located in an 18th-century version of the San Francisco dock with some ships on the background. In the animation, a crowd watching the fight can be seen. The setting of the level fits nicely with Galford’s background history as a young lone wolf.
 
  #### Seian
-This stage is related to Wan-Fu. Seian is the romanization of the word Xi’an an actual region of china. The stage consists of a foreground featuring a palace with statues and a background with traditional chinese buildings.
+This stage is related to Wan-Fu. Seian is the romanization of the word Xi’an an actual region of China. The stage consists of a foreground featuring a palace with statues and background with traditional Chinese buildings.
 
 
 <br> <br> 
