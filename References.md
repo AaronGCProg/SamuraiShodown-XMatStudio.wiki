@@ -1,8 +1,33 @@
-# References
+<br>
 
-* Audio
-     * [Soundtrack and sound effect files reference](https://downloads.khinsider.com/)
+## Welcome Page References
 
+
+<br>
+
+## General Analysis References
+
+
+<br>
+
+## Design References
+
+
+<br>
+
+## UI References
+
+
+<br>
+
+## Audio References
+
+* [Soundtrack and sound effect files reference](https://downloads.khinsider.com/)
+
+
+<br>
+
+## Art References
 
 
 
