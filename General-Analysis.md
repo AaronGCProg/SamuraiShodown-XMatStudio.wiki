@@ -1,5 +1,7 @@
 # Page Index
 
+<br>
+
 * [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) 
 
 <br>
