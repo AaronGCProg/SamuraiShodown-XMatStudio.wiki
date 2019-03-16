@@ -1,10 +1,24 @@
 # Page Index
 
-* [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) <br>
-* [Similar Games](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#similar-games) <br>
-* [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
-* [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) <br>
-* [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game) <br>
+* [Genre](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#genre) 
+
+<br>
+
+* [Similar Games](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#similar-games) 
+
+<br>
+
+* [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning)
+
+ <br>
+
+* [Technical Profile](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#technical-profile) 
+
+<br>
+
+* [History of the Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#history-of-the-game) 
+
+<br>
 
 # General Analysis
 
