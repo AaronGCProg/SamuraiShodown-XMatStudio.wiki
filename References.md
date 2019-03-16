@@ -21,6 +21,7 @@
 
 <br>
 
+* Deen of Geek! - https://www.denofgeek.com/us/games/fighting-games/237043/forgotten-fighting-games-1990s
 * Interview with Yasuhi Adachi - https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
 * Neo Geo Development Wiki - https://wiki.neogeodev.org/index.php?title=AES_hardware
 * ROM cartridge Wikipedia - https://en.wikipedia.org/wiki/ROM_cartridge
