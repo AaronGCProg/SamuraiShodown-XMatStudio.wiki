@@ -32,6 +32,7 @@ When the player enters a coin, a difficulty menu shows up allowing you to select
 ![Difficulty Selection](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(2).png)
 
 If a mode is not selected after a short time, the game will select it automatically and jump to a tutorial screen where it shows the different basic attacks with the animations. When any button is pressed the game will start.
+![Tutorial](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(11).png)
 
 
 ### Menus/Main Game:
