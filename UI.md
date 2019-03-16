@@ -6,6 +6,7 @@
    * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
    * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
 
+* [Amakusa Encounters](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#Amakusa-Encounters) <br>
 * [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
 * [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
 * [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Spritesheet) <br>
@@ -58,7 +59,7 @@ After Game Over the game will restart. If a player wins a match the game will sh
 
 ![Final Credits](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Credits.png) 
 
-### Amakusa encounters
+## Amakusa Encounters
 
 The final boss makes some appearances along the game while the player keeps defeating the other characters in the 1P mode. After wining the 3rd match Amakusa makes his first appearance as a shadow, without revealing his identity and says: _"I awake from 100 years of sleep to kick some butt!."_.
 
