@@ -2159,7 +2159,7 @@ During the execution operation stage if you hit the enemy with the orange collis
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/gameplay_captures/mechanics/dashHitboxSwordRush.png">
 <p align="center">
 
-Once we are in this situation there are only three outcomes:
+Once we are in this situation there are only three outcomes. (This situation can't occur when timer is 9 seconds or under):
 
 * Both carry a sword, and fight to disarm the other. **Weapons take damage when they exchange hits, and they can be broken.**
 
