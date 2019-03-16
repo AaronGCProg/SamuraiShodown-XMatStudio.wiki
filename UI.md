@@ -124,7 +124,7 @@ The final row shows the different ways to end a match. If you have enough credit
 ***
 ## UI Spritesheet
 Spritesheet of the User interface and HUD elements.
-![Spritesheet of the User interface and HUD elements.](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/User%20Interface%20Spritesheet.png)
+![](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/UI/U.I.Tileset.png)
 
 <br> <br> 
 ***
