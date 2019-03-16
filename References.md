@@ -55,6 +55,7 @@
 
 ## UI References
 
+* All extracted from WinKawaks with the Samurai Shodown ROM.
 
 <br>
 
