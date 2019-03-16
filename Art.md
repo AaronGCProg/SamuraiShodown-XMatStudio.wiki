@@ -268,7 +268,8 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 </p>
 
 #### Tokyo
-This stage is related to [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#kyoshiro).
+This stage is related to [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#kyoshiro). The stage is located inside a Kabuki Theater in the capital of Japan.
+Kabuki is a Japanese traditional theatre form originated in the seventeenth century. Its plays are about moral conflict in relatioships and historical events. The actors usually paint their faces and have characteristic poses as Kyoshiro does when he is on stage.
 Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/kyoshiro) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/tokyoKyoshiro.gif">
