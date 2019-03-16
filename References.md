@@ -65,13 +65,14 @@
 ## Audio References
 
 * Khinsider Video Game Music - https://downloads.khinsider.com/
-
+* Preparing the audios with [Audacity](https://www.audacityteam.org/download/).
 
 <br>
 
 ## Art References
 
 * Concept Art Library - https://www.creativeuncut.com/art_samurai-shodown_a.html
+* Pinterest - https://www.pinterest.es/
 
 <br>
 
