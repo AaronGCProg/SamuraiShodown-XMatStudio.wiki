@@ -240,9 +240,24 @@ Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/maste
 
  #### Seian
 This stage is related to [Wan-Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#wan-fu). Seian is the romanization of the word Xi’an an actual region of China. The stage consists of a foreground featuring a palace with statues and background with traditional Chinese buildings.
-Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/wan) to see the stage.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/wanfu) to see the stage.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/seianWanfu.gif">
+</p>
+
+ #### Shimbara
+This stage is related to [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#amakusa).
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusa1) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa1.gif">
+</p>
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusa2) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa2.gif">
+</p>
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/amakusakyoshiroend) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusaHaohmaru.gif">
 </p>
 
 <br> <br> 
