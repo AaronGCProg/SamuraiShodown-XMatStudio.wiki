@@ -1,6 +1,6 @@
 # Page Index
 
-* [Game Workflow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow=500x500) 
+* [Game Workflow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow width="300"height"400") 
    * [Menus / Main game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#menusmain-game) <br>
    * [Market Positioning](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/General-Analysis#market-positioning) <br>
    * [End Game](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#end-game) <br>
