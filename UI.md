@@ -48,6 +48,7 @@ The game starts after that screen. The first player to win two rounds wins the f
 
 ![Continue](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/photoshop_game_workflow%20(8).png)
 
+The final boss 
 ### End Game
  If he decides to continue, the screen will jump to the 1P character selection screen and one credit will be subtracted. If he does not have enough credits the game will go to the Game Over screen. If he decides not to continue the game will also jump to the Game Over screen. 
 
