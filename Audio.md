@@ -524,7 +524,7 @@
 
 <br> <br> 
 ***
-> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio).<br> 
+> * Return to [Page Index](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#page-index).<br> 
 > * Go to the [Previous Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI) or [Next Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art). <br> 
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
