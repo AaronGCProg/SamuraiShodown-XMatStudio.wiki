@@ -1298,11 +1298,13 @@ As you can see on this table, the amount of Total frames of the attacking player
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
 |------------- |------------- |
 | -+0% | -50% |
+
 |  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
-
+|------------- |------------- |------------- |
 | +10% | -20% | -80% |
- | Hit (standing up)| Hit(crouching |
 
+| Hit (standing up)| Hit(crouching |
+|------------- |------------- |
 | +90% | -10% |
 
 ### Strong Attacks
@@ -1310,8 +1312,9 @@ As you can see on this table, the amount of Total frames of the attacking player
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
 |------------- |------------- |
 | -33% | -50% |
-|  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
 
+|  Hit (middle of the stage)    |  Hit (edges of the stage)    |  Hit (edges of the stage while crouching)    |
+|------------- |------------- |------------- |
 | +25% | +10% | +33% |
 
 ### Special Attacks
@@ -1319,8 +1322,9 @@ As you can see on this table, the amount of Total frames of the attacking player
 |  Guard (middle of the stage)   |   Guard (edges of the stage)   | 
 |------------- |------------- |
 | -33% | -50% |
-| Hit (standing up)| Hit(crouching |
 
+| Hit (standing up)| Hit(crouching |
+|------------- |------------- |
 | -20% | -25% |
 ***
 > #### Note
