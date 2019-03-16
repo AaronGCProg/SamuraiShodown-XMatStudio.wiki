@@ -189,35 +189,61 @@ This subsection of the art page is an enlargement of the  Analysis of Each Level
 
 #### Gairyu Isle
 
-This stage has two different versions: one for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#haohmaru) and one for [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#ukyo) being the first one the day version and the second one the night version of the stage. It is set on the seaside and features an arid and rocky landscape being the nature itself without man-made objects, resembling the classic samurai fight scene that the film industry popularized. Click [here]() to see the stages.
+This stage has two different versions: one for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#haohmaru) and one for [Ukyo](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#ukyo) being the first one the day version and the second one the night version of the stage. It is set on the seaside and features an arid and rocky landscape being the nature itself without man-made objects, resembling the classic samurai fight scene that the film industry popularized. 
 
-<p align="left">
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/haohmaru) to see the stages.
+<p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuHaohmaru.gif">
 </p>
-<p align="right">
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/ukyo) to see the stages.
+<p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuUkyo.gif">
 </p>
 
  
 #### Green Hell
 This level is related to [Tam Tam](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#tam-tam). The landscape features man-made objects with an Inca’s theme and is set in the Amazon rainforest. The color scheme is diverse featuring a set of blues, pinks, and browns along with bright yellows and oranges on the floor.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/tamtam) to see the stages.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/greenhellTamtam.gif">
+</p>
 
 #### Hokkaido:
-This stage is associated with Nakoruru*link*. Hokkaido is the second largest island in Japan and it has some of the most beautiful snowy landscape of Japan. The level is set in a snowy location on Hokkaido and it consists of a cottage with Japanese designs and some animals around it due to her eagerness to protect nature.
+This stage is associated with [Nakoruru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#nakoruru). Hokkaido is the second largest island in Japan and it has some of the most beautiful snowy landscape of Japan. The level is set in a snowy location on Hokkaido and it consists of a cottage with Japanese designs and some animals around it due to her eagerness to protect nature.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/nakoruru) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/hokkaidoNakoruru.gif">
+</p>
 
 
 #### Kochi
-This place is related to Jubei.*link*. Kochi is the name of a region located in the main Japan island. The scenery is set in a bamboo forest with a traditional Japanese house in the middle similar to that of the Hokkaido level.
+This place is related to [Jubei](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#jubei). Kochi is the name of a region located in the main Japan island. The scenery is set in a bamboo forest with a traditional Japanese house in the middle similar to that of the Hokkaido level.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/jubei) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/kochiJubei.gif">
+</p>
+
 
 #### Onigami isle
-Serves as a stage for Gen’an.*link* Onigami is an imaginary remote island located in the Pacific. The level is spooky, the setting is a kind of sanctuary with candles illuminating skulls placed in holes on the wall of a cave.
+Serves as a stage for [Gen’an](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#genan). Onigami is an imaginary remote island located in the Pacific. The level is spooky, the setting is a kind of sanctuary with candles illuminating skulls placed in holes on the wall of a cave.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/genan) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
+</p>
 
 #### San Francisco
-This place serves as a stage for Galford*link*. It is located in an 18th-century version of the San Francisco dock with some ships on the background. In the animation, a crowd watching the fight can be seen. The setting of the level fits nicely with Galford’s background history as a young lone wolf.
+This place serves as a stage for [Galford](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#galford). It is located in an 18th-century version of the San Francisco dock with some ships on the background. In the animation, a crowd watching the fight can be seen. The setting of the level fits nicely with Galford’s background history as a young lone wolf.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/galford) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/sanfranciscoGalford.gif">
+</p>
 
  #### Seian
-This stage is related to Wan-Fu. Seian is the romanization of the word Xi’an an actual region of China. The stage consists of a foreground featuring a palace with statues and background with traditional Chinese buildings.
-
+This stage is related to [Wan-Fu](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#wan-fu). Seian is the romanization of the word Xi’an an actual region of China. The stage consists of a foreground featuring a palace with statues and background with traditional Chinese buildings.
+Click [here](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages/wan) to see the stage.
+<p align="center">
+<img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/seianWanfu.gif">
+</p>
 
 <br> <br> 
 ***
