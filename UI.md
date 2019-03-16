@@ -50,6 +50,11 @@ After Game Over the game will restart. If a player wins a match the game will sh
 
 
 ***
+
+## UI Navigation Map
+
+***
+
 ## HUD
 ![HUD explained](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/userInterfaceWiki_captures/hud%20explained.png)
 
