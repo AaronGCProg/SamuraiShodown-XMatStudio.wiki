@@ -1303,7 +1303,7 @@ As you can see on this table, the amount of Total frames of the attacking player
 |------------- |------------- |------------- |
 | +10% | -20% | -80% |
 
-| Hit (standing up)| Hit(crouching |
+| Hit (standing up)| Hit (crouching) |
 |------------- |------------- |
 | +90% | -10% |
 
@@ -1323,7 +1323,7 @@ As you can see on this table, the amount of Total frames of the attacking player
 |------------- |------------- |
 | -33% | -50% |
 
-| Hit (standing up)| Hit(crouching |
+| Hit (standing up)| Hit (crouching) |
 |------------- |------------- |
 | -20% | -25% |
 ***
