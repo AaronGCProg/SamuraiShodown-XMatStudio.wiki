@@ -415,11 +415,11 @@ Comparable to another ninja in fiction, Hanzo's ninjutsu focuses on the mystical
 As every experienced samurai, Haohmaru is very confident in his sword skill and enjoys the emotion of a good fight aganist a worthy opponent. Seeking enlightenment with each encounter, he travels constantly to improve himself. As he gets older, he feels less like avoiding it if possible. Outside the battlefield, Haohmaru is a very simple man, he only cares about the food and the good, plus he is very easy going.
 
 ### History
-At the age of fifteen, he challenged Jubei Yagyu to a duel but lost due to his lack of experience. Jubei, amused by the young man's bravado, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a fellow student and another orphan like him.
+At the age of fifteen, he challenged Jubei to a duel but lost due to his lack of experience. Jubei, amused by the young man's bravery, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a student and orphan like him.
 
 Being an orphan, Nicotine saw it and took it under his tutelage along with Genjuro in his home. Both students were close friends, but Genjuro's hunger for power worried Nicotine. To test his students, he tempted them to fight for the prized Fugudoku sword. They were tested by facing a group of other fighters. In contrast to his friend, Haohmaru fought only until his adversary lost the will to fight and did not give them persecution. After Genjuro left Nicotine's house, Haohmaru was rewarded with the sword. Encouraged by his teacher to continue improving himself, Haohmaru travels through the lands perfecting his sword skills and seeks worthy contenders in the name of Shura.
 
-During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. He guided them both until he felt they had matured enough before continuing his journey. He will challenge you at times to a duel after a certain amount of time to test your skill and resolve.
+In one of his trips, Haohmaru trains Shizumaru Hisame and Takechiyo. He guided them until he fell like they were matured enough, and so he followed on his journey. He will challenge you at times to a duel after a certain amount of time to test your skill and resolution.
 
 #### Ending Scene:
  After defeating Amakusa, Haohmaru purifies his sword (drinks sake
@@ -447,9 +447,8 @@ Much of his fighting style revolves around fencing based on power and seems to b
 * **Deflection** - His jug can somehow be used to deflect projectiles of all sorts with proper timing.
 
 ### Additional Facts
-* Haohmaru is based on Musashi Miyamoto, the classic Samurai.
-    Musashi and Kojiro Sasaki were famous rivals.  Both have their homes on
-    Ganryu Isle, a real place, though it's not located where Gairyu Isle is supposed to be.  
+* Haohmaru is based on Musashi Miyamoto, a famous Samurai in Japanese history.
+    Musashi and Kojiro Sasaki were famous rivals.  Both have their homes on Ganryu Isle, a real place, though it's not located where Gairyu Isle is supposed to be.  
 
 * His girlfriend's name is Oshizu.
 
@@ -485,12 +484,12 @@ Much of his fighting style revolves around fencing based on power and seems to b
 ***
 
 ### Personality
-He is a hardened and experienced warrior who is loyal to the Tokugawa shogunate even as a ronin. He also likes to see potential in younger warriors and encourages them to one day overcome him. Unlike his comrade in arms, Hanzo, Jubei is a more care-free man when off duty who enjoys times of peace with a hearty laugh.
+He is a very mature and experienced samurai, forged in battle, remain loyal to the shogunate (the ruling power in Japan).  His hobby is to see the potential in younger warriors and motivate them to become mighty warriors just like him. Unlike his brother in arms, Hanzo, he likes to lay down and enjoy the moment outside battle.
 
 ### History
-He teaches swordsmanship to the Tokugawa clan, with Yoshitora Tokugawa as his last disciple. He goes to retrieve the delinquent heir after Yoshitora's father (implied to be Tokugawa Ieharu) passes away. He decides to become a ronin (a lordless samurai) by the time Samurai Shodown takes place, abandoning the strict and regulated life of the dojo and Japanese nobility, to pursue personal enlightenment. Throughout the series, Jubei is hired by the shogunate to kill the demons and other possible threats that wander Japan.
+He is a sword teacher at the Tokugawa clan, with Yoshitora Tokugawa as his last disciple. He goes to retrieve the yakuza heir after Yoshitora's father, by the time Samurai Shodown takes place, abandoning the strict and regulated life of the dojo and Japanese nobility, to pursue personal improvement. Throughout the series, Jubei is hired by the shogunate to kill the demons and other possible threats all over Japan.
 
-His role is as a sensei to his own dojo and an agent to the bakufu (the then Japanese government). He asks the party to further his investigation for him since he has to teach the lord's sons swordsmanship. In the second chapter, he suffers a mortal blow from one of Mizuki Rashojin's minions, Agon, and his spirit gets sucked into one of the Evil Bells.
+His role is a teacher on his own dojo and an agent to the government, as we said in the last paragraph. Therefore, he teaches the goverment's son in the art of the sword.
 
 #### Ending Scene:
  Jubei sheathes his weapons.  "_Unh. I thought I had found a worthy
@@ -509,8 +508,7 @@ His role is as a sensei to his own dojo and an agent to the bakufu (the then Jap
 </p>
 
 ### Fighting Style
-He fights with a katana plus wakizashi set making use of slow, powerful strikes. Early in the series, he became well known by players for his armed parrying move, a command that could counter certain strikes from his foes if timed correctly. 
-
+He fights alongside his bests friends, his katana and wakizashi, making use of slow but very powerful hits.  
 
 #### Main Powers
 
@@ -586,9 +584,7 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 * **Water Projectile** - Kyoshiro can wave his hair releasing small wave of water along the ground.
 
 ### Additional Facts
-* In Japanese literature, Kyoshiro was an actor and a swordsman,
-               though in the game, Kyoshiro uses a naginata, not a sword.
-               Also, his father is Nao Itsu Oba.
+* In Japanese literature, Kyoshiro was an actor and a swordsman, though in the game, Kyoshiro uses a naginata, not a sword. Also, his father is Nao Itsu Oba.
 
 ***
 
@@ -623,11 +619,12 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 ***
 
 ### Personality
-Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated to her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
+Nakoruru is a cheerful and calm female warrior. She seems to be a bit shy towards other people, but, to others, she acts in a very cute way, almost "doll-like". She is very maternal as well, taking care of her sister as her own child. But, her most distinctive trait, is that she believes that Nature can be protected without hurting others, therefore he has a will to protect the weak and innocent. She also is very disciplined and knows that she has to fulfil her mission to protect nature, but sometimes, she desires to be a regular girl, which sets her apart from his friends and family.
 
 
 ### History
-At 15, she and Rimururu are playing in the forest when Mamahaha flies in holding her father's sword. Sensing her father was in danger, she apologized to Rimururu and leaves. Upon reaching Hinowa, Nakoruru tells Gaoh that his war is hurting the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
+At fifteen, she and her sister are playing when Mamahaha flies in carrying her dead father's sword. 
+When she reaches Hinowa, Nakoruru tells Gaoh that his war is damaging the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
 
 She continues to fulfil this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
 
@@ -645,8 +642,8 @@ She continues to fulfil this role throughout the series protecting nature and de
 </p>
 
 ### Fighting Style
-Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahaha (in "Shura/Slash") or a wolf named Shikuru (in "Rasetsu/Bust" form and later Rera). To compensate for her short weapon range, players must rely on her speed to punish her opponents' mistakes. She can also recover from her moves a little quicker than other characters, making it easier for her to hit-and-run during fights. To balance her out with the rest of the cast, her attack strength is slightly weaker than most fighters. Her move set usually incorporates slightly longer ranged attacks that project her or her animal companions to her foes so her attack range isn't limited to her sword. She can also reflect projectiles with the move, Kamui Ryusei.
 
+Nakoruru fight with a kodachi and his hawk, Mamahaha. To compensate for her short range, she has to rely on her speed to punish her opponents' mistakes. She can also recover a little quicker than the rest of the cast, making her perfect choice for the players who like the "hit&run" strategy. Her moveset is almost entirely made of quick and light short range attacks and she relies on her animal companions to inflict damage at a long distance.
 
 #### Main Powers
 
@@ -692,7 +689,8 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 ***
 
 ### Personality
-Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys peace and spends his time with his sister. Like other Green Hell residents, he worships the gods as his saviour, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
+
+Tam Tam the brave warrior of his village, who honestly loves and cares about his town and fellow habitats. He follows his father's footsteps and hopes to become someone his father can feel proud of. He is a family man and enjoys peace the most. Like all the residents of his village, she is religious, knowing that if he fails to protect his village, they will make him feel their wrath. Since his mask is also an item from the gods, he will only wear it during times of crisis.
 
 
 ### History
@@ -711,7 +709,7 @@ He is the greatest warrior and hero of his village, Green Hell. Hearing from the
 </p>
 
 ### Fighting Style
-Tam Tam rarely stands at his full height during fights, staying in a crouched position nearly the entire fight. He can use the length of his limbs and scimitar to stop opponents in their tracks with his light attacks being some of the quickest and longest ranged attacks in the game. He can also protect himself by throwing skulls, spitting out anti-air fireballs, and spinning in a split-kick move. His trademark skill is his defensive crouching stance, which can switch between either a low sweeping slash or unique jumping slash. Tam Tam's greatest flaw is slow speed, most apparent to players when he jumps, along with his lengthy animations, as they easily telegraph most of his special moves. Players who play Tam Tam should have a firm grasp of their opponent's moveset and use its flaws to their greatest advantage.
+During the fights, he stays in a crouch position; this is because he can use the length of his limbs and scimitar to stop his opponents if they are in short range. And, to compensate this, he also has some of the quickest and deadly long-range attacks in the game: skulls and fireballs. But, his trademark skill is the low sweeping slash, and also the jumping slash. Although, his greatest flaw is the speed: all his animations are very telegraphed and easy to read, as most of his specials. 
 
 
 #### Main Powers
