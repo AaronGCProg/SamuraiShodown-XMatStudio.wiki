@@ -221,7 +221,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 Contrary to the seriousness of his fighting style, Galford is an optimistic and cheerful person and is the most lighthearted of the franchise's ninja characters. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He also regrets leaving his mother and sisters, aware that he was supposed to help the family's income and protect them as the "man of the house", but knows that he cannot rest until justice has been served.
 
 ### History
-His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfill his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
+His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfil his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
 
 #### Ending Scene:
  Flash to Amakusa's stage with Galford in a pose without his sword.
@@ -372,10 +372,10 @@ Comparable to another ninja in fiction, Hanzo's ninjutsu focuses on the mystical
 
 #### Main Powers
 
-* **Use of Shurikens** - Hanzo is only character in series to use shuriken projectiles.
+* **Use of Shurikens** - Hanzo is the only character in series to use shuriken projectiles.
 * **Pyrotechnical Attacks** - Hanzo uses a variety of fire-based ninja attacks, such as ground fire waves, various applications of normal and flash bombs.
 * **Koppojutsu** - Hanzo can use specific hand-to-hand fighting skills, grabs and acrobatic moves to break the bones of his opponents.
-* **Invisibility** - Hanzo can become invisible at will, in some cases it requires use of flash bomb.
+* **Invisibility** - Hanzo can become invisible at will, in some cases, it requires the use of flash bombs.
 * **Teleportation** - Hanzo can teleport to short distances.
 
 ### Additional Facts
@@ -437,7 +437,7 @@ During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. 
 </p>
 
 ### Fighting Style
-Much of his fighting style revolves around fencing based on power and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado. vertical.
+Much of his fighting style revolves around fencing based on power and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado vertical.
 
 
 #### Main Powers
@@ -449,8 +449,7 @@ Much of his fighting style revolves around fencing based on power and seems to b
 ### Additional Facts
 * Haohmaru is based on Musashi Miyamoto, the classic Samurai.
     Musashi and Kojiro Sasaki were famous rivals.  Both have their homes on
-    Ganryu Isle, a real place, though it's not located where Gairyu Isle is
-    supposed to be.  
+    Ganryu Isle, a real place, though it's not located where Gairyu Isle is supposed to be.  
 
 * His girlfriend's name is Oshizu.
 
@@ -561,7 +560,7 @@ Faithful to his profession, he speaks in a theatrical dialect as if he were in a
 
 
 ### History
-He is a master of the ancient art of kabuki, using his ingenious interpretations and majestic actions to build a "beautiful fighting art". Convinced that people are sad about the current state of Japan, Kyoshiro decides to encourage people with their actions. He decides to go the way, hoping perhaps to find a new kabuki style and use his adventure as the story for his kabuki act. Accomplish this in your final sequence and fight with someone who resembles Sho Hayate to determine who has the most aesthetic and effective fighting style. He continues his travels across the land, determined to spread the wonder of his art throughout the series. Unexpectedly, his partner becomes possessed by a demon. Determined to prove his strength, he kills it and imposes a vengeance against others. After Mizuki was sealed for the second time on the Makai, she speaks with the now liberated Bizuki priestess and restores her faith by making her her new assistant.
+He is a master of the ancient art of kabuki, using his ingenious interpretations and majestic actions to build a "beautiful fighting art". Convinced that people are sad about the current state of Japan, Kyoshiro decides to encourage people with their actions. He decides to go the way, hoping perhaps to find a new kabuki style and use his adventure as the story for his kabuki act. Accomplish this in your final sequence and fight with someone who resembles Sho Hayate to determine who has the most aesthetic and effective fighting style. He continues his travels across the land, determined to spread the wonder of his art throughout the series. Unexpectedly, his partner becomes possessed by a demon. Determined to prove his strength, he kills it and imposes a vengeance against others. After Mizuki was sealed for the second time on the Makai, she speaks with the now liberated Bizuki priestess and restores her faith by making her new assistant.
 
 #### Ending Scene:
  Kyoshiro says, "_Having been trounced, you realize the sublimity of 
@@ -630,7 +629,7 @@ Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, 
 ### History
 At 15, she and Rimururu are playing in the forest when Mamahaha flies in holding her father's sword. Sensing her father was in danger, she apologized to Rimururu and leaves. Upon reaching Hinowa, Nakoruru tells Gaoh that his war is hurting the planet. Gaoh proclaims he will build a new country and will destroy any who would stand in his way. At his defeat, Kamui appears before her, asking Nakoruru to follow her father's footsteps as he was killed. Nakoruru asks what would happen if she declined and is told another maiden would be asked to be the successor. Not wanting Rimururu to be put at risk, Nakoruru accepts to become the new Kamui warrior of Kamui Kotan.
 
-She continues to fulfill this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
+She continues to fulfil this role throughout the series protecting nature and defeating villains often alongside Haohmaru. However, after overthrowing Mizuki Rashojin, she sacrifices herself to restore nature's balance and becomes one with the spirit of Nature.
 
 #### Ending Scene:
  It shows Nakoruru with the hawk on her shoulder..it is panting like 
@@ -693,11 +692,11 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 ***
 
 ### Personality
-Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys the peace and spends the time with his sister. Like other Green Hell residents, he worships the gods as his savior, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
+Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys peace and spends his time with his sister. Like other Green Hell residents, he worships the gods as his saviour, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
 
 
 ### History
-He is the greatest warrior and hero of his village, Green Hell. Hearing from the village elders that their sacred artifact is missing, he takes the responsibility of retrieving their stolen treasure, the mysterious jewel called the "Palenke Stone" (named after Palenque). He retrieves it and returns peace to his village. He also protects his village from Amakusa a second time, but fails to prevent the thievery of the village's second artifact, the "Tangiers Stone". As divine punishment, he is transformed into a chimpanzee, Paku Paku. In this form, he helps his younger sister Cham Cham recover both stones for his village. 
+He is the greatest warrior and hero of his village, Green Hell. Hearing from the village elders that their sacred artefact is missing, he takes the responsibility of retrieving their stolen treasure, the mysterious jewel called the "Palenke Stone" (named after Palenque). He retrieves it and returns peace to his village. He also protects his village from Amakusa a second time, but fails to prevent the thievery of the village's second artefact, the "Tangiers Stone". As divine punishment, he is transformed into a chimpanzee, Paku Paku. In this form, he helps his younger sister Cham Cham recover both stones for his village. 
 
 #### Ending Scene:
  Tam Tam says, "_The Pherenx stone!  At last I have recovered it._" _I am
@@ -765,7 +764,7 @@ He is the embodiment of a Japanese gentleman of the 1700s. As an archaic show of
 
 
 ### History
-Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status, but continues to fight for her as a show of love for her. He hears the news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
+Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status but continues to fight for her as a show of love for her. He hears the news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
 
 #### Ending Scene:
  Ukyo looks at the screen with a big grin on his face.  He 'says', "!"
@@ -895,7 +894,7 @@ A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game a
 ***
 
 ### Personality
-He's a mad and vengeful spirit, resurrected by Ambrosia as a being of destruction to put up a new world order. Once he is relieved of the dark god's possession, he reverts to his living persona as a kind and merciful soul of righteous constitution. He is a narcissist by nature, which is what originally lured him to Ambrosia's temptations.
+He's a mad and vengeful spirit, resurrected by Ambrosia as a being of destruction to put up a new world order. Once he is relieved of the dark god's possession, he reverts to his living persona as a kind and merciful soul of a righteous constitution. He is a narcissist by nature, which is what originally lured him to Ambrosia's temptations.
 
 
 ### History
@@ -942,21 +941,21 @@ was nowhere to be found.
 
 ### Difficulty
 
-The difficulties of this game in the Arcade mode range from 0 (The simplest mode) to 8 (The most difficult mode) and the default game is usually in difficulty 4 (The most standard mode). In the Arcade version you can not choose the difficulty from within the game. In the version for the Neo Geo AES (Home) there are four difficulties among which you can choose after starting the game: Easy, Normal, Hard, MVS.
+The difficulties of this game in the Arcade mode range from 0 (The simplest mode) to 8 (The most difficult mode) and the default game is usually in difficulty 4 (The most standard mode). In the Arcade version, you can not choose the difficulty from within the game. In the version for the Neo Geo AES (Home) there are four difficulties among which you can choose after starting the game: Easy, Normal, Hard, MVS.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Difficulty/homeDifficulty.png">
 </p>
 
-The game is not easy. SNK is pretty much infamous for its difficult CPU opponents and Samurai Shodown is a perfect representation of this. The computer never lets up on you, even on the lower difficulty levels. It also learns your patterns if you take to repeating battle maneuvers, so staying unpredictable is an absolute must.
+The game is not easy. SNK is pretty much infamous for its difficult CPU opponents and Samurai Shodown is a perfect representation of this. The computer never lets up on you, even on the lower difficulty levels. It also learns your patterns if you take to repeating battle manoeuvres, so staying unpredictable is an absolute must.
 
-The computer is very smart, even on lower settings. The only difference is that they won't attack as much on higher levels. The computer uses a wait-for-opportunities-and-attack strategy. The computer will attack a few times to test your ability in the beginning of the round. For example, if you keep firing out fireballs, after a few blocks he will jump. The computer is also aware of time.  If it is winning, it will stall; if it is losing, it will attack very aggressively.
+The computer is very smart, even on lower settings. The only difference is that they won't attack as much on higher levels. The computer uses a wait-for-opportunities-and-attack strategy. The computer will attack a few times to test your ability at the beginning of the round. For example, if you keep firing out fireballs, after a few blocks he will jump. The computer is also aware of time.  If it is winning, it will stall; if it is losing, it will attack very aggressively.
 
 As you progress the campaign of your character the difficulty increases, being increasingly difficult than the previous to the point of reaching the [final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will be the most difficult of all.
 
 ### Story Progression
 
-The game has predefined routes for each character to give you the feeling that it is random, you can really afford not to follow an order as the opponent is not relevant. When winning the battle, the winner will dedicate a phrase to the loser, or to himself. The only relevant opponent in all the campaigns is [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will coincide as the final boss and after beating him we will unlock the "ending" of the character that we are leading, where we can learn a little more about the characters. Nevertheless the endings are very short scenes (Described in the card of each character.)
+The game has predefined routes for each character to give you the feeling that it is random, you can really afford not to follow an order as the opponent is not relevant. When winning the battle, the winner will dedicate a phrase to the loser, or to himself. The only relevant opponent in all the campaigns is [Amakusa](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will coincide as the final boss and after beating him we will unlock the "ending" of the character that we are leading, where we can learn a little more about the characters. Nevertheless, the endings are very short scenes (Described in the card of each character.)
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/audioWiki_captures/Ending1.png">
@@ -966,20 +965,20 @@ The game has predefined routes for each character to give you the feeling that i
 
 ## Stages
 
-The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stage's imaginary can be influenced by character's alignment in the storyline, nationality, and fighting style. 
+The Stage is the place where a match takes places in Samurai Shodown. Each character has his stage, featuring scenography and music according to the image he represents in the game itself. Stages are imaginary can be influenced by the character's alignment in the storyline, nationality, and fighting style. 
 
-In the story mode we will always fight on the current opponent's stage, and in the player Vs player mode we will always go randomly to the main scenario of one of the two characters chosen by the players. The scenarios that we can find in Samurai Shodown are:
+In the story mode we will always fight on the current opponent's stage, and in the player Vs player mode, we will always go randomly to the main scenario of one of the two characters chosen by the players. The scenarios that we can find in Samurai Shodown are:
 
 <br>
 
 ***
 ### Gairyu Isle (Day Version)
 
-This place serves as stage for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru).
+This place serves as stage for [Haohmaru](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#6-haohmaru).
 
 #### Description
 
-The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea there are two small islands with vegetation. In the distance can be see several mountains, where Mount Fuji stands out among them, with a radiant sun and blue sky.
+The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea, there are two small islands with vegetation. In the distance can be seen several mountains, where Mount Fuji stands out among them, with a radiant sun and blue sky.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuHaohmaru.gif">
@@ -1013,7 +1012,7 @@ This place serves as stage for [Tam Tam](https://github.com/AaronGCProg/SamuraiS
 
 #### Description
 
-At the floor it can be seen green grass, and in the center of the battlefield there is a yellow carpet with a black lines and figures that forms a symbol from Tam Tam's tribe. On each side of the stage there is a pair of three-faced totems which **are interactive and can be destroyed with Slash attacks**. At the back of the stage there is a lake with two jumping fish, which is filled by three waterfalls. Between the waterfall there are four smiling stone statues and each one has different design.
+At the floor, it can be seen green grass, and in the centre of the battlefield, there is a yellow carpet with black lines and figures that creates a symbol from Tam Tam's tribe. On each side of the stage there is a pair of three-faced totems which **are interactive and can be destroyed with Slash attacks**. At the back of the stage there is a lake with two jumping fish, which is filled by three waterfalls. Between the waterfall, there are four smiling stone statues and each one has a different design.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/greenhellTamtam.gif">
@@ -1037,7 +1036,7 @@ This place serves as stage for [Nakoruru](https://github.com/AaronGCProg/Samurai
 
 #### Description
 
-At the center of the stage there is a cottage, in whose entrance there are two villagers watching the fight. In both sides of the cottage there are mounds of lumber. A piece of white cloth can be see at the left of the entrance. A big number of animals of different species are watching the match as well; they include: wolves, chicken, bear, dog and a lot more to remark the Nakoruru passion for the nature.
+At the centre of the stage there is a cottage, in whose entrance there are two villagers watching the fight. In both sides of the cottage, there are mounds of lumber. A piece of white cloth can be seen at the left of the entrance. A big number of animals of different species are watching the match as well; they include wolves, chicken, bear, dog and a lot more to remark the Nakoruru passion for nature.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/hokkaidoNakoruru.gif">
@@ -1054,9 +1053,9 @@ This place serves as stage for [Jubei](https://github.com/AaronGCProg/SamuraiSho
 
 #### Description
 
-Each time when a round is about to begin some dry leaves appear being carried through the air, like the classic old samurai movies when two swordsmen are about to have a duel.
+Each time when a round is about to begin some dry leaves appears being carried through the air, like the classic old samurai movies when two swordsmen are about to have a duel.
 
-In the middle of a bamboo forest, the floor is fully covered by dry bamboo leaves, and it can be seen a line where there are few leaves, which marks a path. In the near front there are **interactive bamboos which can be cut with Slash attacks**. At the back there is a Japanese hut; on the right side of the entrance there are a wooden bucket and broom.
+In the middle of a bamboo forest, the floor is fully covered by dry bamboo leaves, and it can be seen as a line where there are few leaves, which marks a path. In the near front, there are **interactive bamboos which can be cut with Slash attacks**. At the back there is a Japanese hut; on the right side of the entrance, there are a wooden bucket and broom.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/kochiJubei.gif">
@@ -1077,7 +1076,7 @@ This place serves as stage for [Gen'an](https://github.com/AaronGCProg/SamuraiSh
 
 #### Description
 
-Inside a green cave, on the top there are many stalactites of which the water drips and form small puddles on the floor. There can appreciate **four lighted bonfires which can be destroyed with Slash attack** getting the fire out and leaving smoke from the ashes. At the bottom in the center of the stage there is a kind of shrine full of human skulls, accompanied with candles.
+Inside a green cave, on the top, there are many stalactites of which the water drips and form small puddles on the floor. There can appreciate **four lighted bonfires which can be destroyed with Slash attack** getting the fire out and leaving smoke from the ashes. At the bottom in the centre of the stage there is a kind of shrine full of human skulls, accompanied with candles.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
@@ -1098,7 +1097,7 @@ This place serves as stage for [Galford](https://github.com/AaronGCProg/SamuraiS
 
 #### Description
 
-Eighteenth century version of Port of San Francisco during the sunset, the dock is made of wooden boards, and on it are located **three barrels which are interactive; with Slash attacks the characters can cut the barrels**, in doing so there are red apples inside the barrels and with the detail that many are cut off because the Slash attack. On the shores of the dock is a group of spectators watching the fight: between sailors, ladies, kids, and animals.
+Eighteenth-century version of Port of San Francisco during the sunset, the dock is made of wooden boards, and on it are located **three barrels which are interactive; with Slash attacks the characters can cut the barrels**, in doing so there are red apples inside the barrels and with the detail that many are cut off because the Slash attack. On the shores of the dock is a group of spectators watching the fight: between sailors, ladies, kids, and animals.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/sanfranciscoGalford.gif">
@@ -1119,7 +1118,7 @@ This place serves as stage for [Wan Fu](https://github.com/AaronGCProg/SamuraiSh
 
 #### Description
 
-The setting of this stage is inside a Chinese palace of the Dynasties era open to the outside, where a strong storm strikes the town in the distance. In the center of the battlefield there is a red carpet with the design of a Buddhist monk. In the middle distance there is a big jade vessel with a small gorilla statue at the top, surrounded by two jade-made boxes, decorated with Chinese seals and candles on the top. On each side of the stage there are two big gold statues of Chinese demons of war, surrounded by small fences. At the top of the stage there is a ceiling made of red tables with a sign of Chinese ideograms.
+The setting of this stage is inside a Chinese palace of the Dynasties era open to the outside, where a strong storm strikes the town in the distance. In the centre of the battlefield, there is a red carpet with the design of a Buddhist monk. In the middle distance, there is a big jade vessel with a small gorilla statue at the top, surrounded by two jade-made boxes, decorated with Chinese seals and candles on the top. On each side of the stage there are two big gold statues of Chinese demons of war, surrounded by small fences. At the top of the stage there is a ceiling made of red tables with a sign of Chinese ideograms.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/seianWanfu.gif">
@@ -1136,9 +1135,9 @@ This place serves as stage for [Earthquake](https://github.com/AaronGCProg/Samur
 
 #### Description
 
-The background of this place is amoung the mountains, which closely resembles a Grand Canyon. The soil is dry and cracked, with few desert plants, dry branches, and a trunk. Two tumbleweeds appear rolling through the stage from right to left.
+The background of this place is among the mountains, which closely resembles a Grand Canyon. The soil is dry and cracked, with few desert plants, dry branches, and a trunk. Two tumbleweeds appear rolling through the stage from right to left.
 
-Erroneously the game mentions Texas as an United States of America location, but based on history and the year of the events of the first Samurai Shodown game, which are developed at 1789, Texas was part of Mexico at the time. Therefore, the correct nationality of Earthquake should be Mexican.
+Erroneously the game mentions Texas as a United States of America location but based on history and the year of the events of the first Samurai Shodown game, which are developed at 1789, Texas was part of Mexico at the time. Therefore, the correct nationality of Earthquake should be Mexican.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
@@ -1154,7 +1153,7 @@ Erroneously the game mentions Texas as an United States of America location, but
 This place serves as stage for [Kyoshiro](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#8-kyoshiro-senryo).
 
 #### Description
-Inside a Kabuki Theater, which recreates many aspects from classic Kabuki scenography. At the middle distance there are six musicians which are responsible for playing songs during the performance. In the left and right ends there are Sakura trees props wrapped by Shide, and a Kuroko is hiding in each tree, watching the match. In an upper platform further back there are more musicians, holding fans and banners with kanjis. The yokoita or atoza is located in the deepest part of the stage, where the kagamiita shows a traditional painting of a blue tiger.
+Inside a Kabuki Theater, which recreates many aspects from classic Kabuki scenography. At the middle distance, there are six musicians which are responsible for playing songs during the performance. In the left and right ends there are Sakura trees props wrapped by Shide, and a Kuroko is hiding in each tree, watching the match. In an upper platform further back there are more musicians, holding fans and banners with kanjis. The yokoita or atoza is located in the deepest part of the stage, where the kagamiita shows a traditional painting of a blue tiger.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/tokyoKyoshiro.gif">
@@ -1171,7 +1170,7 @@ This place serves as stage for [Charlotte](https://github.com/AaronGCProg/Samura
 
 #### Description
 
-Inside an elegant palace hall, the floor is reflective marble black and white, with a pink carpet in the center of the hall with yellow embroidery on the edge; on the carpet **there are two gold candlesticks with four burning candles respectively, and each candlestick is destructible during a battle with a Slash attack. A pair of gold ceiling chandeliers adorned with jewelry and burning candles are located in the heights; these also are destructible**. On each side of the hall it can be seen a window decorated with pink room curtains. In the middle front on each side of the hall there are two marble statues of angels on pedestals. In the back of the room there is a big painting on the wall depicting an armed warrior on horseback subjecting an enemy.
+Inside an elegant palace hall, the floor is reflective marble black and white, with a pink carpet in the centre of the hall with yellow embroidery on the edge; on the carpet **there are two gold candlesticks with four burning candles respectively, and each candlestick is destructible during a battle with a Slash attack. A pair of gold ceiling chandeliers adorned with jewellery and burning candles are located in the heights; these also are destructible**. On each side of the hall, it can be seen a window decorated with pink room curtains. In the middle front on each side of the hall, there are two marble statues of angels on pedestals. In the back of the room, there is a big painting on the wall depicting an armed warrior on horseback subjecting an enemy.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/versaillesCharlotte.gif">
@@ -1193,7 +1192,7 @@ This place serves as stage for [Hanzo](https://github.com/AaronGCProg/SamuraiSho
 
 #### Description
 
-At the site it can be seen two roads, one horizontal in the front, and another upright in the right side which lost in the distance. With some lawn, there are old wooden fences and one old tree trunk on which is posing a crow. More crows are posing on a small stone pillar and a Buddhist statue. Also it can be seen a piece of flag at the middle distance. Far in the background, there are shadow silhouettes of an old construction and another tree trunk. In the near front it can be seen three rice plants moving with the air. The sky is red with animations that gives waves effect, and at the left side the sky can be seen with orange and red tones. At the beginning of each round, some dry leaves appear flying with the air.
+At the site, it can be seen two roads, one horizontal in the front, and another upright in the right side which lost in the distance. With some lawn, there are old wooden fences and one old tree trunk on which is posing a crow. More crows are posing on a small stone pillar and a Buddhist statue. Also, it can be seen as a piece of the flag at the middle distance. Far in the background, there are shadow silhouettes of an old construction and another tree trunk. In the near front, it can be seen three rice plants moving with the air. The sky is red with animations that gives waves effect, and at the left side, the sky can be seen with orange and red tones. At the beginning of each round, some dry leaves appear flying with the air.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/yamagataHanzo.gif">
@@ -1210,9 +1209,9 @@ This place serves as stage for the [final Boss, Amakusa](https://github.com/Aaro
 
 #### Description
 
-This stage is divided in two forms: before and after defeat Amakusa one round. The final battle takes place inside a courtyard. In the center of the floor there is a red symbol, presumably painted with blood. Also, there is big stone with numerous engraved symbols and protected by many Shide. On both sides of the stone there are candles, and other small stones are placed through the courtyard. Behind the wall of the courtyard can be seen several buildings, highlighting the Shimabara Castle.
+This stage is divided into two forms: before and after defeat Amakusa one round. The final battle takes place inside a courtyard. In the centre of the floor, there is a red symbol, presumably painted with blood. Also, there is a big stone with numerous engraved symbols and protected by many Shide. On both sides of the stone, there are candles, and other small stones are placed through the courtyard. Behind the wall of the courtyard can be seen in several buildings, highlighting the Shimabara Castle.
 
-If the player succeeds in beat Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance as Amakusa unleash his powers. The buildings in the background have collapsed while are wrapped in purple flames, the sky shows waves that change color, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.
+If the player succeeds in beat Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance as Amakusa unleash his powers. The buildings in the background have collapsed while being wrapped in purple flames, the sky shows waves that change colour, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa1.gif">
@@ -1251,7 +1250,7 @@ Second round.
 
 ## Referees
 
-In all scenarios there are certain components that are always present, such as coins, food, bombs which is responsible for distributing them during the battle the The Edo Express Delivery Man, or the Kuroko, who marks each step during combat, beginning, end and others with two flags.
+In all scenarios there are certain components that are always present, such as coins, food, bombs which is responsible for distributing them during the battle The Edo Express Delivery Man, or the Kuroko, who marks each step during combat, beginning, end and others with two flags.
 ***
 ### Kuroko
 
@@ -1259,9 +1258,9 @@ In all scenarios there are certain components that are always present, such as c
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/onTheStage_Gif/kuroko.gif">
 <p align="center">
 
-Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown because his other brothers were held hostage. He is the Referee in all the matches.
+Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown because his other brothers were held, hostage. He is the Referee in all the matches.
 
-During duels, keep a red flag next to the player and a white flag next to the opponent, and if the position of the fighters changes, so will the flags, always pointing each to their corresponding. Each time one of the two fighters hits an attack on their opponent, he will raise the corresponding flag marking a point in favor of the aggressor. It will always move around the back of the stage, staying approximately in the center relative to the two fighters. Always mark the beginning of the duel, and the end pointing with both arms on the side of the winner.
+During duels, keep a red flag next to the player and a white flag next to the opponent, and if the position of the fighters changes, so will the flags, always pointing each to their corresponding. Each time one of the two fighters hits an attack on their opponent, he will raise the corresponding flag marking a point in favor of the aggressor. It will always move around the back of the stage, staying approximately in the centre relative to the two fighters. Always mark the beginning of the duel, and the end pointing with both arms on the side of the winner.
 ***
 
 <br>
@@ -1269,10 +1268,10 @@ During duels, keep a red flag next to the player and a white flag next to the op
 ***
 ### The Edo Express Delivery Man
 
-During duels at random intervals we can observe a character crossing the background from right to left, or from left to right, throwing objects from time to time that can influence combat. Its objective is to alter the strategy, change the combat situation and promote aggression and improvisation to obtain the rewards or avoid the threats launched by this man.
+During duels at random intervals, we can observe a character crossing the background from right to left, or from left to right, throwing objects from time to time that can influence combat. Its objective is to alter the strategy, change the combat situation and promote aggression and improvisation to obtain the rewards or avoid the threats launched by this man.
 
 #### Coins
-The option that least influences the combat itself are the coins, since it simply adds points to the final score.
+The option that least influences the combat itself are the coins since it simply adds points to the final score.
 
 #### Food
 This object can be of great help in critical situations, since consuming it will cure a small portion of life that may help you survive a blow more.
@@ -1288,11 +1287,11 @@ From time to time he will throw the only offensive object, which if it hits one 
 
 ## Characters Hitboxes & Framerate
 
-Next we have the movements of the characters with their hitbox in each one. It is necessary to specify that some of the movements there is only attack hitbox during some frames in the same position. If the attack hitbox is changing instead of an image you can see a gif format with the interpretation of the situation.
+Next, we have the movements of the characters with their hitbox in each one. It is necessary to specify that some of the movements there is only one attack hitbox during some frames in the same position. If the attack hitbox is changing instead of an image you can see a gif format with the interpretation of the situation.
 
-In addition, there are movements that although technically are different exactly the same animation is used, reason why it could seem that there are repeated images.
+In addition, there are movements that although technically are different exactly the same animation is used, the reason why it could seem that there are repeated images.
 
-Also in each movement we can see how many frames lasts, divided into three parts:
+Also in each movement, we can see how many frames lasts, divided into three parts:
 
 * **D:** Delay, the frames that the attack takes to be effective. In other words, the frames between the frame you declared the attack and the frame in which the hitbox starts to be effective.
 * **T:** Total, the total frames of the attack. This number can vary depending on the Stiffness.
