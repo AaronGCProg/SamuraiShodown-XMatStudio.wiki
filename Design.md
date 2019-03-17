@@ -758,15 +758,15 @@ During the fights, he stays in a crouch position; this is because he can use the
 ***
 
 ### Personality
-He is the embodiment of a Japanese gentleman of the 1700s. As an archaic show of romanticism, he often composes haiku to best describe his thoughts during and after fights to avoid sounding brash. His poetry, however, is often omitted in most of the English translations.
+He is a typicall Japanese gentleman of the 1700s. As a show of romanticism, he often composes haiku to describe his thoughts during and after fights to avoid sounding cheeky. His poetry, however, is sometimes omitted in most of the English translations.
 
 
 ### History
-Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status but continues to fight for her as a show of love for her. He hears the news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
+Ukyo is an expert iaijutsu swordsman with scars in his body due to tuberculosis. Despite having several women chasing him for his affections, he only have eyes for his beloved, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status but continues to fight for her as a show of love for her. He hears the news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
 
 #### Ending Scene:
- Ukyo looks at the screen with a big grin on his face.  He 'says', "!"
-  The women that have been following him everywhere enter stage left.  They
+  Ukyo looks at the screen with a big grimace on his face.  He 'says', "!"
+  The women that has been following him everywhere enters stage left.  They
   call out, "_Sir Ukyo!  What a hunk!_"  He turns away and walks to the right 
   side where a woman in a red kimono is staring at him (it's his girlfriend 
   Kei Odagiri).  She says, "_What?  What are you doing here?_"  Ukyo turns to
