@@ -108,7 +108,7 @@ There are other games which look like Samurai Shodown but without the use of wea
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/13_streetFighterII_SG.png?raw=true" width="540" height="360">
 </p>
 
-[Eternal Champions](https://en.wikipedia.org/wiki/Eternal_Champions) (1993) is a fighting game known for it is history depth, a new method for executing special moves, finishing moves called overkills and training levels where players have to defend themselves from traps. 
+[Eternal Champions](https://en.wikipedia.org/wiki/Eternal_Champions) (1993) is a fighting game known for it is history depth, a new method for executing special moves, finishing moves named overkills and training levels where players have to survive to the traps. 
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/14_eternalChampions_SG.jpg?raw=true" width="540" height="360">
