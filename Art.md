@@ -204,6 +204,10 @@ All sprites of **Tam Tam** - [Main Spritesheet 1](https://github.com/AaronGCProg
 
 All sprites of **Ukyo** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/ukyoTrachibana.png)
 
+All sprites of **Earthquake** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Earthquake.png)
+
+All sprites of **Charlotte** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/charlotte_spritesheet_1.png) - [Auxiliar Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/spritesheet_charlotte_2.png)
+
 <br>
 
 ### Endings
