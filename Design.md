@@ -976,7 +976,7 @@ This place serves as stage for [Haohmaru](https://github.com/AaronGCProg/Samurai
 
 #### Description
 
-The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea, there are two small islands with vegetation. In the distance can be seen several mountains, where Mount Fuji stands out among them, with a radiant sun and blue sky.
+This stage is located alongside the sea, in rocky ground. The sea waves break when they hit the rocks, wich gives a very serious and traditional feeling. On the right side of the stage, we can see a series of crags with vegetation on the top. At the sea, they are various islands in hte distance, as well al Mount Fuji, which reinforces the traditional and serious aura. All of this presented with a clear blue sky and a radiant sun.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuHaohmaru.gif">
@@ -993,7 +993,7 @@ This place serves as stage for [Ukyo](https://github.com/AaronGCProg/SamuraiShod
 
 #### Description
 
-The battle takes place seaside, where the fighters are on a rocky ground. The sea has waves which break when hitting the rocks. On the right side of the stage there is a series of crags, two of them with vegetation and shrubs on the top. At sea there are two small islands with vegetation. In the distance can be see several mountains, where Mount Fuji stands out among them. The brightness of the moon is reflected in the sea. Additionally, fireworks appear in the sky during the match.
+The same as Haohmaru’s, but with a few differences: first of all, this is set at night, more according with Ukyo’s more serious and shy personality. There are also no waves, due to how calm is the see at night, reflecting Ukyo’s playstyle. In addition, Fireworks appear in the sky during the match. 
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/gairyuUkyo.gif">
@@ -1053,7 +1053,7 @@ This place serves as stage for [Jubei](https://github.com/AaronGCProg/SamuraiSho
 
 Each time when a round is about to begin some dry leaves appears being carried through the air, like the classic old samurai movies when two swordsmen are about to have a duel.
 
-In the middle of a bamboo forest, the floor is fully covered by dry bamboo leaves, and it can be seen as a line where there are few leaves, which marks a path. In the near front, there are **interactive bamboos which can be cut with Slash attacks**. At the back there is a Japanese hut; on the right side of the entrance, there are a wooden bucket and broom.
+In the middle of a bamboo forest, the ground is covered by bamboo leaves, and can be seen as a line where there are few leaves, where you can see a path. On the front, there are interactive bamboos that can be cut with sharp attacks. In the back there is a Japanese hut, marking Jubei's Japanese character, as well as reaffirming his experience and calm.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/kochiJubei.gif">
