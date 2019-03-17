@@ -180,9 +180,9 @@ In the concept of Wan Fu we can observe a great man, unlike Earthquake more musc
 
 # Sprites
 
-## Characters
+### Characters
 
-> ATTENTION: Some of these spritesheets have been provided by other development groups that are doing a project of Samurai Shodown on Github, returning the favor with other material that would also facilitate their documentation.
+> ATTENTION: Some of these character spritesheets have been provided by other development groups that are doing a project of Samurai Shodown on Github, returning the favor with other material that would also facilitate their documentation.
 
 All sprites of **Haohmaru** - [Main Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/spritesHaohmaru.png) - [Auxiliar Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Sprites%20Haohmaru2.png)
 
@@ -206,7 +206,7 @@ All sprites of **Ukyo** - [Main Spritesheet 1](https://github.com/AaronGCProg/Sa
 
 <br>
 
-## Endings
+### Endings
 
 All sprites of Charlotte Ending - [Main Charlotte Ending](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/SpriteSheet-Charlotte.png)
 
@@ -222,23 +222,23 @@ All sprites of Tam Tam/Nakoruru/Genan/Wan Fu - [Main TAM/NAK/GEN/WAN Ending](htt
 
 <br>
 
-## Destroyable Items
+### Destroyable Items
 
 All destroyable items from stages - [Destroyable Items Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/stages/props/StageProps.png)
 
 <br>
 
-## Referee
+### Referee
 
 All sprites of Referee - [Main Referee Spritesheets](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/Sprite-sheet-referee.png)
 
 <br>
 
-## User Interface 
+### User Interface 
 
 All sprites of User Interface - [Main UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/User%20Interface%20Spritesheet.png)
 
-
+<br><br>
 
 # Level Art Analysis
 
