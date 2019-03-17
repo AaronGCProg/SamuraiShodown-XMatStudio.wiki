@@ -97,10 +97,10 @@ With this simple story, we will enter a world full of violence and honour, where
 ***
 
 ### Personality
-She is a proud woman, perceived as being something manly for those of her home country since she speaks in the same way as a soldier. Although she is harsh and boastful during the fighting, Charlotte is a gentle and generous nomad traveller who loves her countrymen faithfully. Generally avoids the feminine suits, although it will dress with these if the occasion requires it.
+She is a prideful woman, perceived as being something manly for those of her country's patriots since she speaks in the same way as any warrior. Although she is harsh and boastful during the fight, Charlotte is a gentle and generous traveller who loves her equals faithfully. Generally avoids the feminine suits, although it will dress with these if it is required.
 
 ### History
-She is an underage French nobleman who prefers the company of commoners. While travelling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up travelling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
+She is an underage French nobleman who prefers the company of plebs. While travelling through France, she learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up travelling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her original country. Then she returns home to participate in the French Revolution.
 
 #### Ending Scene:
  Charlotte stands in front of the rock.  "_Far East tour... what a let_
@@ -114,7 +114,7 @@ She is an underage French nobleman who prefers the company of commoners. While t
 </p>
 
 ### Fighting Style
-Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which travelled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargeable projectile.
+Common with most fencers, most of her slashing attacks revolve around stabbing from a long distance, avoiding contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle shape when completely done. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which travelled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargeable projectile.
 
 #### Main Powers
 
@@ -124,7 +124,7 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 * **Energy Attacks** - Charlotte can put energy in her blade.
 
 ### Additional Facts
-* Charlotte clearly uses a weapon without a blade.  According to many sources, weapons like the foil and the epee were only made way after the time frame of Samurai Shodown.
+* Charlotte clearly uses a weapon without a blade.  According to many sources, weapons like the foil and the epee were only made way after the time in which Samurai Shodown is set.
 
 ***
 
@@ -177,7 +177,7 @@ He is a Texan who had trained under the same teacher as ex-sailor Galford, Ayame
 <p align="center">
 
 ### Fighting Style
-One of Earthquake's earliest advantages over several fighters was the incredible reach of his kusarigama, reaching fighters from nearly the other side of the field without too much trouble. His main move was to spin rapidly and travel across the screen. His attacks are powerful but slow and his height makes him an easy target if he missed. His moves were also limited, making it sometimes difficult to catch quick characters. In Samurai Shodown II, he gained more ninjutsu techniques to better compensate for his weaknesses such as teleporting, fire breathing, and illusions. He also cannot be tossed into the air like other characters; if the throw command is used against him, a unique attack animation is substituted instead. If needed, he can also fight opponents with his farts and burps.
+One of Earthquake's earliest advantages over several fighters was the incredible reach of his kusarigama, reaching fighters from nearly the other side of the stage without too much trouble. His main move is to spin rapidly and travel across the screen. His attacks are powerful but slow and his height makes him an easy target if he misses. His moves are also limited, making it sometimes difficult to catch quick characters. In Samurai Shodown II, he gained more ninjutsu techniques to better compensate for his weaknesses such as teleporting, fire breathing, and illusions. He also cannot be tossed into the air like other characters; if the throw command is used against him, a unique attack animation is substituted instead. If needed, he can also fight opponents with his farts and burps.
 
 #### Main Powers
 
@@ -186,7 +186,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 * **Teleport** - Earthquake can teleport short distances above his opponent.
 
 ### Additional Facts
-* Earthquake may possibly be a reference to Mr. Pogo, a wrestler mostly prominent in the '90s. Mr. Pogo was overweight and noted for his cruelty, carrying a kusarigama into the ring and breathing fire on his opponents. In addition, Mr. Pogo wore a jagged blue facepaint pattern, was considered a greedy mercantile wrestler who would only follow the money, and first got his claim to fame wrestling as a villainous ninja in Texas wrestling shows.
+* Earthquake is most likely a reference to Mr. Pogo, a wrestler of the 90's. Mr. Pogo was overweight and noted for his cruelty, carrying a kusarigama into the ring and breathing fire on his opponents. In addition, Mr. Pogo wore a jagged blue facepaint pattern, was considered a greedy mercantile wrestler whose only motivation was money, and first got his claim to fame wrestling as a villainous ninja in Texas wrestling shows.
 
 ***
 
@@ -218,7 +218,7 @@ One of Earthquake's earliest advantages over several fighters was the incredible
 ***
 
 ### Personality
-Contrary to the seriousness of his fighting style, Galford is an optimistic and cheerful person and is the most lighthearted of the franchise's ninja characters. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He also regrets leaving his mother and sisters, aware that he was supposed to help the family's income and protect them as the "man of the house", but knows that he cannot rest until justice has been served.
+Contrary to the seriousness of his fighting and clothing style, Galford is a happy and joyful guy and he is, probably, the most laid back of all the characters of the franchise. He exhibits good sportsmanship, though there are times when he won't hesitate to take someone's life for the greater good. He is a family man, and he struggles with the toughts of leaving behind his family every day, he knows he must be helping them, but something inside him does not allow him to go back, not until justice is served.
 
 ### History
 His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfil his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
@@ -238,7 +238,7 @@ His father was a friendly and fair sheriff. An iron hand against evil and injust
 </p>
 
 ### Fighting Style
-When first introduced, he and Hanzo nearly mirrored each other in several aspects such as confusing foes with teleportation, illusions, and surprise piledriving. His main deviation from Hanzo is the addition of his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As the series progresses, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the creators, differentiates from Hanzo's fire as it only flies horizontally straight rather than travelling along the ground in a slinky-like motion. In the later games, this projectile is changed to a quick execute but long recovery move and Hanzo's to be the opposite.
+He is clearly the mirror of Hanzo, both in design and fighting style: meanwhile Hanzo has more deadly and serious attacks, Galford is more "colorful" and gorgeous; in addition, he also has his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As more games of the Franchise are released, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the developers, differentiates from Hanzo's fire as it only flies horizontally straight rather than travelling along the ground in a slinky-like motion. In the later games, this projectile is changed to a quick execute but long recovery move and Hanzo is the opposite.
 
 #### Main Powers
 
@@ -248,8 +248,8 @@ When first introduced, he and Hanzo nearly mirrored each other in several aspect
 * **Bushin** - With Poppy, Galford can create a mirror image of himself and attack his opponent from both sides.
 
 ### Additional Facts
-* Nakoruru and Galford are the first fighting game characters who fight alongside their pets in battle.
-* When he first came to Japan, his primary objective was to separate the facts and myths about ninja. He also wanted to try eating octopus.
+* Nakoruru and Galford are the first fighting game characters who fight alongside their pets in battle, and surprisingly, they are in love.
+* His primary objective was to separate the facts and myths about ninja. He also wanted to try eating octopus.
 
 ***
 
@@ -348,7 +348,7 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 ***
 
 ### Personality
-Hanzo is a serious and condescending man. He is often seen laughing at his enemies in a superior manner. He wants to fight worthy opponents and knows that his fate is to die in battle.
+Hanzo is a serious and egocentric man. He is often seen laughing at his enemies since he feels superior to them. He wants to fight powerful opponents worth of his might and his dream is to die in battle.
 
 ### History
 He is the most powerful of the Iga ninja, employed under the Tokugawa Shogunate. Leading his ninja gang, he specializes in assassination attacks against his enemies. Discover your son, Shinzo, exhibiting mysterious attitudes due to the possession of Amakusa. He fights to save his son, but only manages to recover Shinzo's body. Eventually, Hanzo learns that Shinzo's soul is still in the demonic world so he goes with his wife and his second son, Kanzo, to retrieve it.
@@ -412,7 +412,7 @@ Comparable to another ninja in fiction, Hanzo's ninjutsu focuses on the mystical
 ***
 
 ### Personality
-Confident in his abilities, Haohmaru enjoys the thrill of fighting against strong opponents. Seeking enlightenment with each encounter, he travels constantly to improve himself. As you get older, you feel less inclined and try to avoid it if possible. Outside the battle, Haohmaru is a man, but easy to deal with, caring only for the good and the food.
+As every experienced samurai, Haohmaru is very confident in his sword skill and enjoys the emotion of a good fight aganist a worthy opponent. Seeking enlightenment with each encounter, he travels constantly to improve himself. As he gets older, he feels less like avoiding it if possible. Outside the battlefield, Haohmaru is a very simple man, he only cares about the food and the good, plus he is very easy going.
 
 ### History
 At the age of fifteen, he challenged Jubei Yagyu to a duel but lost due to his lack of experience. Jubei, amused by the young man's bravado, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a fellow student and another orphan like him.
