@@ -236,7 +236,7 @@ All sprites of Referee - [Main Referee Spritesheets](https://github.com/AaronGCP
 
 ### Stages 
 
-All Stages Animations - [All Stages Content](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages)
+Folder with All Stages Animations - [All Stages Content](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages)
 
 <br>
 
