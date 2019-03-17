@@ -65,7 +65,7 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 <br>
 
-1. [Home Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
+1. [Home](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
     1.1 [Game Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#samurai-shodown) <br>
     1.2 [Team Members](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
 
@@ -88,7 +88,7 @@ It features 12 playable characters and has two different fight modes: Player vs 
    4.1 [WorkFlow](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#game-workflow) <br>
    4.2 [UI Navigation Map](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-Navigation-Map) <br>
    4.3 [HUD](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#hud) <br>
-   4.4 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#spritesheet) <br>
+   4.4 [UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/UI#UI-spritesheet) <br>
 
 
 
@@ -98,9 +98,9 @@ It features 12 playable characters and has two different fight modes: Player vs 
 
 
 6. [Art](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Art) <br>
-   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Audio#ost) <br>
+   6.1 [Mood Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#Mood-analysis) <br>
    6.2 [Sprites](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#sprites) <br>
-   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
+   6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#Level-Art-Analysis) <br>
 
 7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
 <br><br>
