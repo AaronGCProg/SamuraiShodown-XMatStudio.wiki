@@ -945,9 +945,11 @@ The difficulties of this game in the Arcade mode range from 0 (The simplest mode
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Difficulty/homeDifficulty.png">
 </p>
 
-The game is not easy. SNK is pretty much infamous for its difficult CPU opponents and Samurai Shodown is a perfect representation of this. The computer never lets up on you, even on the lower difficulty levels. It also learns your patterns if you take to repeating battle manoeuvres, so staying unpredictable is an absolute must.
 
-The computer is very smart, even on lower settings. The only difference is that they won't attack as much on higher levels. The computer uses a wait-for-opportunities-and-attack strategy. The computer will attack a few times to test your ability at the beginning of the round. For example, if you keep firing out fireballs, after a few blocks he will jump. The computer is also aware of time.  If it is winning, it will stall; if it is losing, it will attack very aggressively.
+
+The game is not easy at all, SNK is quite famous for its difficult CPU opponents and Samurai Shodown is not far behind it in this aspect. The IA system will never let you win easily, even at the lowest difficulty levels. Also learn your patterns if you are dedicated to repeating battle maneuvers forcing you to improvise, and not getting stuck in a single technique.
+
+The computer has much more capacity than us, being smart even on lower settings. The only difference is that they won't attack as much on higher levels. The computer uses a wait-for-opportunities-and-attack strategy. The computer will attack a few times to test your ability at the beginning of the round. For example, if you keep firing out fireballs, after a few blocks he will jump. The computer is also aware of time.  If it is winning, it will stall; if it is losing, it will attack very aggressively.
 
 As you progress the campaign of your character the difficulty increases, being increasingly difficult than the previous to the point of reaching the [final boss](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#final-boss---shiro-tokisada-amakusa), who will be the most difficult of all.
 
