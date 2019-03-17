@@ -234,6 +234,12 @@ All sprites of Referee - [Main Referee Spritesheets](https://github.com/AaronGCP
 
 <br>
 
+### Stages 
+
+All Stages Animations - [All Stages Content](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/tree/master/Game%20Spritesheets/stages)
+
+<br>
+
 ### User Interface 
 
 All sprites of User Interface - [Main UI Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/User%20Interface%20Spritesheet.png)
