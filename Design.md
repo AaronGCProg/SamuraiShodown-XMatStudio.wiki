@@ -1074,7 +1074,7 @@ This place serves as stage for [Gen'an](https://github.com/AaronGCProg/SamuraiSh
 
 #### Description
 
-Inside a green cave, on the top, there are many stalactites of which the water drips and form small puddles on the floor. There can appreciate **four lighted bonfires which can be destroyed with Slash attack** getting the fire out and leaving smoke from the ashes. At the bottom in the centre of the stage there is a kind of shrine full of human skulls, accompanied with candles.
+We find a greenish-hued cave, where at the top we can see some stalactites from which the water goes and forms small puddles on the ground. You can see burning fires, which can be destroyed and leave the smoke of the ashes. In the central part, there is a sanctuary full of human candles and skulls.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/onigamiGenan.gif">
@@ -1095,7 +1095,7 @@ This place serves as stage for [Galford](https://github.com/AaronGCProg/SamuraiS
 
 #### Description
 
-Eighteenth-century version of Port of San Francisco during the sunset, the dock is made of wooden boards, and on it are located **three barrels which are interactive; with Slash attacks the characters can cut the barrels**, in doing so there are red apples inside the barrels and with the detail that many are cut off because the Slash attack. On the shores of the dock is a group of spectators watching the fight: between sailors, ladies, kids, and animals.
+Eighteenth-century version of Port of San Francisco during the sunset, the dock is made of boards made of wood and on it are located **three barrels which can be destroyed with Slash attacks**, in doing so there are apples inside. On the seashores of the dock are  groups of spectators watching the fight.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/sanfranciscoGalford.gif">
@@ -1116,7 +1116,7 @@ This place serves as stage for [Wan Fu](https://github.com/AaronGCProg/SamuraiSh
 
 #### Description
 
-The setting of this stage is inside a Chinese palace of the Dynasties era open to the outside, where a strong storm strikes the town in the distance. In the centre of the battlefield, there is a red carpet with the design of a Buddhist monk. In the middle distance, there is a big jade vessel with a small gorilla statue at the top, surrounded by two jade-made boxes, decorated with Chinese seals and candles on the top. On each side of the stage there are two big gold statues of Chinese demons of war, surrounded by small fences. At the top of the stage there is a ceiling made of red tables with a sign of Chinese ideograms.
+This stage is set inside a Chinese Palace open to the outside where a storm is striking the ground in the distance. At the center of the stage there are some Buddhist decorations: such as the red carpet, the big jade vessel , the two golden statues and the small gorilla statue. Reinforcing Wan-Fu’s buddist connections and inspiration. 
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/seianWanfu.gif">
