@@ -828,30 +828,21 @@ Ukyo is relatively defensive, relying on his quick sword strikes to punish his o
 ***
 
 ### Personality
-Wan-fu is a man easily moved into action by anger. He is brash and impatient though he means well in the end. He is an old-fashioned warrior, finding respect for others only through learning their worth in battle.
+Wan-fu is a man easily moved by anger. He is reckless and impatient although he has good intentions in the end. He is an old-fashioned warrior, finding respect for others only through learning their worth in battle.
 
 
 ### History
-He hails from a powerful family that resides in China and acts as a general in the Qing Dynasty. With his cunning battle strategies and powerful army, Wan-fu seeks to unify all of China. Hearing news of "powerful warriors" gathering in Japan, he sets out in hopes of recruiting them. After Amakusa's defeat, he fails to find any "powerful warriors". A prophet appears before the furious Wan-Fu and informs him of the existence of the "Seed of Destruction", which, in exchange for one's soul, can allow its possessors to rule the world. Determined to find it all costs, as his hope of uniting China would no longer be a mere dream, he leaves his homeland again to obtain it.
-
+He comes from a powerful family that resides in China and acts as a general in the Qing Dynasty. With his astute battle strategies and his powerful army, Wan-fu seeks to unify all of China. Upon hearing the news of "powerful warriors" gathering in Japan, he sets out in hopes of recruiting them. After Amakusa's defeat, does not find any "powerful warriors". A prophet appears before the furious Wan-Fu and informs him of the existence of the "Seed of Destruction", which, in exchange for one's soul, can allow its possessors to rule the world. Determined to find it all costs, as his hope of uniting China would no longer be a mere dream, he leaves his country of origin again to obtain it.
 
 #### Ending Scene:
- Wan-fu folds his arms in disgust and says, "_No worthy adversary was
-  to be found in Japan._"  He pauses, then continues, "_...no warriors,
-  only sushi._"  Cut to his palace - a Chinese soldier carrying a spear 
-  runs in, kneels and says, "_Lord Wan Fu!  The enemy is attacking and have
-  breached our front!_"  Another comes in, kneels, and says, "_Sire!  The
-  enemy has reached Jyu-ri and is approaching!_"   Wan Fu nods and says 
-  "_Very well.  I shall enter the fray myself._"  Picking up his sword, he 
-  runs off saying, "_Come fools, feel my wrath!_"  The screen dims, and 
-  it shows, "The fight was over.  Few people remember Wan Fu now."
+Wan-fu folds his arms in disgust and says, "No worthy adversary was to be found in Japan." He pauses, then continues, "...no warriors, only sushi." Cut to his palace - a Chinese soldier carrying a spear runs in, knees and says, "Lord Wan Fu! The enemy is attacking and have breached our front!" Another comes in, knees, and says, "Sire! The enemy has reached Gyu-ri and is approaching!" Wan Fu nods and says "Very well. I shall enter the fray myself." Picking up his sword, he runs off saying, "Come fools, feel my wrath!" The screen dims, and it shows, "The fight was over. Few people remember Wan Fu now."
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/screenshoots_Endings/Wan-FuEnding.png">
 </p>
 
 ### Fighting Style
-A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a dao, or a Chinese sabre. His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently ripped off from a temple. His weapon changes again to a chúi, or a metallic mace, in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can fling his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
+A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a Chinese sabre (a dao). His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently taken off from a temple. His weapon changes again to a metallic mace (a chúi), in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can throw his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
 
 
 #### Main Powers
@@ -892,17 +883,16 @@ A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game a
 ***
 
 ### Personality
-He's a mad and vengeful spirit, resurrected by Ambrosia as a being of destruction to put up a new world order. Once he is relieved of the dark god's possession, he reverts to his living persona as a kind and merciful soul of a righteous constitution. He is a narcissist by nature, which is what originally lured him to Ambrosia's temptations.
+He's a mad and vengeful spirit, resurrected by Ambrosia as a means of destruction to put up a new world order. Once he is relieved of the dark god's possession, he reverts to his living self as a kind and merciful soul of a righteous constitution. He is a narcissist by nature, which is what originally attracted him to Ambrosia's temptations.
 
 
 ### History
-Prior to the events of Samurai Shodown, Amakusa is resurrected by the dark god Ambrosia; he uses the body of Shinzo Hattori (one of Hanzo's sons). His main plot involves him stealing the Palenke stone, which he intended to use to bring Ambrosia to the mortal world.
-
+Prior to the events of Samurai Shodown, Amakusa is resurrected by the evil god Ambrosia; he uses the body of Shinzo Hattori (one of Hanzo's sons). His main plot involves him stealing the Palenke stone, which he intended to use to bring Ambrosia to the real world.
 
 ### Fighting Style
-Amakusa fights his opponents by attacking them with a levitating gem. He can direct the gem with an impressive range, able to smash his enemies from the air and ground level from nearly any distance easily. At times, his gem may not compensate for opponents close to him so he also has hand attacks that often involve a multi-hitting slap attack. To confuse his adversaries, he may also teleport and hover above them before diving upon them with a damaging attack. 
-
+Amakusa fights his opponents by attacking them with a levitating gem. He can direct the gem with an impressive range, able to smash his enemies from the air and ground level easily from nearly any distance. At times, his gem may not compensate for opponents close to him so he also has hand attacks that often involve a multi-hitting slap attack. To confuse his adversaries, he may also teleport and hover above them before diving upon them with a damaging attack.
 He also projects fiery projectiles in the image of demons or electric balls to his foes, making him a formidable long-distance fighter. He has slow jumping speed and can be laggy in the air, but possesses powerful basic attacks in exchange. Also, he can triangle jump. Being up-close to your opponent can be a problem when playing as Amakusa, so he tends to play a mostly keep-away game, and relying on reflexes to attack or counterattack.
+
 
 
 #### Main Powers
