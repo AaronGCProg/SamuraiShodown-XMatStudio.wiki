@@ -210,7 +210,7 @@ All sprites of **Ukyo** - [Main Spritesheet 1](https://github.com/AaronGCProg/Sa
 
 All sprites of Charlotte Ending - [Main Charlotte Ending](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/SpriteSheet-Charlotte.png)
 
-All sprites of Earthquake Ending - [Main Earthquake Ending](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/SpriteSheet-EQ-Kyo.png)
+All sprites of Earthquake/Kyoshiro Ending - [Main EQU/KYO Ending](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/SpriteSheet-EQ-Kyo.png)
 
 All sprites of Galford Ending - [Main Galford Ending](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Game%20Spritesheets/endings/SpriteSheet-Galford.png)
 
