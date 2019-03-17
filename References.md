@@ -74,6 +74,7 @@
 * Concept Art Library - https://www.creativeuncut.com/art_samurai-shodown_a.html
 * Pinterest - https://www.pinterest.es/
 * Also extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
+* [Style and Historical references] (https://en.wikipedia.org/wiki/Edo_period) from Wikipedia
 
 <br>
 
@@ -87,5 +88,5 @@
 ***
 > * Return to [Main Page](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki). 
 ***
-> _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
+> _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however, you can use the information on this wiki for non-commercial projects._
 ***
