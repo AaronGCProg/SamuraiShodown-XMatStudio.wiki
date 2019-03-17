@@ -74,7 +74,8 @@
 * Concept Art Library - https://www.creativeuncut.com/art_samurai-shodown_a.html
 * Pinterest - https://www.pinterest.es/
 * Also extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
-* Style and Historical references from Wikipedia- https://en.wikipedia.org/wiki/Edo_period 
+* Style and Historical references from Wikipedia- https://en.wikipedia.org/wiki/Edo_period
+* Kabuki Theatre information- https://ich.unesco.org/en/RL/kabuki-theatre-00163?RL=00163 
 
 <br>
 
