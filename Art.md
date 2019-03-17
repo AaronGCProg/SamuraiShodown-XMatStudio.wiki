@@ -208,6 +208,8 @@ All sprites of **Earthquake** - [Main Spritesheet 1](https://github.com/AaronGCP
 
 All sprites of **Charlotte** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/charlotte_spritesheet_1.png) - [Auxiliar Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/spritesheet_charlotte_2.png)
 
+All sprites of **Kyoshiro** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Kyoshiro_1.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Kyoshiro_2.png)
+
 <br>
 
 ### Endings
