@@ -60,7 +60,7 @@ Tokisada Amakusa is the leader of a rebellion in Shimbara, Japan. To his disgrac
 
 His plan includes using the spiritual energy of the stone “Palenque” of Green Hell, the village of Tam Tam, to bring Ambrosia to the world of mortals. For this, through a tournament of sword fighting, he summoned the most powerful warriors on the planet, where after defeating them, he would absorb their energy and give it to Ambrosia, so that he would strengthen himself and in this way, master the world.
 
-With this simple story, we will enter a world full of violence and honor, where the struggle for victory is the highest aspiration of each of our twelve characters, without counting the final boss Shiro Tokisada Amakusa about whom we have spoken. The twelve characters are defined by: 
+With this simple story, we will enter a world full of violence and honour, where the struggle for victory is the highest aspiration of each of our twelve characters, without counting the final boss Shiro Tokisada Amakusa about whom we have spoken. The twelve characters are defined by: 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/AaronGCProg/SamuraiShodown-XMatStudio/master/Wiki%20Screenshots/designWiki_captures/1_charactersShodown_NS.png">
@@ -97,17 +97,16 @@ With this simple story, we will enter a world full of violence and honor, where 
 ***
 
 ### Personality
-She is a proud woman, perceived as being something manly for those of her home country since she speaks in the same way as a soldier. Although she is harsh and boastful during the fighting, Charlotte is a gentle and generous nomad traveler who loves her countrymen faithfully. Generally avoids the feminine suits, although it will dress with these if the occasion requires it.
+She is a proud woman, perceived as being something manly for those of her home country since she speaks in the same way as a soldier. Although she is harsh and boastful during the fighting, Charlotte is a gentle and generous nomad traveller who loves her countrymen faithfully. Generally avoids the feminine suits, although it will dress with these if the occasion requires it.
 
 ### History
-She is an underage French nobleman who prefers the company of commoners. While traveling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up traveling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
+She is an underage French nobleman who prefers the company of commoners. While travelling through the French countryside, he learns of a series of calamities without natural pretensions. She leaves home to investigate and ends up travelling to Japan in order to fight against Amakusa, which is the source of the evil that ravages her country of origin. Then he returns home to participate in the French Revolution.
 
 #### Ending Scene:
  Charlotte stands in front of the rock.  "_Far East tour... what a let_
   _down!_"  A carrier pigeon flies in.  "_Pierre?  What is this?_"  Charlotte
   reads the note.  "_Well, uh... A revolution!  I will lead the proles._"
-  Cut to the palace area where an aristocrat is battling with three 
-  peasants with rakes and hoes.  He says "_Desist all!!  Go back to your_
+  Cut to the palace area where an aristocrat is battling with three peasants with rakes and hoes.  He says "_Desist all!!  Go back to your_
   _huts._"  Charlotte rushes in very fast and mows down the noble.  She says " _We face the enemy.  Forward._"  The peasants cheer and follow her.
 
 <p align="center">
@@ -115,7 +114,7 @@ She is an underage French nobleman who prefers the company of commoners. While t
 </p>
 
 ### Fighting Style
-Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which traveled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargeable projectile.
+Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn. Her standing kicks hop her across a short distance and is capable of avoiding some low ground attacks. When first introduced, her move set only consisted of Splash Front -a button mashing move which travelled her forward- and Power Gradation - a perfectly vertical anti-air attack. Her next appearance in Samurai Shodown II granted her access to Tri-Slash, a chargeable projectile.
 
 #### Main Powers
 
@@ -152,7 +151,7 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
    * _No matter where you hide, my spear will find you._                      
    * _You have a lot of meat on you.  Bon Appetit._        
    * _Quick draw.  But not quick, enough._                              
-   * _Whoops. Turned him into pulp. Not enough left for hamburger._     
+   * _Whoops. Turned him into pulp. Not enough left for a hamburger._     
    * _Oh, like that hurt.  My, for a mosquito you're tough._       
    * _With your weight, heaven is an unlikely destination._        
    * _What?  Over so soon?  Hmph.  Not even a full serving!?!_
@@ -225,7 +224,7 @@ Contrary to the seriousness of his fighting style, Galford is an optimistic and 
 His father was a friendly and fair sheriff. An iron hand against evil and injustice, many bandits tried to end their lives. He was shot and killed by a criminal while covering a young Galford with his own body. His father's moribund words were "turn strong" and he swore to fulfill his father's last wish. Galford took the bullet that killed his father and since then he carries it with him. After the murder of his father, Galford left home to become a sailor, where he learned about the ninjas of Japan. Fascinated by his stories of heroism and mysticism, he decided to learn from them.
 
 #### Ending Scene:
- Flash to Amakusa's stage with galford in a pose without his sword.
+ Flash to Amakusa's stage with Galford in a pose without his sword.
   "_Whew that was a tough battle._"  Amakusa's ball floats down.  "_So this
   was the source of the madness_" Galford does an AB slash and shatters the 
   ball.   A light beams down, much like the one Amakusa uses when he 
@@ -239,7 +238,7 @@ His father was a friendly and fair sheriff. An iron hand against evil and injust
 </p>
 
 ### Fighting Style
-When first introduced, he and Hanzo nearly mirrored each other in several aspects such as confusing foes with teleportation, illusions, and surprise piledriving. His main deviation from Hanzo is the addition of his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As the series progresses, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the creators, differentiates from Hanzo's fire as it only flies horizontally straight rather than traveling along the ground in a slinky-like motion. In the later games this projectile is changed to a quick execute but long recovery move and Hanzo's to be the opposite.
+When first introduced, he and Hanzo nearly mirrored each other in several aspects such as confusing foes with teleportation, illusions, and surprise piledriving. His main deviation from Hanzo is the addition of his dog, Poppy. His "Rasetsu/Bust" form, however, relies on grappling and aggressive up-close combat. As the series progresses, Galford becomes faster but slightly less powerful than Hanzo. His lightning projectile, or "plasma" as it is dubbed by the creators, differentiates from Hanzo's fire as it only flies horizontally straight rather than travelling along the ground in a slinky-like motion. In the later games, this projectile is changed to a quick execute but long recovery move and Hanzo's to be the opposite.
 
 #### Main Powers
 
@@ -309,8 +308,8 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
 
 #### Main Powers
 
-* **Poisonous Gas** - Genan can imbibe a potion and puff a cloud of poisonous gas at his opponents.
-* **Fiery Roll** - Genan can surround his body with a fiery energy and charge at his opponents with a roll attack.
+* **Poisonous Gas** - He can imbibe a potion and do a cloud of poisonous gas at his opponents.
+* **Fiery Roll** - Genan can surround his body with fiery energy and charge at his opponents with a roll attack.
 * **Harpoon Claw** - Genan can shoot his claw at an opponent and then pull them towards him via a hidden chain connected to his claw.
 * **Replacement Dummy** - Genan can shed his skin for a quick escape to fool his opponents.
 
@@ -342,10 +341,10 @@ Fight with a claw, which can also be extended with a hidden chain. It can also r
    * _To die is not shameful.  But better you than me._                      
    * _You poseur!  You fake!  Show me the real you._        
    * _I know that fate is on my side.  But that was too close._                              
-   * _Poor fool.  You don't yet realise... you're dead._     
+   * _Poor fool.  You don't yet realize... you're dead._     
    * _Burning with revenge, no one can stop me._       
    * _It's your pick.  Heaven.  Hell.  But Bermuda is impossible!!_     
-   * _My life is a desert.  My soul is a void.  Happy thought, huh?_    
+   * _My life is a desert.  My soul is void.  Happy thought, huh?_    
 ***
 
 ### Personality
@@ -369,7 +368,7 @@ He is the most powerful of the Iga ninja, employed under the Tokugawa Shogunate.
 </p>
 
 ### Fighting Style
-Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical properties of style rather than its physical fighting techniques. He has the ability to teleport and trick his attackers with a decoy when they hit him. He can also create multiple illusions of himself in the hope of tricking his opponents for an open attack. Subsequently integrates a great emphasis on the grip with broken bones, a feature that follows him in his most recent appearances. When it was introduced for the first time, he and Galford almost reflected in most aspects. As the series progresses, however, Hanzo becomes the slightly slower but more powerful of the two ninja. Its projectile element is fire, while that of its counterpart, Galford, is lightning. You can throw shuriken and use a variety of bombs to stun or damage your enemies.
+Comparable to another ninja in fiction, Hanzo's ninjutsu focuses on the mystical properties of style rather than its physical fighting techniques. He has the ability to teleport and trick his attackers with a decoy when they hit him. He can also create multiple illusions of himself in the hope of tricking his opponents for an open attack. Subsequently integrates a great emphasis on the grip with broken bones, a feature that follows him in his most recent appearances. When it was introduced for the first time, he and Galford almost reflected in most aspects. As the series progresses, however, Hanzo becomes slightly slower but more powerful of the two ninjas. It is projectile element is fire, while that of its counterpart, Galford, is lightning. You can throw shuriken and use a variety of bombs to stun or damage your enemies.
 
 #### Main Powers
 
@@ -416,9 +415,9 @@ Comparable to other ninja in fiction, Hanzo's ninjutsu focuses on the mystical p
 Confident in his abilities, Haohmaru enjoys the thrill of fighting against strong opponents. Seeking enlightenment with each encounter, he travels constantly to improve himself. As you get older, you feel less inclined and try to avoid it if possible. Outside the battle, Haohmaru is a man, but easy to deal with, caring only for the good and the food.
 
 ### History
-At the age of fifteen, he challenged Jubei Yagyu to a duel, but lost due to his lack of experience. Jubei, amused by the young man's bravado, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a fellow student and another orphan like him.
+At the age of fifteen, he challenged Jubei Yagyu to a duel but lost due to his lack of experience. Jubei, amused by the young man's bravado, drove Haohmaru with Nicotine Caffeine so he could get the proper training. While living there, he also met and became friends with Genjuro Kibagami, a fellow student and another orphan like him.
 
-Being an orphan, Nicotine saw it and took it under his tutelage along with Genjuro in his home. Both students were close friends, but Genjuro's hunger for power worried Nicotine. To test his students, he tempted them to fight for the prized Fugudoku sword. They were tested by facing a group of other fighters. In contrast to his friend, Haohmaru fought only until his adversary lost the will to fight and did not give them persecution. After Genjuro left Nicotine's house, Haohmaru was rewarded with the sword. Encouraged by his teacher to continue improving himself, Haohmaru travels through the lands perfecting his sword skills, and seeks worthy contenders in the name of Shura.
+Being an orphan, Nicotine saw it and took it under his tutelage along with Genjuro in his home. Both students were close friends, but Genjuro's hunger for power worried Nicotine. To test his students, he tempted them to fight for the prized Fugudoku sword. They were tested by facing a group of other fighters. In contrast to his friend, Haohmaru fought only until his adversary lost the will to fight and did not give them persecution. After Genjuro left Nicotine's house, Haohmaru was rewarded with the sword. Encouraged by his teacher to continue improving himself, Haohmaru travels through the lands perfecting his sword skills and seeks worthy contenders in the name of Shura.
 
 During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. He guided them both until he felt they had matured enough before continuing his journey. He will challenge you at times to a duel after a certain amount of time to test your skill and resolve.
 
@@ -438,13 +437,13 @@ During his many trips, Haohmaru trains Shizumaru Hisame and inspires Takechiyo. 
 </p>
 
 ### Fighting Style
-Much of his fighting style revolves around fencing based on power, and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado. vertical.
+Much of his fighting style revolves around fencing based on power and seems to be personalized by himself. You can use your sake pitcher to hit the opponent or to reflect projectiles. Its characteristic movements are "Kogetsuzan" (Arc Moon Slash), a rising stroke in the form of a half moon, and "Senpū Retsu Zan" (Whirlwind Rending Slash), a projectile that can launch targets up into the air with an expanding tornado. vertical.
 
 
 #### Main Powers
 
 * **Hurricane Attack** - He can create a small hurricane with a slash of his sword. Upon contact, the hurricane sends the enemy flying.
-* **Energy Slash** - He can use ki energy to increase damage of his slashing attacks.
+* **Energy Slash** - He can use ki energy to increase the damage of his slashing attacks.
 * **Deflection** - His jug can somehow be used to deflect projectiles of all sorts with proper timing.
 
 ### Additional Facts
@@ -556,7 +555,7 @@ He fights with a katana plus wakizashi set making use of slow, powerful strikes.
 ***
 
 ### Personality
-Kyoshiro is a historical example of the artistic rebel of his time. He has a bold charisma that attracts many fans to his works. Although he practices theater, he is bored with the rigid structure and is always in search of a new and exciting dance. It also welcomes change, accepting Western ideals long before the people of their time. 
+Kyoshiro is a historical example of the artistic rebel of his time. He has a bold charisma that attracts many fans to his works. Although he practices theatre, he is bored with a rigid structure and is always in search of a new and exciting dance. It also welcomes change, accepting Western ideals long before the people of their time. 
 
 Faithful to his profession, he speaks in a theatrical dialect as if he were in a play, leaving his audience and opponent to know what he is doing and how. For example, when he is defeated, he shouts "I feel sorry!" or when he jumps, he shouts "And here I am!"
 
@@ -625,7 +624,7 @@ He fights with a spear and fans. He fights against opponents from afar and excel
 ***
 
 ### Personality
-Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated in her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
+Nakoruru is calm and gentle. She seems to be shy toward people. Yet, to others, her mannerisms and appearance make her seem rather "doll-like", a term that somewhat displeases her. She is also maternal, chiding her sister as she would a child. She believes that Nature can be protected without killing others and often vies for non-violent solutions if she thinks it's possible and, thus, has a will to protect the weak, fearful, and innocent. She also knows that true power must not be misused. Although she is dedicated to her mission, she also desires to be a normal girl with selfish desires, which sometimes sets her apart from her friends and peers.
 
 
 ### History
@@ -694,7 +693,7 @@ Nakoruru fights with a kodachi, and, depending on the form, a hawk named Mamahah
 ***
 
 ### Personality
-Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys peace and spends the time with his sister. Like other Green Hell residents, he worships the gods as his savior, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
+Tam Tam is a brave and revered warrior of his village, who truly loves his home and countrymen. He walks in his father's footsteps and hopes to make him proud. He enjoys the peace and spends the time with his sister. Like other Green Hell residents, he worships the gods as his savior, knowing full well that failure to protect his people will bring their wrath. Since his mask is also considered a mask of the gods, he will only don it during a time of crisis.
 
 
 ### History
@@ -766,7 +765,7 @@ He is the embodiment of a Japanese gentleman of the 1700s. As an archaic show of
 
 
 ### History
-Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status, but continues to fight for her as a show of love for her. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
+Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Despite having several women chasing for his affections, he treasures only his lone confidante, Kei Odagiri. He avoids developing further feelings for her due to his limited lifespan and her noble status, but continues to fight for her as a show of love for her. He hears the news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude.
 
 #### Ending Scene:
  Ukyo looks at the screen with a big grin on his face.  He 'says', "!"
@@ -784,7 +783,7 @@ Ukyo is an expert iaijutsu swordsman with a body stricken with tuberculosis. Des
 </p>
 
 ### Fighting Style
-Ukyo is relatively defensive, relying on his quick sword strikes to punish his opponents' mistakes. Much of it focuses on quick draws of both battōjutsu and iaijutsu; in older games, Ukyo's stance was rather unique since it faced towards the background, while in later games it has been developed more into being akin to a battōjutsu-styled stance; both examples were stances that had him somewhat facing away from his foe (most likely due to his tuberculosis) which was a unique thing at the time in fighting games.
+Ukyo is relatively defensive, relying on his quick sword strikes to punish his opponents' mistakes. Much of it focuses on quickdraws of both battōjutsu and iaijutsu; in older games, Ukyo's stance was rather unique since it faced towards the background, while in later games it has been developed more into being akin to a battōjutsu-styled stance; both examples were stances that had him somewhat facing away from his foe (most likely due to his tuberculosis) which was a unique thing at the time in fighting games.
 
 
 #### Main Powers
@@ -855,7 +854,7 @@ He hails from a powerful family that resides in China and acts as a general in t
 </p>
 
 ### Fighting Style
-A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a dao, or a Chinese saber. His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently ripped off from a temple. His weapon changes again to a chúi, or a metallic mace, in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can fling his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
+A peculiar trait with Wan-Fu is his ever-changing weaponry with every new game appearance. When he first appears, he fights with a dao, or a Chinese sabre. His next appearance in Samurai Shodown II changes his weapon of choice to a stone pillar that is apparently ripped off from a temple. His weapon changes again to a chúi, or a metallic mace, in Samurai Shodown VI. He switches back to his dao sword in Sen. At the risk of leaving himself unarmed, he can fling his weapon at his opponent which will explode on impact. While wielding a blunt weapon, he can bash his head against it and become enraged at the cost of sacrificing a portion of his health. If his opponent touches him during this process, they will take great damage.
 
 
 #### Main Powers
