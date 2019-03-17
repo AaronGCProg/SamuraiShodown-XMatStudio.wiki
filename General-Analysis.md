@@ -71,7 +71,7 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/7_kizunaEncounter_SG.png?raw=true" width="540" height="360">
 </p>
 
-[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers) (1997) is a game placed in a Gothic terror universe. It has got characters based on either different type of monsters, or their hunters with the same concept about 2D classic fighting.
+[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers) (1997) is a game placed in a Gothic terror universe. It has got characters based on either different types of monsters, or their hunters with the same concept about 2D classic fighting.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/8_darkstalkers_SG.jpg?raw=true" width="640" height="360">
