@@ -53,13 +53,13 @@ The first games to feature the fighting genre were [Heavyweight Champ](https://e
 
 Some similar games of the 90’s with the extra use of weapons are: Last Blade, Time Killers, Kizuna Encounter, Darkstalkers, Guilty Gear, Soulcalibur or Mace: The Dark Age; these last two being the first 3D games of the examples. 
 
-[The Last Blade](https://en.wikipedia.org/wiki/The_Last_Blade) (1997) is a 2D fighting game seen as the successor of Samurai Shodown due to it is similarity of weapons usage. This game is characterized for having two different selectable fighting styles based on speed and power and an unique attack repel system. 
+[The Last Blade](https://en.wikipedia.org/wiki/The_Last_Blade) (1997) is a 2D fighting game seen as the successor of Samurai Shodown because it similarity of weapons usage. This game is known for having two playable fighting styles at your choice, based on speed and power and an unique attack repel system. 
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/5_lastBlade_SG.jpg" width="620" height="360">
 </p>
 
-[Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for its excessive violence as fighters could slice their opponents arms and continue fighting or decapitate their enemy with special death moves.
+[Time Killers](https://en.wikipedia.org/wiki/Time_Killers) (1992) is a 2D fighting game that includes the use of weapons. It is distinguished for its huge amount of violence as fighters could cut their rival arms and continue fighting or decapitate their enemies with special death moves.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/6_timeKillers_SG.PNG" width="540" height="360">
@@ -71,14 +71,13 @@ Some similar games of the 90’s with the extra use of weapons are: Last Blade, 
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/7_kizunaEncounter_SG.png?raw=true" width="540" height="360">
 </p>
 
-[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers) (1997) is a game is set in a pastiche Gothic horror universe and features a highly stylized style. It features characters based on either various kinds of monsters, or their hunters with the same concept about 2D classic fighting.
+[Darkstalkers](https://en.wikipedia.org/wiki/Darkstalkers) (1997) is a game placed in a Gothic terror universe. It has got characters based on either different type of monsters, or their hunters with the same concept about 2D classic fighting.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/8_darkstalkers_SG.jpg?raw=true" width="640" height="360">
 </p>
 
-[Guilty Gear](https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)) (1998) is a 2D fighting game characterized for having a heavy metal soundtrack. One of the specialities of these games is that you can land unlimited special moves named Chaos Attacks when your lifebar is at the half-way point.
-
+[Guilty Gear](https://en.wikipedia.org/wiki/Guilty_Gear_(video_game)) (1998) is a 2D fighting game characterized for having a heavy metal soundtrack. One of the specialities of these games is that you can land unlimited special moves named Chaos Attacks when your lifebar is at halfway point.
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/9_guiltyGear_SG.jpg?raw=true" width="640" height="360">
 </p>
@@ -89,7 +88,7 @@ Soulcalibur or  also known as [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edg
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/10_soulEdge_SG.jpg?raw=true" width="640" height="360">
 </p>
 
-[Mace: The Dark Age](https://en.wikipedia.org/wiki/Mace:_The_Dark_Age) (1997) is a game known for being the second 3D game, after Soul Edge. It has arenas which are surrounded by dangerous terrain, causing damage to any character who goes out of the bounds. It also includes an execution move after winning two rounds, similar to Mortal Kombat’s fatality.
+[Mace: The Dark Age](https://en.wikipedia.org/wiki/Mace:_The_Dark_Age) (1997) is a game known for being the second 3D game, after Soul Edge. It has arenas which are delimited by a terrain that deals damage to any character who goes out of the limits. It also includes an execution move after winning two rounds, similar to Mortal Kombat’s fatality.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/11_maceDarkAge_SG.jpg?raw=true" width="640" height="360">
@@ -97,13 +96,13 @@ Soulcalibur or  also known as [Soul Edge](https://en.wikipedia.org/wiki/Soul_Edg
 
 There are other games which look like Samurai Shodown but without the use of weapons, being conventional fist fighting concepts like: Fatal Fury, Street Fighter, Eternal Champions, Tekken and many others. 
 
-[Fatal Fury: King of Fighters](https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters) (1991) is a 2D fighting game that features a two-planes system. This means that the player will fight from two different planes so it is easier to dodge attacks. Fatal Fury is also known for including ring-outs when the player loses a round if their fighter is thrown out of the arena.
+[Fatal Fury: King of Fighters](https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters) (1991) is a fighting game in 2D that features a two-planes system. This means that the player will fight from two different planes so it is easier to dodge attacks. Fatal Fury is also known for including ring-outs when the player loses a round if their fighter is thrown out of the arena.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/12_fatalFury_SG.png?raw=true" width="540" height="360">
 </p>
 
-[Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) (1994) is a one-on-one fighting game known for the importance of the combo usage. Street Fighter is considered a pioneer in using combinations of buttons to execute special moves.
+[Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) (1994) is a one-on-one fighting game characterized for the importance of the combo usage. Street Fighter is considered a pioneer in using combinations of buttons to execute special moves.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/generalAnalysisWiki_captures/13_streetFighterII_SG.png?raw=true" width="540" height="360">
@@ -134,7 +133,7 @@ In the year 1990 SNK started its own game creation line linked to the Neo Geo ar
 
 Despite the popularity of the Neo Geo, Capcom became the headliner of the renaissance of the arcade games when it released Street Fighter II the year 1991 for the arcade CP System I, the game that popularized competitive fighting games and raised the arcade to a similar level in which they were at their best,the golden age of video games between late 70’s and early 80’s.
 
-The years 1992-1993 were the best years of the Neo Geo system, in which appeared games like Fatal Fury, Art of Fighting and Samurai Shodown that took advantagee of  the Neo Geo hardware in playability and graphics in comparison with the first games of the console.
+The years 1992-1993 were the best years of the Neo Geo system, in which appeared games like Fatal Fury, Art of Fighting and Samurai Shodown that took advantage of  the Neo Geo hardware in playability and graphics in comparison with the first games of the console.
 
 However, the competence for the Neo Geo didn’t stop at the CP System I. At 1993, Capcom released the CP System II that made minimal changes from his predecessor but implied encryption on the program ROM’s to prevent software piracy. 
 Moreover, the success of the arcade games didn’t last long in due to the fifth generation of consoles appeared. Consoles like Sega Saturn, Play Station and Nintendo 64 began to offer 3D graphics, better 2D graphics and sound quality, more RAM,etc. which started the arcade systems fall. Neo Geo decided to release a new edition of their console with a CD format, the Neo Geo CD, in 1994. Even though, it didn’t succeed among the other consoles because it was still too expensive despite only offering 2D graphics. 
