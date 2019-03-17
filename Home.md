@@ -51,8 +51,12 @@ It features 12 playable characters and has two different fight modes: Player vs 
 * UI and Art sections
 * [oscarpm5](https://github.com/oscarpm5)
 
+<br><br>
 
 # Index
+
+<br>
+
 1. [Home Page](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/Home) <br>
     1.1 [Game Presentation](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#samurai-shodown) <br>
     1.2 [Team Members](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki#team-photo) <br>
@@ -91,7 +95,8 @@ It features 12 playable characters and has two different fight modes: Player vs 
    6.3 [Level Art Analysis](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Art#level-art-analysis) <br>
 
 7. [References](https://github.com/AaronGCProg/SamuraiShodown_XMatStudio/wiki/References)
-<br>
+<br><br>
 
 > _We are not the owners of all the information or images of this wiki. All information about Samurai Shodown and the specified hardware is the property of [SNK Corporation](https://www.snk-corp.co.jp/us/license/), however you can use the information on this wiki for non-commercial projects._
 ***
+
