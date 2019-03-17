@@ -180,7 +180,27 @@ In the concept of Wan Fu we can observe a great man, unlike Earthquake more musc
 
 # Sprites
 
-X
+All sprites of **Haohmaru** - [Main Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/spritesHaohmaru.png) - [Auxiliar Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Sprites%20Haohmaru2.png)
+
+All sprites of **Jubei** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Jubei_1.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Jubei_2.png)
+
+All sprites of **Galford** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Galford%20Spritesheet.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Galford%20Spritesheet%202.png)
+
+All sprites of **Hanzo** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/HanzoHattori.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/HanzoHattori1.png)
+
+All sprites of **Nakoruru** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Nakoruru%20spritesheet.png)
+
+All sprites of **Amakusa** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Amakusa1.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/amakusa2.png) - [Main Spritesheet 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/amakusa3.png)
+
+All sprites of **Gen'an** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Sprite%20Sheet%20Gen-an.png)
+
+All sprites of **Wan Fu** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Wan-Fu_1.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Wan-Fu_2.png) - [Main Spritesheet 3](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Wan-Fu_3.png)
+
+All sprites of **Tam Tam** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/sprites%20tam%20tam.png)
+
+All sprites of **Ukyo** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/ukyoTrachibana.png)
+
+
 
 # Level Art Analysis
 
