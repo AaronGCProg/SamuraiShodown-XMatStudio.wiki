@@ -74,7 +74,7 @@
 * Concept Art Library - https://www.creativeuncut.com/art_samurai-shodown_a.html
 * Pinterest - https://www.pinterest.es/
 * Also extracted with [WinKawaks](https://www.winkawaks.org/) from the Samurai Shodown ROM.
-* [Style and Historical references] (https://en.wikipedia.org/wiki/Edo_period) from Wikipedia
+* [Style and Historical references](https://en.wikipedia.org/wiki/Edo_period) from Wikipedia
 
 <br>
 
