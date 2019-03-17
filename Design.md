@@ -1,5 +1,7 @@
 # Page Index
 
+<br>
+
 * [Narrative Structure](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#narrative-structure) <br>
    * [Charlotte](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#1-charlotte)
    * [Earthquake](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/wiki/Design#2-earthquake)
