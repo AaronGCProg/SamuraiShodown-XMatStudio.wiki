@@ -47,7 +47,7 @@ It features 12 playable characters and has two different fight modes: Player vs 
 * [davidcarrasquet](https://github.com/davidcarrasquet)
 
 
-### Óscar Perez
+### Oscar Pérez
 * UI and Art sections
 * [oscarpm5](https://github.com/oscarpm5)
 
