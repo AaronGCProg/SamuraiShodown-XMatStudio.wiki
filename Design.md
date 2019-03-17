@@ -1127,7 +1127,7 @@ This place serves as stage for [Earthquake](https://github.com/AaronGCProg/Samur
 
 The background of this place is among the mountains, which closely resembles a Grand Canyon. The soil is dry and cracked, with few desert plants, dry branches, and a trunk. Two tumbleweeds appear rolling through the stage from right to left.
 
-Erroneously the game mentions Texas as a United States of America location but based on history and the year of the events of the first Samurai Shodown game, which are developed at 1789, Texas was part of Mexico at the time. Therefore, the correct nationality of Earthquake should be Mexican.
+Erroneously, the game mentions Texas as a location in the United States of America, but is based on the history and the year of the events of the first game of Samurai Shodown, which was developed in 1789, so this state is Mexican and , therefore, Earthquake too.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/texasEarthquake.gif">
@@ -1160,7 +1160,7 @@ This place serves as stage for [Charlotte](https://github.com/AaronGCProg/Samura
 
 #### Description
 
-Inside an elegant palace hall, the floor is reflective marble black and white, with a pink carpet in the centre of the hall with yellow embroidery on the edge; on the carpet **there are two gold candlesticks with four burning candles respectively, and each candlestick is destructible during a battle with a Slash attack. A pair of gold ceiling chandeliers adorned with jewellery and burning candles are located in the heights; these also are destructible**. On each side of the hall, it can be seen a window decorated with pink room curtains. In the middle front on each side of the hall, there are two marble statues of angels on pedestals. In the back of the room, there is a big painting on the wall depicting an armed warrior on horseback subjecting an enemy.
+Inside an elegant palace, the floor is reflective black and white marble, with a pink carpet in the center of the room with yellow embroidery on the edge; On the carpet there are two gold candlesticks with four candles burning respectively, and each candelabrum is destructible during a battle with a slash attack. A pair of gold candelabra adorned with jewels and lit candles are on the heights; these are also destructible. On each side of the corridor, you can see a window decorated with pink curtains. On the central front, on each side of the room, there are two marble statues of angels on pedestals. At the back of the room, there is a large picture on the wall that depicts an armed warrior on horseback holding an enemy.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/versaillesCharlotte.gif">
@@ -1182,7 +1182,8 @@ This place serves as stage for [Hanzo](https://github.com/AaronGCProg/SamuraiSho
 
 #### Description
 
-At the site, it can be seen two roads, one horizontal in the front, and another upright in the right side which lost in the distance. With some lawn, there are old wooden fences and one old tree trunk on which is posing a crow. More crows are posing on a small stone pillar and a Buddhist statue. Also, it can be seen as a piece of the flag at the middle distance. Far in the background, there are shadow silhouettes of an old construction and another tree trunk. In the near front, it can be seen three rice plants moving with the air. The sky is red with animations that gives waves effect, and at the left side, the sky can be seen with orange and red tones. At the beginning of each round, some dry leaves appear flying with the air.
+
+On the stage, you can see two roads, one horizontal on the front and another vertical on the right side that is lost in the distance. With some grass, there are old wooden fences and an old tree trunk where a crow is posing. More crows perch on a small stone pillar and a Buddhist statue. In addition, it can be seen as a piece of the flag in the middle distance. In the background, there are shadow silhouettes of an old construction and another tree trunk. On the near front, you can see three rice plants moving with the air. The sky is red with animations that give the effect of waves, and on the left side, the sky can be seen with orange and red tones. At the beginning of each round, some dried leaves appear flying with the air.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/yamagataHanzo.gif">
@@ -1199,9 +1200,9 @@ This place serves as stage for the [final Boss, Amakusa](https://github.com/Aaro
 
 #### Description
 
-This stage is divided into two forms: before and after defeat Amakusa one round. The final battle takes place inside a courtyard. In the centre of the floor, there is a red symbol, presumably painted with blood. Also, there is a big stone with numerous engraved symbols and protected by many Shide. On both sides of the stone, there are candles, and other small stones are placed through the courtyard. Behind the wall of the courtyard can be seen in several buildings, highlighting the Shimabara Castle.
+This stage is divided into two forms: before and after defeating Amakusa in a round. The final battle takes place inside a courtyard. In the center of the floor, there is a red symbol, probably painted with blood. In addition, there is a large stone with numerous symbols engraved and protected by many Shide. On both sides of the stone, there are candles, and other small stones are placed across the patio. Behind the wall of the courtyard can be seen in several buildings, highlighting the Shimabara Castle.
 
-If the player succeeds in beat Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance as Amakusa unleash his powers. The buildings in the background have collapsed while being wrapped in purple flames, the sky shows waves that change colour, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.
+If the player manages to beat Amakusa in a round, an earthquake occurs. After that, the place gets a chaotic appearance when Amakusa unleashes his true powers. The buildings in the background collapse while they were engulfed in purple flames, the sky shows waves that change color, and the big stone breaks into two parts, from where the demon Ambrosia emerges, seeking to return to the human world. A series of yellow lights revolve around the demon.
 
 <p align="center">
 <img src="https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/designWiki_captures/main_GifScenario/shimbaraAmakusa1.gif">
