@@ -180,6 +180,8 @@ In the concept of Wan Fu we can observe a great man, unlike Earthquake more musc
 
 # Sprites
 
+> ATTENTION: Some of these spritesheets have been provided by other development groups that are doing a project of Samurai Shodown on Github, returning the favor with other material that would also facilitate their documentation.
+
 All sprites of **Haohmaru** - [Main Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/spritesHaohmaru.png) - [Auxiliar Spritesheet](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Sprites%20Haohmaru2.png)
 
 All sprites of **Jubei** - [Main Spritesheet 1](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Jubei_1.png) - [Main Spritesheet 2](https://github.com/AaronGCProg/SamuraiShodown-XMatStudio/blob/master/Wiki%20Screenshots/artWiki_captures/characterSpriteSheets/Jubei_2.png)
